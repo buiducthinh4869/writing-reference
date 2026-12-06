@@ -119,7 +119,9 @@
         {
           "kind": "teach",
           "items": [
-            "Bảng trên là \"bản vẽ\". Các luật dưới đây giải thích **vì sao** phải theo bản vẽ đó: mỗi luật gắn với một ngưỡng điểm trong thang chấm. Đọc chúng như \"hậu quả nếu bỏ qua\", không phải như quy định hành chính."
+            "Bảng trên là \"bản vẽ\" của bài. Các luật dưới đây giải thích **vì sao** phải theo bản vẽ đó.",
+            "Mỗi luật gắn với một ngưỡng trong thang chấm. Ví dụ, \"trả lời đủ mọi phần của đề\" không phải lời khuyên chung chung: bỏ hẳn một phần là Task Response khó vượt band 5, dù câu chữ hay đến đâu.",
+            "Vì vậy hãy đọc từng dòng như một câu \"**nếu bỏ qua thì mất gì**\". Đọc theo cách đó, bạn sẽ biết ưu tiên luật nào khi thiếu thời gian."
           ]
         },
         {
@@ -138,7 +140,9 @@
         {
           "kind": "teach",
           "items": [
-            "Phần tiếp theo là kinh nghiệm thực chiến, không phải luật chấm. Thang chấm không bắt 2 thân bài hay 300 từ, nhưng trong 40 phút, khung gọn nhất thường cho kết quả ổn định nhất."
+            "Phần tiếp theo là **kinh nghiệm thực chiến**, không phải luật chấm. Thang chấm không bắt buộc 2 thân bài hay 300 từ.",
+            "Nhưng trong 40 phút, khung gọn nhất thường cho kết quả ổn định nhất. Hai thân bài đủ chỗ để phát triển sâu hai ý; viết thêm đoạn thứ ba thường làm mỗi đoạn mỏng đi. Viết dài hơn 350 từ chủ yếu làm tăng thời gian và số lỗi.",
+            "Hãy coi những con số dưới đây là **mặc định an toàn**: khi đã viết vững, bạn có thể điều chỉnh theo từng đề."
           ]
         },
         {
@@ -176,7 +180,8 @@
         {
           "kind": "teach",
           "items": [
-            "Nguyên tắc chung bên dưới gói lại tinh thần của cả khung: **rõ ràng ở lập trường, chính xác ở nhận định, linh hoạt ở câu chữ**."
+            "Nguyên tắc chung bên dưới gói lại tinh thần của cả khung bài trong ba vế: **rõ ràng ở lập trường, chính xác ở nhận định, linh hoạt ở câu chữ**.",
+            "Ba vế này ứng với ba tiêu chí: lập trường rõ cho Task Response, nhận định có mức độ cho chất lượng lập luận, câu chữ không học thuộc cho Lexical Resource. Nếu chỉ nhớ một điều từ bài này, hãy nhớ ba vế đó."
           ]
         },
         {
@@ -239,7 +244,13 @@
         }
       ],
       "goal": "Biết một bài Task 2 có **4 đoạn**, mỗi đoạn làm nhiệm vụ gì, và vì sao khung này giúp bạn giữ điểm Task Response và Coherence ngay cả khi ý chưa hay.",
-      "next": "Bạn đã có khung. Nhưng khung chỉ là cái vỏ: để biết mỗi đoạn cần \"tốt\" đến mức nào, ta phải hiểu giám khảo chấm theo thang nào. Đó là bài tiếp theo."
+      "next": "Bạn đã có khung. Nhưng khung chỉ là cái vỏ: để biết mỗi đoạn cần \"tốt\" đến mức nào, ta phải hiểu giám khảo chấm theo thang nào. Đó là bài tiếp theo.",
+      "remember": [
+        "4 đoạn: **mở bài 2 câu** (paraphrase + lập trường), **2 thân bài** mỗi đoạn một ý trung tâm, **kết bài** nhắc lại lập trường.",
+        "Trả lời **đủ mọi phần** của đề; bỏ một phần là Task Response khó vượt 5.",
+        "**Lập trường thẳng, nhận định có mức độ** (*tend to, often*).",
+        "Sắp hết giờ: dừng thân bài, **viết ngay kết bài**."
+      ]
     },
     {
       "id": "tieu-chi",
@@ -251,7 +262,9 @@
         {
           "kind": "teach",
           "items": [
-            "Đây là bài quan trọng nhất của cả khóa, vì mọi mẹo sau này đều quy về một trong bốn tiêu chí. Khi gặp một lời khuyên mới, hãy tự hỏi: **nó giúp tiêu chí nào?** Nếu không trả lời được, có thể đó chỉ là thói quen của một người dạy."
+            "Đây là bài quan trọng nhất của cả khóa, vì **mọi mẹo sau này đều quy về một trong bốn tiêu chí**.",
+            "Hãy tập một thói quen: mỗi khi gặp một lời khuyên mới, tự hỏi \"**nó giúp tiêu chí nào?**\". Ví dụ \"mỗi đoạn một ý trung tâm\" giúp Coherence; \"hạ mức độ nhận định\" giúp Task Response vì lập luận chính xác hơn.",
+            "Nếu không trả lời được câu hỏi đó, có thể lời khuyên chỉ là thói quen của một người dạy, không phải điều giám khảo chấm."
           ]
         },
         {
@@ -284,7 +297,9 @@
         {
           "kind": "teach",
           "items": [
-            "Đọc bảng theo hàng ngang: cùng một tiêu chí, band 6 khác band 7 ở **một vài chữ**. Ví dụ ở Task Response, band 6 \"có lập trường\", band 7 \"lập trường rõ **xuyên suốt**\". Những chữ đó chính là mục tiêu luyện tập."
+            "Hãy đọc bảng **theo hàng ngang**: cùng một tiêu chí, band 6 khác band 7 chỉ ở một vài chữ.",
+            "Ví dụ ở Task Response: band 6 \"có lập trường\", band 7 \"lập trường rõ **xuyên suốt**\". Ở Coherence: band 6 \"liên kết máy móc\", band 7 \"dùng liên kết hợp lý\". Những chữ khác biệt đó chính là **mục tiêu luyện tập** của bạn.",
+            "Mẹo dùng bảng: tìm cột band bạn đang đạt, rồi đọc cột ngay trên nó. Chỗ khác nhau giữa hai cột là việc cần làm tiếp theo."
           ]
         },
         {
@@ -332,7 +347,9 @@
         {
           "kind": "teach",
           "items": [
-            "Thang chấm in đậm một số đặc điểm tiêu cực: có chúng là bài bị **chặn trần**, dù các mặt khác tốt đến đâu. Vì vậy, sửa lỗi gây trần luôn đáng giá hơn trau chuốt câu chữ."
+            "Thang chấm in đậm một số đặc điểm tiêu cực. Có một trong số đó là tiêu chí bị **chặn trần**, dù các mặt khác tốt đến đâu.",
+            "Vì vậy thứ tự ưu tiên khi luyện là: **sửa lỗi gây trần trước, trau chuốt câu chữ sau**. Một bài câu chữ bình thường nhưng trả lời đủ đề thường được điểm cao hơn một bài câu chữ đẹp mà bỏ sót một phần đề.",
+            "Ví dụ dưới đây so sánh hai trường hợp đó."
           ]
         },
         {
@@ -371,7 +388,13 @@
         }
       ],
       "goal": "Đọc được bốn tiêu chí chấm như một danh sách \"giám khảo tìm gì\", và biết những **mức trần** khiến bài không lên điểm dù câu chữ đẹp.",
-      "next": "Biết giám khảo tìm gì rồi, câu hỏi tiếp theo là: làm sao để không trả lời lệch đề ngay từ đầu? Mọi thứ bắt đầu từ việc đọc đề đúng."
+      "next": "Biết giám khảo tìm gì rồi, câu hỏi tiếp theo là: làm sao để không trả lời lệch đề ngay từ đầu? Mọi thứ bắt đầu từ việc đọc đề đúng.",
+      "remember": [
+        "4 tiêu chí ngang nhau: **Task Response, Coherence, Lexical, Grammar**.",
+        "Band 7 Task Response cần lập trường **rõ xuyên suốt** và ý được mở rộng.",
+        "**Lỗi gây trần** (bỏ phần đề, không lập trường, chỉ liệt kê) nặng hơn lỗi câu chữ.",
+        "Gặp một mẹo mới, hỏi: **nó giúp tiêu chí nào?**"
+      ]
     },
     {
       "id": "phan-tich-de",
@@ -383,7 +406,9 @@
         {
           "kind": "teach",
           "items": [
-            "Phần lớn bài bị chặn trần không phải vì viết kém, mà vì **trả lời một câu hỏi khác** với câu đề hỏi. Ở bài trước ta thấy bỏ một phần đề là mất trần. Bài này là cách phòng tránh: một quy trình đọc đề cố định."
+            "Phần lớn bài bị chặn trần không phải vì viết kém, mà vì **trả lời một câu hỏi khác** với câu đề hỏi.",
+            "Ở bài trước, ta đã thấy bỏ sót một phần đề là bị khóa Task Response. Bài này là cách phòng tránh: một **quy trình đọc đề cố định** mất khoảng 2–3 phút, làm theo đúng thứ tự dưới đây.",
+            "Mỗi bước trả lời một câu hỏi: đây là dạng gì, từ nào đang gài yêu cầu riêng, có mấy phần phải trả lời, lập trường của tôi là gì, và hai thân bài chia việc ra sao."
           ]
         },
         {
@@ -505,7 +530,9 @@
         {
           "kind": "teach",
           "items": [
-            "Câu hỏi cuối: có phải nêu ý kiến không? Câu trả lời nằm trong chính câu hỏi của đề. Nêu ý kiến khi không cần không bị trừ điểm, nhưng **thiếu ý kiến khi đề hỏi** là thiếu một phần đề."
+            "Câu hỏi cuối cùng khi đọc đề: **có phải nêu ý kiến không?** Câu trả lời nằm ngay trong câu hỏi của đề.",
+            "Đề hỏi *To what extent…*, *give your opinion*, *Do the advantages outweigh…* thì bắt buộc có ý kiến. Đề chỉ hỏi *What are the causes / solutions?* thì không cần.",
+            "Nêu ý kiến khi không cần thì không bị trừ điểm. Nhưng **thiếu ý kiến khi đề hỏi** là thiếu một phần đề, tức lỗi gây trần."
           ]
         },
         {
@@ -590,7 +617,13 @@
         }
       ],
       "goal": "Đọc một đề trong 2–3 phút và biết chính xác phải trả lời **mấy phần**, có phải nêu ý kiến không, và từ khóa nào đang \"gài\" một yêu cầu riêng.",
-      "next": "Đọc đề xong, bạn biết phải chứng minh điều gì. Nhưng chứng minh bằng gì? Bài tiếp theo dạy cách biến một ý sơ sài thành một đoạn được \"phát triển\", chỗ phân biệt band 5–6 với band 7."
+      "next": "Đọc đề xong, bạn biết phải chứng minh điều gì. Nhưng chứng minh bằng gì? Bài tiếp theo dạy cách biến một ý sơ sài thành một đoạn được \"phát triển\", chỗ phân biệt band 5–6 với band 7.",
+      "remember": [
+        "Quy trình: **dạng câu hỏi → từ khóa bẫy → đếm số phần → một câu lập trường → phân vai 2 thân bài**.",
+        "*only*: phản đối chỉ cần **một** cách khác; *best*: phải **so sánh**.",
+        "*and*: nêu lập trường cho **từng vế**.",
+        "Đề hỏi ý kiến mà thiếu ý kiến là thiếu một phần đề."
+      ]
     },
     {
       "id": "phat-trien-y",
@@ -623,7 +656,9 @@
         {
           "kind": "teach",
           "items": [
-            "Bước 2 là đào sâu một ý. Kỹ thuật đơn giản nhất: sau mỗi câu, hỏi \"**thì sao?**\" và viết câu trả lời thành câu tiếp theo. Mỗi bước đưa người đọc đi xa hơn một nấc."
+            "Bước 2 là **đào sâu một ý**. Kỹ thuật đơn giản nhất: sau mỗi câu, hỏi \"**thì sao?**\" và viết câu trả lời thành câu tiếp theo.",
+            "Mỗi lần hỏi, lập luận đi xa thêm một nấc: từ một sự việc đến hệ quả của nó, rồi đến hệ quả cho một đối tượng khác. Ba nấc thường là đủ để một ý được xem là \"phát triển trọn vẹn\".",
+            "Sơ đồ dưới đây chạy từng bước một ví dụ về làm việc từ xa."
           ]
         },
         {
@@ -657,7 +692,9 @@
         {
           "kind": "teach",
           "items": [
-            "Ngược lại với chuỗi trên là lỗi phổ biến nhất ở band 5.5: câu sau **nói lại** câu trước bằng lời khác. Đọc ví dụ dưới và tìm xem câu thứ hai thêm được thông tin gì."
+            "Ngược lại với chuỗi *So what?* là lỗi phổ biến nhất ở band 5.5: **câu sau nói lại câu trước** bằng lời khác.",
+            "Câu kiểu này trông như phát triển ý vì đoạn văn dài thêm, nhưng người đọc không biết thêm điều gì mới. Giám khảo nhận ra rất nhanh.",
+            "Phép thử: đọc câu thứ hai và hỏi \"câu này thêm thông tin gì so với câu trước?\". Nếu không có gì, hãy thay bằng một hệ quả, một cơ chế hoặc một ví dụ."
           ]
         },
         {
@@ -675,7 +712,9 @@
         {
           "kind": "teach",
           "items": [
-            "Khi đã có ý và biết cách đào sâu, ta ghép chúng thành đoạn. Ba mô hình dưới đây khác nhau ở **độ sâu** và **số ý**: chọn mô hình theo đề, không phải theo thói quen."
+            "Khi đã có ý và biết cách đào sâu, ta ghép chúng thành **đoạn văn**.",
+            "Ba mô hình dưới đây khác nhau ở **độ sâu** và **số ý**: một ý đi rất sâu, hai ý mỗi ý có hệ quả, hoặc một đoạn phản biện. Không có mô hình nào \"tốt nhất\": chọn theo đề.",
+            "Ví dụ đề so sánh A và B hợp với mô hình một ý (một tiêu chí, đi sâu); đề nguyên nhân – giải pháp hợp với mô hình hai ý."
           ]
         },
         {
@@ -713,7 +752,9 @@
         {
           "kind": "teach",
           "items": [
-            "Ví dụ là chất liệu phát triển ý. Nhưng ví dụ chỉ có giá trị khi nó **chứng minh** câu đứng trước, và đáng tin. Đó là lý do có các ranh giới dưới đây."
+            "Ví dụ là chất liệu để phát triển ý. Nhưng ví dụ chỉ có giá trị khi nó **chứng minh** được câu đứng trước nó, và khi giám khảo **tin** nó.",
+            "Ví dụ giả định cụ thể (một gia đình, một học sinh, một công ty) hoàn toàn được chấp nhận. Thứ làm hỏng ví dụ là **số liệu bịa cụ thể**: con số càng chính xác giả tạo, người đọc càng nghi ngờ.",
+            "Ranh giới bên dưới cho biết được làm gì và nên tránh gì."
           ]
         },
         {
@@ -761,7 +802,8 @@
         {
           "kind": "teach",
           "items": [
-            "Bảng cuối tóm tắt cả bài theo thang điểm. Hãy dùng nó để tự chấm đoạn văn của mình: đoạn đang dừng ở \"nhắc lại\", \"giải thích\" hay \"mở rộng và hỗ trợ\"?"
+            "Bảng cuối tóm tắt cả bài theo thang điểm, từ 5.5 đến 8+.",
+            "Hãy dùng nó để **tự chấm** đoạn văn của mình: đoạn đang dừng ở mức \"câu sau nhắc lại câu trước\", \"có giải thích nhưng còn quy chụp\", hay \"mọi ý được mở rộng và hỗ trợ\"? Chỗ bạn đang đứng cho biết bước luyện tiếp theo."
           ]
         },
         {
@@ -803,7 +845,13 @@
         }
       ],
       "goal": "Tự tìm ý cho đề lạ bằng **lăng kính đối tượng**, và phát triển một ý thành chuỗi lập luận bằng câu hỏi *So what?*",
-      "next": "Có ý sâu rồi, nhưng các câu phải nối với nhau thế nào để người đọc trôi theo mà không vấp? Bài tiếp theo bàn về liên kết, nơi nhiều bài mất điểm vì dùng từ nối quá tay."
+      "next": "Có ý sâu rồi, nhưng các câu phải nối với nhau thế nào để người đọc trôi theo mà không vấp? Bài tiếp theo bàn về liên kết, nơi nhiều bài mất điểm vì dùng từ nối quá tay.",
+      "remember": [
+        "Tìm ý bằng **lăng kính đối tượng**: cá nhân, doanh nghiệp, xã hội, quốc gia, môi trường, ngắn hạn và dài hạn.",
+        "Đào sâu bằng **So what?**: mỗi câu là hệ quả của câu trước.",
+        "Câu sau **nhắc lại** câu trước là dấu hiệu band 5.5.",
+        "Ví dụ giả định cụ thể thì được; **số liệu bịa** thì không."
+      ]
     },
     {
       "id": "lien-ket",
@@ -816,12 +864,9 @@
           "kind": "teach",
           "items": [
             "Ở bài trước, chuỗi *So what?* cho bạn những câu nối tiếp nhau về ý. Bài này lo phần còn lại: làm sao để **người đọc thấy** mối nối đó mà không cần biển báo.",
-            "Nghịch lý là: càng nhiều từ nối, bài càng có vẻ máy móc. Thang chấm band 9 mô tả liên kết dùng tự nhiên đến mức **không gây chú ý**."
+            "Nghịch lý là: càng nhiều từ nối, bài càng có vẻ máy móc. Thang chấm mô tả bài band 9 là bài dùng liên kết **tự nhiên đến mức không gây chú ý**, còn bài câu nào cũng mở bằng *Moreover, Furthermore* bị xem là máy móc.",
+            "Nguyên tắc của cả bài: **liên kết bằng ý và từ quy chiếu, ít dùng từ nối**. Ví dụ ngay dưới đây cho thấy cùng một nội dung, viết theo hai cách."
           ]
-        },
-        {
-          "kind": "text",
-          "md": "Band descriptor mô tả bài band 9 là bài dùng liên kết **tự nhiên đến mức không gây chú ý**. Bài câu nào cũng mở bằng *Moreover, Furthermore* bị xem là máy móc. Nguyên tắc: **liên kết bằng ý và từ quy chiếu, ít dùng từ nối.**"
         },
         {
           "kind": "compare",
@@ -843,7 +888,9 @@
         {
           "kind": "teach",
           "items": [
-            "Mười công cụ dưới đây là \"kim khâu\". Bạn không cần dùng hết trong một bài; chỉ cần mỗi câu mới **bám** vào câu trước bằng một trong số chúng."
+            "Mười công cụ dưới đây là **\"kim khâu\"**: mỗi cái khâu câu sau vào câu trước mà không cần từ nối.",
+            "Bạn không cần dùng hết trong một bài. Mục tiêu đơn giản hơn: **mỗi câu mới phải bám vào câu trước** bằng một trong số chúng, bằng một từ quy chiếu, một danh từ tóm tắt hay một quan hệ nhân quả.",
+            "Bật **Tự kiểm tra** để che khung câu và thử nhớ lại từ ví dụ."
           ]
         },
         {
@@ -913,7 +960,9 @@
         {
           "kind": "teach",
           "items": [
-            "Một chỗ hay vướng: câu mở bằng *And, But, So*. Đây không phải lỗi ngữ pháp, nhưng trong bài thi chúng thường là dấu hiệu hai câu đáng ra nên gộp. Thứ tự sửa dưới đây giúp bạn sửa mà không biến bài thành chuỗi *However*."
+            "Một chỗ hay vướng: câu mở bằng *And, But, So*.",
+            "Đây **không phải lỗi ngữ pháp**, và người bản ngữ vẫn viết như vậy. Nhưng trong bài thi, nó thường là dấu hiệu hai câu ngắn đáng ra nên gộp thành một câu phức. Gộp lại vừa mạch hơn, vừa tăng độ đa dạng câu cho tiêu chí Grammar.",
+            "Thứ tự sửa dưới đây giúp bạn sửa mà không biến bài thành một chuỗi *However, Therefore*, tức là đổi một kiểu máy móc lấy một kiểu máy móc khác."
           ]
         },
         {
@@ -965,7 +1014,8 @@
         {
           "kind": "teach",
           "items": [
-            "Đoạn mẫu cuối bài dùng gần như mọi công cụ ở trên mà không có một chữ *Moreover*. Hãy dùng phần giải phẫu bên dưới để thấy từng câu bám vào câu trước thế nào."
+            "Đoạn mẫu cuối bài dùng gần như mọi công cụ ở trên **mà không có một chữ *Moreover***.",
+            "Hãy đi qua phần giải phẫu bên dưới và để ý một điều: mỗi câu đều **mở bằng thứ vừa được nhắc ở câu trước** (*this shift*, *the decline in bargaining power*, *these jobs*). Đó là bí quyết của liên kết tự nhiên."
           ]
         },
         {
@@ -974,7 +1024,7 @@
             {
               "role": "Luận điểm",
               "text": "Automation is rapidly replacing routine jobs in manufacturing.",
-              "note": "Câu chủ đề nêu hiện tượng."
+              "note": "Câu chủ đề nêu một **hiện tượng** cụ thể. Câu này chưa cần liên kết gì; nhiệm vụ của nó là cho các câu sau một thứ để bám vào."
             },
             {
               "role": "Quy chiếu",
@@ -994,7 +1044,7 @@
             {
               "role": "Kết đoạn",
               "text": "It is for this reason that retraining programmes should accompany any push towards automation.",
-              "note": "*It is for this reason* kéo cả chuỗi về một kết luận chính sách."
+              "note": "*It is for this reason* kéo cả chuỗi nhân quả phía trên về **một kết luận**. Câu kết đoạn không thêm ý mới, mà cho thấy cả đoạn dẫn đến đâu."
             }
           ],
           "title": "Giải phẫu đoạn mẫu"
@@ -1014,7 +1064,13 @@
         }
       ],
       "goal": "Nối câu bằng **ý và từ quy chiếu** thay vì chuỗi *Moreover, Furthermore*, và biết vì sao cách này được điểm Coherence cao hơn.",
-      "next": "Nền tảng đã đủ: khung, tiêu chí, đọc đề, phát triển ý, liên kết. Từ bài sau, ta áp tất cả vào từng dạng đề, bắt đầu với dạng gặp nhiều nhất: Opinion."
+      "next": "Nền tảng đã đủ: khung, tiêu chí, đọc đề, phát triển ý, liên kết. Từ bài sau, ta áp tất cả vào từng dạng đề, bắt đầu với dạng gặp nhiều nhất: Opinion.",
+      "remember": [
+        "Liên kết bằng **ý và từ quy chiếu**, ít dùng từ nối.",
+        "*This / such + danh từ tóm tắt*, *which in turn*, thông tin cũ trước, mới sau.",
+        "Câu mở bằng *And / But / So*: **gộp câu** trước, rồi mới nghĩ đến từ nối.",
+        "Không mở mọi câu bằng *Moreover, Furthermore*."
+      ]
     },
     {
       "id": "opinion",
@@ -1024,19 +1080,119 @@
       "source": "course",
       "blocks": [
         {
-          "kind": "teach",
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Trước khi học cách làm, hãy nhìn vài đề thật. Để ý câu hỏi cuối luôn là *To what extent do you agree or disagree?*, nhưng **mỗi đề gài một từ khóa khác nhau**, và từ khóa đó quyết định bài phải chứng minh gì."
+        },
+        {
+          "kind": "prompts",
           "items": [
-            "Đây là bài đầu tiên áp nền tảng vào một dạng đề cụ thể. Nhớ lại bài Phân tích đề: từ khóa quyết định ta phải chứng minh gì. Ở dạng Opinion, câu hỏi chính là \"**đồng ý đến mức nào**\", nên việc đầu tiên là chọn lập trường."
+            {
+              "type": "Should",
+              "q": "Some people believe that university education should be free for every student. To what extent do you agree or disagree?",
+              "note": "Từ khóa: *should*. Bạn chọn nên, không nên, hay nên có điều kiện."
+            },
+            {
+              "type": "Only way",
+              "q": "The only way to reduce traffic congestion in big cities is to build more public transport. To what extent do you agree or disagree?",
+              "note": "Từ khóa: *only*. Đề khẳng định không có cách nào khác."
+            },
+            {
+              "type": "Best way",
+              "q": "Some people believe that the best way to reduce youth unemployment is to increase the number of university places. To what extent do you agree or disagree?",
+              "note": "Từ khóa: *best*. Đề khẳng định cách này tốt hơn mọi cách khác. Đây là đề của bài mẫu cuối trang."
+            },
+            {
+              "type": "Từ tuyệt đối",
+              "q": "Children should never be allowed to use smartphones at school. To what extent do you agree or disagree?",
+              "note": "Từ khóa: *never*. Một phản ví dụ là đủ làm lung lay nhận định."
+            }
           ]
         },
         {
-          "kind": "text",
-          "md": "Dạng *To what extent do you agree or disagree?* Khác với Discussion, ở đây **không bắt buộc** bàn phía bên kia; nhắc đến nó qua một đoạn phản biện là lựa chọn. Nếu có phản biện, **nhượng bộ và bẻ gãy nằm gọn trong một đoạn**, đoạn còn lại dành cho lý do chính. *Should* không phải một dạng đề riêng mà là đặc điểm nội dung, nên các lựa chọn dưới đây cũng dùng được cho đề Discussion có *should*."
+          "kind": "part",
+          "title": "Hướng tư duy: đề thật sự hỏi gì",
+          "md": "Mọi đề Opinion hỏi cùng một câu: **đồng ý đến mức nào**. Nhưng \"đồng ý\" với cái gì thì tùy từ khóa. Bước này giúp bạn biến câu hỏi chung chung thành một việc cụ thể cần chứng minh."
         },
         {
           "kind": "teach",
           "items": [
-            "Bốn lựa chọn dưới đây đều được điểm cao nếu nêu rõ ở mở bài và giữ đến kết bài. Lập trường \"có điều kiện\" không phải là né: nó dứt khoát, chỉ là dứt khoát theo từng trường hợp."
+            "Đây là bài đầu tiên áp nền tảng vào một dạng đề cụ thể.",
+            "Nhớ lại bài Phân tích đề: **từ khóa quyết định ta phải chứng minh gì**. Ở dạng Opinion (*To what extent do you agree?*), câu hỏi trung tâm là \"đồng ý đến mức nào\". Vì vậy việc đầu tiên là chọn lập trường, rồi mới chọn ý.",
+            "Khác với Discussion, ở đây bạn **không bắt buộc** bàn phía bên kia. Nhắc đến nó qua một đoạn phản biện là một lựa chọn tốt, không phải yêu cầu. Nếu có phản biện, hãy để **nhượng bộ và bẻ gãy nằm gọn trong một đoạn**; đoạn còn lại dành cho lý do chính.",
+            "Một lưu ý nhỏ: *should* không phải một dạng đề riêng mà là đặc điểm nội dung, nên bốn lập trường bên dưới cũng dùng được cho đề Discussion có *should*."
+          ]
+        },
+        {
+          "kind": "chain",
+          "items": [
+            {
+              "label": "Đọc câu hỏi",
+              "md": "To what extent: đề hỏi **mức độ** đồng ý."
+            },
+            {
+              "label": "Gạch chân từ khóa",
+              "md": "*should, only, best, never, always*"
+            },
+            {
+              "label": "Xác định việc phải chứng minh",
+              "md": "Mỗi từ khóa là một phép logic khác nhau."
+            },
+            {
+              "label": "Chọn lập trường",
+              "md": "Viết thành một câu trước khi viết mở bài."
+            }
+          ],
+          "title": "Bốn bước đọc đề Opinion"
+        },
+        {
+          "kind": "table",
+          "title": "Từ khóa quyết định phải chứng minh gì",
+          "columns": [
+            "Từ khóa",
+            "Đề đang khẳng định",
+            "Muốn đồng ý, bạn chứng minh",
+            "Muốn phản đối, bạn chứng minh"
+          ],
+          "rows": [
+            [
+              "**should**",
+              "Một việc **nên** làm",
+              "Lợi ích lớn hơn chi phí",
+              "Tác hại hoặc chi phí lớn hơn, hoặc nên làm cách khác"
+            ],
+            [
+              "**only (way)**",
+              "Không có cách nào khác",
+              "**Mọi** cách khác đều không làm được (rất khó)",
+              "Có **một** cách khác làm được (dễ)"
+            ],
+            [
+              "**best (way)**",
+              "Cách này tốt hơn mọi cách khác",
+              "Các cách khác **kém hơn**",
+              "Có cách **ngang bằng hoặc tốt hơn**"
+            ],
+            [
+              "**always / never / all**",
+              "Đúng trong mọi trường hợp",
+              "Không có ngoại lệ (rất khó)",
+              "Có **một** ngoại lệ (dễ)"
+            ]
+          ],
+          "core": true
+        },
+        {
+          "kind": "part",
+          "title": "Dạng con 1: Đề Should",
+          "md": "Đề *should* là dạng phổ biến nhất. Không có từ khóa logic nào gài bẫy, nên trọng tâm là **chọn một trong bốn lập trường** và giữ nó nhất quán từ mở bài đến kết bài."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Với đề *Should*, có bốn lập trường. Cả bốn đều được điểm cao nếu **nêu rõ ở mở bài và giữ đến kết bài**.",
+            "Lập trường \"có điều kiện\" không phải là né tránh: nó dứt khoát, chỉ là dứt khoát **theo từng trường hợp**. Ví dụ \"nên với thành phố lớn, không nên với vùng nông thôn\" vẫn là một câu trả lời rõ ràng.",
+            "Bảng dưới cho biết hai thân bài chia việc thế nào với từng lập trường."
           ]
         },
         {
@@ -1072,9 +1228,26 @@
           ]
         },
         {
+          "kind": "list",
+          "title": "Bốn câu lập trường cho cùng một đề: *University education should be free for every student*",
+          "items": [
+            "**Nên:** *I strongly agree that university education should be free, since it benefits both individual students and society as a whole.*",
+            "**Không nên:** *I disagree that university should be free for everyone, because the cost would fall on taxpayers who never attend.*",
+            "**Phản biện:** *Although free tuition would widen access, I believe the money would be better spent on schools, where inequality begins.*",
+            "**Có điều kiện:** *University should be free for students from low-income families, but those who can afford fees should continue to pay them.*"
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Dạng con 2 và 3: Only way và Best way",
+          "md": "Hai từ này nghe giống nhau nhưng là **hai phép logic khác hẳn**. Nhầm chúng là lỗi lệch đề phổ biến nhất của dạng Opinion, nên ta học chúng cạnh nhau."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Bây giờ đến phần hay nhầm nhất. *Only* và *best* nghe giống nhau nhưng là hai phép logic khác hẳn: một cái hỏi \"có hoạt động không\", cái kia hỏi \"hoạt động **tốt hơn** không\". Vì vậy cách đồng ý và phản đối cũng khác nhau."
+            "Bây giờ đến phần hay nhầm nhất. *Only* và *best* nghe giống nhau, nhưng là **hai phép logic khác hẳn**.",
+            "*Only way* hỏi \"có cách nào khác **hoạt động được** không?\". *Best way* hỏi \"có cách nào khác **tốt hơn hoặc ngang bằng** không?\". Vì vậy cách đồng ý và cách phản đối cũng khác nhau.",
+            "Điều chung cho cả hai: chỉ ra nhược điểm của phương án trong đề **không đủ** để phản đối. Sơ đồ dưới đây tóm tắt sự bất đối xứng đó."
           ]
         },
         {
@@ -1128,9 +1301,93 @@
           ]
         },
         {
+          "kind": "compare",
+          "bad": "Đề: *The only way to reduce traffic is to build more public transport.*\nBài: Public transport is very expensive to build and takes many years to complete. Therefore, it is not the only way.",
+          "good": "Bài: Public transport can certainly help, but ==congestion charges have also reduced traffic in cities such as London and Singapore((1))==. Since at least one other approach works, ==public transport cannot be the only way((2))==.",
+          "notes": [
+            "Phản đối *only* chỉ cần **một** cách khác hoạt động được.",
+            "Nêu nhược điểm (đắt, lâu) không làm phương án mất tính \"duy nhất\". Bản trái đi sai hướng."
+          ],
+          "title": "Phản đối Only way: nhược điểm hay cách khác?"
+        },
+        {
           "kind": "text",
           "title": "Đồng ý Best way: bóc tách phương án thay thế",
           "md": "Dành thân bài 2 để điểm qua 2–3 phương án thay thế, mỗi phương án một câu giải thích vì sao **kém hơn**. Cách này trả lời trực tiếp chữ *best* thay vì chỉ liệt kê lợi ích của phương án trong đề."
+        },
+        {
+          "kind": "compare",
+          "bad": "Đề: *Reading books is the best way to improve vocabulary.*\nBài (đồng ý): Reading books exposes learners to many new words and shows how they are used in context. It is also enjoyable.",
+          "good": "Bài (đồng ý): Reading exposes learners to words in context. ==Vocabulary apps, by contrast, teach words in isolation((1))==, and ==films rarely use the formal vocabulary learners need((2))==, so reading remains the most effective option.",
+          "notes": [
+            "Đồng ý *best* là chứng minh các cách khác **kém hơn**.",
+            "Mỗi phương án thay thế một câu giải thích vì sao kém hơn. Bản trái chỉ liệt kê lợi ích của sách, không so sánh gì cả."
+          ],
+          "title": "Đồng ý Best way: liệt kê lợi ích hay so sánh?"
+        },
+        {
+          "kind": "part",
+          "title": "Dàn ý và bài mẫu",
+          "md": "Giờ ghép mọi thứ lại. Bài mẫu dưới đây trả lời đề Best way thứ ba ở Bước 1, chọn lập trường **phản đối**."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Bài mẫu cuối trang **phản đối** chữ *best*.",
+            "Hãy để ý hai thân bài làm hai việc khác nhau. **Thân bài 1** nhượng bộ (*It is true that*), rồi bẻ lại bằng cách chỉ ra **giả định ngầm** của phía kia (*This argument assumes that*). **Thân bài 2** đưa ra một phương án **tốt hơn**, đúng thứ chữ *best* đòi hỏi.",
+            "Lập trường ở mở bài và kết bài trùng khớp hoàn toàn."
+          ]
+        },
+        {
+          "kind": "steps",
+          "title": "Dàn ý của bài mẫu",
+          "items": [
+            {
+              "title": "Mở bài",
+              "md": "Paraphrase đề, rồi nêu lập trường: phản đối chữ *best*, kèm lý do ngắn (không khớp nhu cầu nhà tuyển dụng)."
+            },
+            {
+              "title": "Thân bài 1: nhượng bộ rồi bẻ",
+              "md": "Thừa nhận bằng đại học có ích, rồi chỉ ra **giả định ngầm** (có đủ việc cho cử nhân) và vì sao nó không đứng vững."
+            },
+            {
+              "title": "Thân bài 2: phương án tốt hơn",
+              "md": "Đào tạo nghề gắn với doanh nghiệp, có ví dụ cụ thể. Đây là phần trả lời trực tiếp chữ *best*."
+            },
+            {
+              "title": "Kết bài",
+              "md": "Nhắc lại đúng lập trường ở mở bài, kèm lý do."
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu: Best way, phản đối",
+          "prompt": "Some people believe that the best way to reduce youth unemployment is to increase the number of university places. To what extent do you agree or disagree?",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "Youth unemployment remains a persistent concern in many countries, and expanding access to higher education is often proposed as the answer. While more university places may help some young people, I disagree that this is the most effective approach, since it does little to close the gap between what graduates learn and what employers need."
+            },
+            {
+              "label": "Thân bài 1",
+              "en": "It is true that a degree can improve an individual's job prospects. Graduates tend to earn more over their careers, and professions such as medicine and law are closed to those without one. This argument, however, assumes that suitable jobs exist and that degrees prepare students for them. In many economies, neither condition holds. When university places expand faster than the demand for graduate labour, the result is not fewer unemployed young people but more unemployed graduates, many of whom end up in jobs that do not require their qualifications. Expanding universities may therefore shift the problem rather than solve it."
+            },
+            {
+              "label": "Thân bài 2",
+              "en": "A more effective strategy would be to strengthen vocational training and apprenticeships designed together with employers. Take for example a programme in which logistics firms help to write the curriculum and offer paid placements in the final year. Students on such a programme acquire skills that are in demand, and employers gain recruits they have already trained, which lowers the risk of hiring. This approach also reaches young people who are unlikely to attend university at all, a group that further spending on higher education would largely miss."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, increasing university places is not the best way to tackle youth unemployment, because it does not ensure that graduates have the skills employers seek. Training linked directly to the labour market offers a more reliable route into work."
+            }
+          ],
+          "note": "Thân bài 1 là đoạn phản biện: nhượng bộ (*It is true that*), nêu giả định ngầm (*assumes that*), chỉ ra giả định không đứng vững. Thân bài 2 đưa phương án **tốt hơn**, đúng yêu cầu để phản đối chữ *best*. Lập trường ở mở bài và kết bài trùng khớp."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu dưới đây đi theo đúng các bước vừa học: nêu lợi ích cho hai nhóm (Should), phản đối *only*, so sánh với phương án khác (Best). Dùng chúng như bước lập luận, đổi cách diễn đạt mỗi bài."
         },
         {
           "kind": "frames",
@@ -1163,9 +1420,15 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Lỗi thường gặp và tự kiểm tra",
+          "md": "Cuối cùng, kiểm tra lại bằng những lỗi hay gặp nhất của dạng này, rồi thử một câu hỏi nhanh."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Các lỗi dưới đây đều là hậu quả của việc bỏ qua logic vừa học. Đọc cột \"Lý do\" trước, rồi tự đoán bản sửa."
+            "Các lỗi dưới đây đều là hậu quả của việc **bỏ qua logic vừa học**: so sánh khi đề không hỏi, không so sánh khi đề hỏi, nhượng bộ dài hơn phần bẻ gãy.",
+            "Cách học hiệu quả: che cột \"Đúng\", đọc cột \"Sai\" và cột \"Lý do\", rồi tự sửa trước khi nhìn đáp án."
           ]
         },
         {
@@ -1206,36 +1469,6 @@
           ]
         },
         {
-          "kind": "teach",
-          "items": [
-            "Bài mẫu cuối trang phản đối chữ *best*. Hãy để ý cách thân bài 1 nhượng bộ rồi bẻ lại bằng **giả định ngầm**, còn thân bài 2 đưa ra một phương án **tốt hơn**, đúng thứ chữ *best* đòi hỏi."
-          ]
-        },
-        {
-          "kind": "essay",
-          "title": "Bài mẫu: Best way, phản đối",
-          "prompt": "Some people believe that the best way to reduce youth unemployment is to increase the number of university places. To what extent do you agree or disagree?",
-          "paragraphs": [
-            {
-              "label": "Mở bài",
-              "en": "Youth unemployment remains a persistent concern in many countries, and expanding access to higher education is often proposed as the answer. While more university places may help some young people, I disagree that this is the most effective approach, since it does little to close the gap between what graduates learn and what employers need."
-            },
-            {
-              "label": "Thân bài 1",
-              "en": "It is true that a degree can improve an individual's job prospects. Graduates tend to earn more over their careers, and professions such as medicine and law are closed to those without one. This argument, however, assumes that suitable jobs exist and that degrees prepare students for them. In many economies, neither condition holds. When university places expand faster than the demand for graduate labour, the result is not fewer unemployed young people but more unemployed graduates, many of whom end up in jobs that do not require their qualifications. Expanding universities may therefore shift the problem rather than solve it."
-            },
-            {
-              "label": "Thân bài 2",
-              "en": "A more effective strategy would be to strengthen vocational training and apprenticeships designed together with employers. Take for example a programme in which logistics firms help to write the curriculum and offer paid placements in the final year. Students on such a programme acquire skills that are in demand, and employers gain recruits they have already trained, which lowers the risk of hiring. This approach also reaches young people who are unlikely to attend university at all, a group that further spending on higher education would largely miss."
-            },
-            {
-              "label": "Kết bài",
-              "en": "In conclusion, increasing university places is not the best way to tackle youth unemployment, because it does not ensure that graduates have the skills employers seek. Training linked directly to the labour market offers a more reliable route into work."
-            }
-          ],
-          "note": "Thân bài 1 là đoạn phản biện: nhượng bộ (*It is true that*), nêu giả định ngầm (*assumes that*), chỉ ra giả định không đứng vững. Thân bài 2 đưa phương án **tốt hơn**, đúng yêu cầu để phản đối chữ *best*. Lập trường ở mở bài và kết bài trùng khớp."
-        },
-        {
           "kind": "mcq",
           "q": "Đề: *Is reading books the best way to improve vocabulary?* Bạn muốn **đồng ý**. Thân bài 2 nên làm gì?",
           "options": [
@@ -1245,10 +1478,27 @@
           ],
           "answer": 1,
           "explain": "Đồng ý *best* là chứng minh các cách khác **kém hơn**. Liệt kê lợi ích của sách không so sánh gì cả."
+        },
+        {
+          "kind": "mcq",
+          "q": "Đề: *The only way to improve public health is to make healthy food cheaper.* Câu nào **phản đối đúng logic**?",
+          "options": [
+            "Healthy food is expensive to subsidise.",
+            "Regular exercise programmes in schools have also improved public health, so cheaper food is not the only way.",
+            "Many people do not like healthy food."
+          ],
+          "answer": 1,
+          "explain": "Phản đối *only* chỉ cần một cách khác hoạt động được. A và C chỉ nêu khó khăn của phương án trong đề."
         }
       ],
       "goal": "Chọn một trong bốn lập trường cho đề *Should*, và xử lý đúng logic của **Only way** và **Best way**, hai từ khóa khiến nhiều bài lệch đề.",
-      "next": "Opinion cho phép bạn chỉ bàn một phía. Dạng tiếp theo, Discussion, bắt bạn bàn **cả hai** quan điểm, và đó là chỗ nhiều bài mất cân đối."
+      "next": "Opinion cho phép bạn chỉ bàn một phía. Dạng tiếp theo, Discussion, bắt bạn bàn **cả hai** quan điểm, và đó là chỗ nhiều bài mất cân đối.",
+      "remember": [
+        "Đề *Should*: 4 lập trường (**nên, không nên, phản biện, có điều kiện**), giữ nhất quán từ mở bài đến kết bài.",
+        "**Only way**: phản đối chỉ cần một cách khác hoạt động được.",
+        "**Best way**: phản đối cần một cách **ngang bằng hoặc tốt hơn**; đồng ý thì chứng minh cách khác **kém hơn**.",
+        "Nhược điểm của A không đủ để phản đối cả hai."
+      ]
     },
     {
       "id": "discussion",
@@ -1258,14 +1508,68 @@
       "source": "course",
       "blocks": [
         {
-          "kind": "text",
-          "md": "Discussion và Opinion dùng chung cách tiếp cận, và đề so sánh A với B dùng chung bốn lựa chọn lập trường. **Khác biệt duy nhất của Discussion**: bắt buộc bàn cả quan điểm mình không theo, giải thích được vì sao có người nghĩ vậy, và hai bên được trình bày tương đối cân bằng. Vì vậy ở dạng này **được dành cả một đoạn** cho quan điểm đối lập, miễn đoạn đó giải thích chứ không chỉ nêu ra."
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Đề Discussion luôn có **hai quan điểm** và câu lệnh *Discuss both views and give your opinion*. Một biến thể gần là đề so sánh A với B (*Which is better…?*)."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Hai quan điểm",
+              "q": "Some people believe that students should go to university immediately after finishing school, while others think they should first spend a year working or travelling. Discuss both views and give your opinion.",
+              "note": "Đề của bài mẫu cuối trang."
+            },
+            {
+              "type": "Hai quan điểm",
+              "q": "Some say that governments should spend money on space exploration, while others think the money should be used to solve problems on Earth. Discuss both views and give your opinion."
+            },
+            {
+              "type": "So sánh A–B",
+              "q": "Is it better for children to grow up in the countryside or in a big city?",
+              "note": "Không có chữ \"both views\", nhưng logic giống hệt: so sánh hai phương án."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: hai việc bắt buộc",
+          "md": "Discussion đòi hai việc cùng lúc: **bàn thật cả hai phía** và **vẫn có ý kiến riêng**. Thiếu một trong hai là thiếu một phần đề."
         },
         {
           "kind": "teach",
           "items": [
-            "Bốn lập trường ở Opinion dùng được ở đây. Điểm khác nằm ở **thân bài**: phía mình không chọn vẫn phải được trình bày thật, giải thích được vì sao có người nghĩ vậy."
+            "Bốn lập trường ở bài Opinion dùng được ở đây.",
+            "Điểm khác nằm ở **thân bài**: phía mình không chọn vẫn phải được trình bày **thật**, nghĩa là giải thích được vì sao có người nghĩ vậy, không chỉ nêu ra một câu rồi bỏ đó. Hai phía cũng nên có dung lượng tương đối cân bằng.",
+            "Lý do: đề yêu cầu *discuss both views*. Một phía bị bàn sơ sài là một phần đề bị trả lời mỏng, tức Task Response khó vượt 6."
           ]
+        },
+        {
+          "kind": "chain",
+          "items": [
+            {
+              "label": "Hiểu phía A",
+              "md": "Vì sao có người nghĩ vậy?"
+            },
+            {
+              "label": "Hiểu phía B",
+              "md": "Vì sao có người nghĩ ngược lại?"
+            },
+            {
+              "label": "Tìm tiêu chí chung",
+              "md": "Đặt hai phía lên cùng một thước đo."
+            },
+            {
+              "label": "Nêu ý kiến",
+              "md": "Ngay ở mở bài, nhắc lại ở kết bài."
+            }
+          ],
+          "title": "Tư duy cho một đề Discussion"
+        },
+        {
+          "kind": "part",
+          "title": "Chọn lập trường",
+          "md": "Bốn lập trường ở bài Opinion dùng được ở đây. Điều quan trọng: ba lập trường \"mềm\" (không bên nào hơn, làm cả hai, chia theo hoàn cảnh) **không phải là né**, nếu bạn nêu rõ tiêu chí."
         },
         {
           "kind": "table",
@@ -1310,9 +1614,26 @@
           "md": "Không bên nào hơn, làm cả hai, và chia theo hoàn cảnh đều là lập trường **dứt khoát**, nếu nêu ngay ở mở bài và nói rõ lý do hoặc tiêu chí chia. Né là khi người đọc đến kết bài vẫn không biết người viết đứng ở đâu."
         },
         {
+          "kind": "list",
+          "title": "Bốn câu lập trường cho đề gap year",
+          "items": [
+            "**Chọn một bên:** *Although a gap year can broaden students' horizons, I believe most school leavers benefit more from starting university straight away.*",
+            "**Không bên nào hơn:** *Each option serves a different purpose: one builds academic momentum, the other life experience.*",
+            "**Làm cả hai:** *These choices need not be exclusive, since students can travel during long summer breaks while still at university.*",
+            "**Chia theo hoàn cảnh:** *In my view, the better choice depends largely on how clear a student's goals are.* (lập trường của bài mẫu)"
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "So sánh hai phía trên cùng một tiêu chí",
+          "md": "Đây là kỹ năng phân biệt bài band 6 với band 7 ở dạng này. Khen mỗi bên một chỗ rồi kết luận thì chưa phải so sánh."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Khi so sánh A với B, cạm bẫy lớn nhất là khen A ở một chỗ, khen B ở chỗ khác, rồi kết luận A hơn. Phép so sánh chỉ có nghĩa khi cả hai đứng trên **cùng một tiêu chí**."
+            "Khi so sánh A với B, cạm bẫy lớn nhất là **khen A ở một chỗ, khen B ở chỗ khác**, rồi kết luận A hơn.",
+            "Kết luận đó không có cơ sở, vì hai bên chưa từng được đặt cạnh nhau. Phép so sánh chỉ có nghĩa khi cả hai đứng trên **cùng một tiêu chí**: cùng chi phí, cùng sức khỏe, cùng hiệu quả.",
+            "Ví dụ dưới cho thấy cùng nội dung, viết theo hai cách."
           ]
         },
         {
@@ -1358,62 +1679,15 @@
           ]
         },
         {
-          "kind": "frames",
-          "title": "Khung câu",
-          "items": [
-            {
-              "frame": "Supporters of [X] argue that …, and this view is understandable given …",
-              "example": "Supporters of online learning argue that it saves time, and this view is understandable given how long many students spend commuting."
-            },
-            {
-              "frame": "On the question of [tiêu chí], [A] clearly has the advantage, since …",
-              "example": "On the question of cost, public transport clearly has the advantage, since one bus can replace dozens of cars."
-            },
-            {
-              "frame": "[B] can help in this respect, but only to a limited extent, because …",
-              "example": "Short training videos can help in this respect, but only to a limited extent, because new employees cannot ask questions as they watch."
-            },
-            {
-              "frame": "These options are not mutually exclusive; …",
-              "example": "These options are not mutually exclusive; cities can expand cycle lanes and improve bus services at the same time."
-            },
-            {
-              "frame": "For [nhóm 1], [A] is the better choice. For [nhóm 2], however, …",
-              "example": "For students with a clear career goal, a specialised degree is the better choice. For those who are still undecided, however, a broader programme keeps more options open."
-            }
-          ]
-        },
-        {
-          "kind": "pitfalls",
-          "title": "Lỗi thường gặp",
-          "core": true,
-          "items": [
-            {
-              "wrong": "Đoạn 1 khen A, đoạn 2 khen B, kết luận A hơn.",
-              "right": "Đặt A và B lên cùng tiêu chí trong mỗi đoạn.",
-              "why": "Không có so sánh trực tiếp thì kết luận không có cơ sở."
-            },
-            {
-              "wrong": "Discussion: nêu quan điểm phía kia trong một câu rồi bỏ đó.",
-              "right": "Giải thích vì sao có người nghĩ vậy, rồi mới nêu giới hạn.",
-              "why": "Một view không được bàn tử tế: Task Response bị giới hạn ở band 5–6."
-            },
-            {
-              "wrong": "Discussion: một bên 180 từ, bên kia 50 từ.",
-              "right": "Hai bên tương đối cân bằng.",
-              "why": "Một phần được bàn đầy đủ hơn hẳn phần kia: dấu hiệu band 6."
-            },
-            {
-              "wrong": "Discussion: bàn hai quan điểm nhưng không nêu ý kiến.",
-              "right": "Nêu ý kiến ở mở bài và kết bài.",
-              "why": "Đề hỏi *give your opinion*. Thiếu ý kiến là thiếu một phần đề."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu trả lời đề gap year ở Bước 1 với lập trường **chia theo hoàn cảnh**. Hãy đi qua từng câu, rồi đọc toàn bài."
         },
         {
           "kind": "teach",
           "items": [
-            "Bài mẫu chọn lập trường \"chia theo hoàn cảnh\". Dùng phần giải phẫu để thấy tiêu chí chia (mức độ chắc chắn về mục tiêu) xuất hiện ở mở bài, đi qua hai thân bài, và quay lại ở kết bài."
+            "Bài mẫu chọn lập trường **chia theo hoàn cảnh**: lựa chọn tốt hơn phụ thuộc vào việc học sinh đã rõ mục tiêu hay chưa.",
+            "Hãy dùng phần giải phẫu để theo dõi tiêu chí chia đó: nó xuất hiện ở **mở bài**, đi qua **hai thân bài** (mỗi đoạn gắn một quan điểm với một nhóm học sinh), và quay lại ở **kết bài**. Đó là cách một lập trường có điều kiện vẫn \"rõ xuyên suốt\"."
           ]
         },
         {
@@ -1432,7 +1706,7 @@
             {
               "role": "Quan điểm 1",
               "text": "Those who support starting university immediately have good reasons.",
-              "note": "Thân bài 1 trình bày phía thứ nhất một cách công bằng.",
+              "note": "Thân bài 1 trình bày quan điểm thứ nhất **một cách công bằng**: nêu lý do thật của những người ủng hộ, không biến họ thành \"người rơm\" để dễ bác.",
               "br": true
             },
             {
@@ -1443,7 +1717,7 @@
             {
               "role": "Quan điểm 2",
               "text": "On the other hand, a gap year makes considerable sense for students who are uncertain about their future.",
-              "note": "Thân bài 2: phía còn lại, cũng gắn với một nhóm cụ thể.",
+              "note": "Thân bài 2 trình bày quan điểm còn lại, và cũng **gắn nó với một nhóm cụ thể**: học sinh chưa chắc chắn về tương lai. Nhờ vậy hai thân bài đối xứng.",
               "br": true
             },
             {
@@ -1454,7 +1728,7 @@
             {
               "role": "Kết luận",
               "text": "The question is not which option is better in general, but which one suits the individual student.",
-              "note": "Kết bài nhắc lại tiêu chí chia, giữ nguyên lập trường.",
+              "note": "Kết bài nhắc lại **tiêu chí chia** và giữ nguyên lập trường. Câu cuối nâng lên một mức khái quát: câu hỏi không phải bên nào tốt hơn, mà bên nào hợp với từng người.",
               "br": true
             }
           ],
@@ -1485,6 +1759,69 @@
           "note": "Mở bài 3 câu vì phải giới thiệu cả hai quan điểm. Lập trường chia theo **một tiêu chí rõ ràng** (mức độ chắc chắn về mục tiêu), nêu ngay câu cuối mở bài. Mỗi thân bài vừa trình bày một quan điểm, vừa xác định nhóm học sinh mà quan điểm đó đúng."
         },
         {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu dưới đây theo đúng thứ tự một bài Discussion: trình bày quan điểm phía kia một cách công bằng, so sánh trên một tiêu chí, nêu lập trường không loại trừ hoặc chia theo nhóm."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu",
+          "items": [
+            {
+              "frame": "Supporters of [X] argue that …, and this view is understandable given …",
+              "example": "Supporters of online learning argue that it saves time, and this view is understandable given how long many students spend commuting."
+            },
+            {
+              "frame": "On the question of [tiêu chí], [A] clearly has the advantage, since …",
+              "example": "On the question of cost, public transport clearly has the advantage, since one bus can replace dozens of cars."
+            },
+            {
+              "frame": "[B] can help in this respect, but only to a limited extent, because …",
+              "example": "Short training videos can help in this respect, but only to a limited extent, because new employees cannot ask questions as they watch."
+            },
+            {
+              "frame": "These options are not mutually exclusive; …",
+              "example": "These options are not mutually exclusive; cities can expand cycle lanes and improve bus services at the same time."
+            },
+            {
+              "frame": "For [nhóm 1], [A] is the better choice. For [nhóm 2], however, …",
+              "example": "For students with a clear career goal, a specialised degree is the better choice. For those who are still undecided, however, a broader programme keeps more options open."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Lỗi thường gặp và tự kiểm tra",
+          "md": "Ba lỗi lớn nhất của Discussion: so sánh không cùng tiêu chí, bàn một phía quá sơ sài, và quên nêu ý kiến."
+        },
+        {
+          "kind": "pitfalls",
+          "title": "Lỗi thường gặp",
+          "core": true,
+          "items": [
+            {
+              "wrong": "Đoạn 1 khen A, đoạn 2 khen B, kết luận A hơn.",
+              "right": "Đặt A và B lên cùng tiêu chí trong mỗi đoạn.",
+              "why": "Không có so sánh trực tiếp thì kết luận không có cơ sở."
+            },
+            {
+              "wrong": "Discussion: nêu quan điểm phía kia trong một câu rồi bỏ đó.",
+              "right": "Giải thích vì sao có người nghĩ vậy, rồi mới nêu giới hạn.",
+              "why": "Một view không được bàn tử tế: Task Response bị giới hạn ở band 5–6."
+            },
+            {
+              "wrong": "Discussion: một bên 180 từ, bên kia 50 từ.",
+              "right": "Hai bên tương đối cân bằng.",
+              "why": "Một phần được bàn đầy đủ hơn hẳn phần kia: dấu hiệu band 6."
+            },
+            {
+              "wrong": "Discussion: bàn hai quan điểm nhưng không nêu ý kiến.",
+              "right": "Nêu ý kiến ở mở bài và kết bài.",
+              "why": "Đề hỏi *give your opinion*. Thiếu ý kiến là thiếu một phần đề."
+            }
+          ]
+        },
+        {
           "kind": "mcq",
           "q": "Đề Discussion, bạn chọn phía B. Phân bổ nào hợp lý nhất?",
           "options": [
@@ -1497,7 +1834,13 @@
         }
       ],
       "goal": "Bàn hai quan điểm một cách công bằng mà vẫn có ý kiến riêng rõ ràng, và so sánh A với B trên **cùng một tiêu chí**.",
-      "next": "Opinion và Discussion hỏi \"bạn nghĩ gì\". Dạng tiếp theo hỏi \"**bên nào nặng hơn**\": lợi hay hại, tích cực hay tiêu cực. Logic cân đo này có những bẫy riêng."
+      "next": "Opinion và Discussion hỏi \"bạn nghĩ gì\". Dạng tiếp theo hỏi \"**bên nào nặng hơn**\": lợi hay hại, tích cực hay tiêu cực. Logic cân đo này có những bẫy riêng.",
+      "remember": [
+        "Phải bàn **cả hai** quan điểm, giải thích vì sao có người nghĩ vậy, và vẫn **nêu ý kiến**.",
+        "So sánh A với B trên **cùng một tiêu chí**.",
+        "\"Không bên nào hơn\", \"làm cả hai\", \"chia theo hoàn cảnh\" đều là lập trường dứt khoát nếu nêu rõ tiêu chí.",
+        "Hai phía tương đối **cân bằng** về dung lượng."
+      ]
     },
     {
       "id": "adv-disadv",
@@ -1507,9 +1850,41 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Dạng lợi – hại có nhiều biến thể câu hỏi trông gần giống nhau. Đọc kỹ dòng cuối của mỗi đề: **mỗi biến thể đòi một kiểu kết luận khác nhau**."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Outweigh",
+              "q": "In many countries, cash is being replaced by digital payment methods such as cards and mobile apps. Do the advantages of this development outweigh the disadvantages?",
+              "note": "Phải chốt bên nào nặng hơn. Đề của bài mẫu."
+            },
+            {
+              "type": "Positive or negative",
+              "q": "More and more people are choosing to work from home. Is this a positive or negative development?",
+              "note": "Chọn một hướng; được phép kết luận hoàn toàn tích cực hoặc tiêu cực."
+            },
+            {
+              "type": "Discuss adv & disadv",
+              "q": "Many students now study abroad. Discuss the advantages and disadvantages of this trend.",
+              "note": "Bàn cả hai vế; không bắt buộc nêu ý kiến."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: cân, không chỉ liệt kê",
+          "md": "Câu hỏi thật của dạng này thường là **cân**. Bảng dưới cho biết từng biến thể đòi gì; sơ đồ cho thấy đường đi của một bài."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Đề lợi – hại trông dễ vì chỉ cần liệt kê hai phía. Nhưng câu hỏi thật thường là **cân**: *outweigh* nghĩa là bạn phải chứng minh một bên nặng hơn. Đọc kỹ biến thể câu hỏi trước tiên."
+            "Đề lợi – hại trông dễ vì chỉ cần liệt kê hai phía. Nhưng câu hỏi thật thường là **cân**.",
+            "*Do the advantages outweigh the disadvantages?* nghĩa là bạn phải chứng minh **một bên nặng hơn**. Liệt kê ba lợi ích và ba tác hại rồi dừng là chưa trả lời câu hỏi.",
+            "Vì vậy bước đầu tiên là đọc kỹ biến thể câu hỏi trong bảng dưới: mỗi biến thể đòi một kiểu kết luận khác nhau."
           ]
         },
         {
@@ -1541,6 +1916,37 @@
           ]
         },
         {
+          "kind": "chain",
+          "items": [
+            {
+              "label": "Đọc biến thể",
+              "md": "outweigh, positive/negative, hay discuss?"
+            },
+            {
+              "label": "Chọn phán đoán",
+              "md": "Bên nào nặng hơn, và vì sao?"
+            },
+            {
+              "label": "Vế yếu trước",
+              "md": "Trình bày thật, rồi cân."
+            },
+            {
+              "label": "Vế mạnh sau",
+              "md": "Lý do bên mình nặng hơn."
+            },
+            {
+              "label": "Kết luận chốt",
+              "md": "Nhắc lại đúng phán đoán."
+            }
+          ],
+          "title": "Đường đi của một bài lợi – hại"
+        },
+        {
+          "kind": "part",
+          "title": "Chọn lập trường",
+          "md": "Có bốn cách đứng. Cách nào cũng được, miễn kết luận trả lời đúng biến thể câu hỏi."
+        },
+        {
           "kind": "list",
           "title": "Lựa chọn lập trường",
           "items": [
@@ -1551,38 +1957,16 @@
           ]
         },
         {
-          "kind": "teach",
-          "items": [
-            "Bố cục dưới đây đặt **vế yếu trước, vế mạnh sau**. Lý do đơn giản: người đọc nhớ phần cuối nhất, nên bài nên kết thúc ở phía mình chọn."
-          ]
-        },
-        {
-          "kind": "steps",
-          "title": "Bố cục",
-          "core": true,
-          "items": [
-            {
-              "title": "Mở bài",
-              "md": "Paraphrase xu hướng, nêu bên nào nặng hơn hoặc tích cực hay tiêu cực."
-            },
-            {
-              "title": "Thân bài 1: vế yếu",
-              "md": "Phía mình không chọn. Trình bày thật, rồi chỉ ra vì sao nó nhẹ hơn hoặc khắc phục được."
-            },
-            {
-              "title": "Thân bài 2: vế mạnh",
-              "md": "Phía mình chọn, kèm lý do nó nặng hơn. Bài kết thúc ở phía mình."
-            },
-            {
-              "title": "Kết bài",
-              "md": "Nhắc lại phán đoán. Nếu dùng *provided that*, điều kiện phải đã được bàn ở thân bài."
-            }
-          ]
+          "kind": "part",
+          "title": "Xử lý vế yếu",
+          "md": "Đây là chỗ khó nhất của dạng này. Vế bạn không chọn vẫn phải được trình bày thật, nhưng phải được **cân** ngay trong đoạn, nếu không nó sẽ chống lại kết luận của bạn."
         },
         {
           "kind": "teach",
           "items": [
-            "Cái khó là vế yếu. Nếu chỉ nêu nhược điểm rồi bỏ đó, đoạn văn sẽ chống lại chính kết luận của bạn. Ba cách dưới đây đều \"cân\" vế yếu ngay trong đoạn."
+            "Cái khó của dạng này là **vế yếu**. Nếu chỉ nêu nhược điểm rồi bỏ đó, đoạn văn sẽ chống lại chính kết luận của bạn.",
+            "Ba cách dưới đây đều **cân** vế yếu ngay trong đoạn: chỉ ra nó nhỏ hoặc khắc phục được, so mức độ nghiêm trọng, hoặc đặt điều kiện. Cách nào cũng được, miễn người đọc thấy vì sao vế này **nhẹ hơn**.",
+            "Ví dụ dưới so sánh \"nêu rồi bỏ\" với \"nêu rồi cân\"."
           ]
         },
         {
@@ -1623,6 +2007,110 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Dàn ý và bài mẫu",
+          "md": "Bài mẫu trả lời đề outweigh ở Bước 1. Để ý vế yếu đứng trước và được cân ngay trong đoạn."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Bố cục dưới đây đặt **vế yếu trước, vế mạnh sau**.",
+            "Lý do đơn giản: người đọc nhớ phần cuối nhất. Bài kết thúc ở phía mình chọn thì kết luận \"bên này nặng hơn\" nghe tự nhiên, vì đoạn ngay trước nó vừa chứng minh điều đó.",
+            "Vế yếu vẫn phải được trình bày thật, rồi được \"cân\" ngay trong đoạn, như bài tiếp theo trong trang sẽ chỉ."
+          ]
+        },
+        {
+          "kind": "steps",
+          "title": "Bố cục",
+          "core": true,
+          "items": [
+            {
+              "title": "Mở bài",
+              "md": "Paraphrase xu hướng, nêu bên nào nặng hơn hoặc tích cực hay tiêu cực."
+            },
+            {
+              "title": "Thân bài 1: vế yếu",
+              "md": "Phía mình không chọn. Trình bày thật, rồi chỉ ra vì sao nó nhẹ hơn hoặc khắc phục được."
+            },
+            {
+              "title": "Thân bài 2: vế mạnh",
+              "md": "Phía mình chọn, kèm lý do nó nặng hơn. Bài kết thúc ở phía mình."
+            },
+            {
+              "title": "Kết bài",
+              "md": "Nhắc lại phán đoán. Nếu dùng *provided that*, điều kiện phải đã được bàn ở thân bài."
+            }
+          ]
+        },
+        {
+          "kind": "anatomy",
+          "parts": [
+            {
+              "role": "Phán đoán",
+              "text": "Although this shift creates real difficulties for some groups, I believe that its advantages clearly outweigh its disadvantages.",
+              "note": "Mở bài chốt ngay **bên nào nặng hơn**, kèm mức độ (*clearly*). Vế nhượng bộ (*Although…*) báo trước rằng nhược điểm sẽ được bàn thật."
+            },
+            {
+              "role": "Vế yếu",
+              "text": "The main drawback is that a cashless system can exclude people who lack the skills or devices to use it.",
+              "note": "Thân bài 1 mở bằng **vế yếu**, nêu nhược điểm thật, không bóp méo.",
+              "br": true
+            },
+            {
+              "role": "Cân",
+              "text": "These problems are serious, but they are largely manageable.",
+              "note": "Câu then chốt của đoạn: thừa nhận (*serious*) rồi **cân** (*largely manageable*). Không có câu này, đoạn văn sẽ chống lại kết luận."
+            },
+            {
+              "role": "Cách khắc phục",
+              "text": "Shops and public offices can continue to accept cash alongside digital methods, and data protection laws can limit how payment records are used.",
+              "note": "Câu này chứng minh vì sao \"khắc phục được\", và cũng là điều kiện sẽ xuất hiện ở kết bài."
+            },
+            {
+              "role": "Vế mạnh",
+              "text": "The benefits, by contrast, are broad and lasting.",
+              "note": "Thân bài 2 mở bằng **vế mạnh**, đi qua ba đối tượng: người tiêu dùng, doanh nghiệp nhỏ, chính phủ (lăng kính đối tượng).",
+              "br": true
+            },
+            {
+              "role": "Kết luận",
+              "text": "These advantages outweigh the drawbacks, provided that cash remains available to those who still depend on it.",
+              "note": "Kết bài chốt phán đoán. Điều kiện *provided that* hợp lệ vì nó **đã được bàn** ở thân bài 1.",
+              "br": true
+            }
+          ],
+          "title": "Giải phẫu bài mẫu"
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu: Outweigh",
+          "prompt": "In many countries, cash is being replaced by digital payment methods such as cards and mobile apps. Do the advantages of this development outweigh the disadvantages?",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "Digital payments are rapidly replacing cash in shops, markets and public services in many countries, a change accelerated by the spread of smartphones. Although this shift creates real difficulties for some groups, I believe that its advantages clearly outweigh its disadvantages."
+            },
+            {
+              "label": "Thân bài 1",
+              "en": "The main drawback is that a cashless system can exclude people who lack the skills or devices to use it. Elderly people and residents of remote rural areas are particularly affected, as they are less likely to own a smartphone or to have reliable internet access. A second concern is that every digital transaction leaves a record, which raises questions about who can see personal spending data. These problems are serious, but they are largely manageable. Shops and public offices can continue to accept cash alongside digital methods, and data protection laws can limit how payment records are used."
+            },
+            {
+              "label": "Thân bài 2",
+              "en": "The benefits, by contrast, are broad and lasting. For consumers, paying by phone is faster and safer than carrying cash, which can be lost or stolen. For small businesses, digital payments reduce the time spent handling and counting money, and they make it easier to sell to customers in other cities. Governments also gain, since electronic transactions are far harder to hide from tax authorities than cash payments, which helps to widen the tax base. Digital records also make it easier for households to track their own spending, which can encourage better budgeting. Over time, these gains accumulate across millions of daily transactions."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, the move towards digital payments brings considerable benefits to consumers, businesses and governments, while its main risks can be reduced through sensible policy. These advantages outweigh the drawbacks, provided that cash remains available to those who still depend on it."
+            }
+          ],
+          "note": "Vế yếu đứng trước và được xử lý ngay trong đoạn (*largely manageable*). Điều kiện *provided that* ở kết bài đã được bàn ở thân bài 1, nên không phải ý mới. Thân bài 2 dùng lăng kính đối tượng: người tiêu dùng, doanh nghiệp nhỏ, chính phủ."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Khung câu dưới đây tương ứng với ba động tác của dạng này: thừa nhận nhược điểm, cân hai vế, và kết luận có điều kiện."
+        },
+        {
           "kind": "frames",
           "title": "Khung câu",
           "items": [
@@ -1647,6 +2135,11 @@
               "example": "In the short term, building more roads eases congestion; in the long term, however, it tends to attract more traffic."
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Lỗi thường gặp và tự kiểm tra",
+          "md": "Lỗi của dạng này gần như đều xoay quanh một chuyện: tuyên bố một bên nặng hơn mà không cân."
         },
         {
           "kind": "pitfalls",
@@ -1676,30 +2169,6 @@
           ]
         },
         {
-          "kind": "essay",
-          "title": "Bài mẫu: Outweigh",
-          "prompt": "In many countries, cash is being replaced by digital payment methods such as cards and mobile apps. Do the advantages of this development outweigh the disadvantages?",
-          "paragraphs": [
-            {
-              "label": "Mở bài",
-              "en": "Digital payments are rapidly replacing cash in shops, markets and public services in many countries, a change accelerated by the spread of smartphones. Although this shift creates real difficulties for some groups, I believe that its advantages clearly outweigh its disadvantages."
-            },
-            {
-              "label": "Thân bài 1",
-              "en": "The main drawback is that a cashless system can exclude people who lack the skills or devices to use it. Elderly people and residents of remote rural areas are particularly affected, as they are less likely to own a smartphone or to have reliable internet access. A second concern is that every digital transaction leaves a record, which raises questions about who can see personal spending data. These problems are serious, but they are largely manageable. Shops and public offices can continue to accept cash alongside digital methods, and data protection laws can limit how payment records are used."
-            },
-            {
-              "label": "Thân bài 2",
-              "en": "The benefits, by contrast, are broad and lasting. For consumers, paying by phone is faster and safer than carrying cash, which can be lost or stolen. For small businesses, digital payments reduce the time spent handling and counting money, and they make it easier to sell to customers in other cities. Governments also gain, since electronic transactions are far harder to hide from tax authorities than cash payments, which helps to widen the tax base. Digital records also make it easier for households to track their own spending, which can encourage better budgeting. Over time, these gains accumulate across millions of daily transactions."
-            },
-            {
-              "label": "Kết bài",
-              "en": "In conclusion, the move towards digital payments brings considerable benefits to consumers, businesses and governments, while its main risks can be reduced through sensible policy. These advantages outweigh the drawbacks, provided that cash remains available to those who still depend on it."
-            }
-          ],
-          "note": "Vế yếu đứng trước và được xử lý ngay trong đoạn (*largely manageable*). Điều kiện *provided that* ở kết bài đã được bàn ở thân bài 1, nên không phải ý mới. Thân bài 2 dùng lăng kính đối tượng: người tiêu dùng, doanh nghiệp nhỏ, chính phủ."
-        },
-        {
           "kind": "mcq",
           "q": "Đề: *Do the advantages of tourism outweigh the disadvantages?* Kết bài nào đúng yêu cầu?",
           "options": [
@@ -1712,7 +2181,13 @@
         }
       ],
       "goal": "Phân biệt các biến thể câu hỏi lợi – hại, và xử lý **vế yếu** sao cho kết luận \"bên nào nặng hơn\" có cơ sở.",
-      "next": "Đến đây các dạng đề đều hỏi về quan điểm. Dạng tiếp theo khác hẳn: đề hỏi nguyên nhân, vấn đề, giải pháp, và **không cần ý kiến**. Cái khó chuyển sang độ cụ thể của giải pháp."
+      "next": "Đến đây các dạng đề đều hỏi về quan điểm. Dạng tiếp theo khác hẳn: đề hỏi nguyên nhân, vấn đề, giải pháp, và **không cần ý kiến**. Cái khó chuyển sang độ cụ thể của giải pháp.",
+      "remember": [
+        "Đọc kỹ biến thể: *outweigh* thì phải **chốt bên nào nặng hơn**.",
+        "Bố cục: **vế yếu trước, vế mạnh sau**.",
+        "Vế yếu phải được **cân** ngay trong đoạn, không nêu rồi bỏ.",
+        "*provided that* ở kết bài chỉ hợp lệ nếu thân bài đã bàn điều kiện đó."
+      ]
     },
     {
       "id": "problem-solution",
@@ -1722,9 +2197,39 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Dạng này hỏi thông tin, không hỏi quan điểm. Có ba biến thể, khác nhau ở **cặp câu hỏi**."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Problems + solutions",
+              "q": "Many cities are becoming increasingly crowded. What problems does this cause, and what can be done to solve them?"
+            },
+            {
+              "type": "Causes + solutions",
+              "q": "In many cities, small independent shops are closing down. What are the causes of this trend, and what solutions can you suggest?",
+              "note": "Đề của bài mẫu cuối trang."
+            },
+            {
+              "type": "Causes + effects",
+              "q": "More and more young people are suffering from stress. What are the causes, and what effects does this have on society?"
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: đủ và cụ thể",
+          "md": "Vì không hỏi ý kiến, Task Response ở dạng này được chấm ở hai chỗ: trả lời **đủ** mọi câu hỏi, và trả lời **cụ thể**. Bảng và luật dưới đây là khung cho cả hai."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Dạng này không hỏi bạn nghĩ gì, nên Task Response được chấm ở chỗ khác: **trả lời đủ** các câu hỏi và trả lời **cụ thể**. Một bài nêu hai nguyên nhân rồi đưa một giải pháp chung cho mọi thứ là trả lời lỏng lẻo."
+            "Dạng này **không hỏi bạn nghĩ gì**, nên Task Response được chấm ở chỗ khác: trả lời **đủ** các câu hỏi, và trả lời **cụ thể**.",
+            "Hai lỗi hay gặp nhất: bỏ sót một câu hỏi (ví dụ chỉ bàn nguyên nhân mà quên giải pháp), và đưa một giải pháp chung chung cho mọi vấn đề.",
+            "Nguyên tắc **ghép 1–1** bên dưới xử lý lỗi thứ hai: mỗi giải pháp đánh trực tiếp vào một vấn đề hoặc nguyên nhân đã nêu."
           ]
         },
         {
@@ -1767,6 +2272,11 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Chọn bố cục",
+          "md": "Có hai cách chia thân bài. Cách thứ hai (theo cặp) tự động ghép 1–1 và cân dung lượng, nhưng không dùng được cho Causes – Effects."
+        },
+        {
           "kind": "table",
           "title": "Hai bố cục",
           "columns": [
@@ -1788,9 +2298,16 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Viết giải pháp có HOW",
+          "md": "Đây là phần quyết định band 7 trở lên. Một giải pháp tốt trả lời ba câu: ai làm, làm gì, bằng cách nào."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Phần quyết định band 7+ ở dạng này là chất lượng giải pháp. Giám khảo đọc giải pháp và hỏi: **ai làm, làm gì, bằng cách nào?** Ba bước dưới đây trả lời đúng ba câu đó."
+            "Phần quyết định band 7 trở lên ở dạng này là **chất lượng giải pháp**.",
+            "Khi đọc một giải pháp, giám khảo ngầm hỏi ba câu: **ai làm, làm gì, bằng cách nào?** \"Chính phủ nên nâng cao nhận thức\" chưa trả lời câu nào. \"Chính quyền địa phương thu phí rác theo cân, thu gom rác tái chế miễn phí\" trả lời cả ba.",
+            "Ba bước nâng cấp dưới đây giúp bạn biến một giải pháp chung chung thành giải pháp có HOW."
           ]
         },
         {
@@ -1821,6 +2338,90 @@
               "md": "Nếu vấn đề khó giải triệt để, nói vì sao, rồi đưa một hướng khả thi hơn. **Dừng ở chỗ 'rất khó' là chưa trả lời câu hỏi.**"
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu trả lời đề Causes + solutions ở Bước 1. Để ý cách mỗi giải pháp đánh vào đúng một nguyên nhân."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Bài mẫu ghép 1–1: mỗi giải pháp đánh vào đúng một nguyên nhân đã nêu ở thân bài 1.",
+            "Để ý câu *For these measures to work*: đó là bước **điều kiện tiền đề**, cho thấy người viết nghĩ đến việc thực thi chứ không chỉ liệt kê ý tưởng. Bài không nêu ý kiến, vì đề không hỏi."
+          ]
+        },
+        {
+          "kind": "anatomy",
+          "parts": [
+            {
+              "role": "Trả lời cả hai",
+              "text": "This trend stems largely from the growth of online shopping and rising rents, and both causes can be addressed through targeted local policies.",
+              "note": "Mở bài trả lời **cả hai câu hỏi** trong một câu: hai nguyên nhân và hướng giải pháp. Không có ý kiến, vì đề không hỏi."
+            },
+            {
+              "role": "Nguyên nhân 1",
+              "text": "The first cause is competition from online retailers.",
+              "note": "Thân bài 1 nêu nguyên nhân thứ nhất, rồi giải thích **cơ chế** (giá rẻ hơn, giao tận nhà).",
+              "br": true
+            },
+            {
+              "role": "Nguyên nhân 2",
+              "text": "The second cause is the rising cost of commercial property.",
+              "note": "Nguyên nhân thứ hai, cũng có cơ chế: trung tâm hấp dẫn nhà đầu tư, giá thuê tăng, cửa hàng nhỏ bị đẩy ra."
+            },
+            {
+              "role": "Giải pháp 1",
+              "text": "To address the first problem, local authorities could help small shops sell online rather than compete against the internet.",
+              "note": "Giải pháp 1 **ghép đúng** nguyên nhân 1: không chống lại mua sắm online mà giúp cửa hàng nhỏ tham gia.",
+              "br": true
+            },
+            {
+              "role": "HOW",
+              "text": "For example, a city could fund a shared website and delivery service for independent retailers, together with short courses on digital marketing.",
+              "note": "Câu này trả lời **ai làm, làm gì**: thành phố tài trợ website chung, dịch vụ giao hàng, khóa học."
+            },
+            {
+              "role": "Giải pháp 2",
+              "text": "Councils could offer reduced business taxes to independent shops, or reserve a share of ground-floor units in new developments for small businesses at controlled rents.",
+              "note": "Giải pháp 2 ghép đúng nguyên nhân 2 (giá thuê), cụ thể đến mức người đọc hình dung được chính sách."
+            },
+            {
+              "role": "Điều kiện",
+              "text": "For these measures to work, however, they would need stable funding, which could come from a modest levy on large online sellers operating in the city.",
+              "note": "Bước **điều kiện tiền đề**: cho thấy người viết nghĩ đến việc thực thi, và còn nêu nguồn tiền."
+            }
+          ],
+          "title": "Giải phẫu bài mẫu"
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu: Causes – Solutions",
+          "prompt": "In many cities, small independent shops are closing down. What are the causes of this trend, and what solutions can you suggest?",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "Small independent shops are disappearing from the streets of many cities, and with them goes much of the character of local neighbourhoods. This trend stems largely from the growth of online shopping and rising rents, and both causes can be addressed through targeted local policies."
+            },
+            {
+              "label": "Thân bài 1",
+              "en": "The first cause is competition from online retailers. Large e-commerce platforms can offer lower prices and home delivery, so many consumers no longer see a reason to visit a local shop for everyday goods. Even loyal customers find it hard to justify paying more for the same product a few streets away. The second cause is the rising cost of commercial property. As city centres become more attractive to investors, rents increase, and small shops with modest profit margins are often the first to be priced out. Their premises are then taken over by chain stores or banks that can afford higher rents, which further reduces the variety of local high streets."
+            },
+            {
+              "label": "Thân bài 2",
+              "en": "To address the first problem, local authorities could help small shops sell online rather than compete against the internet. For example, a city could fund a shared website and delivery service for independent retailers, together with short courses on digital marketing. The second problem calls for action on rents. Councils could offer reduced business taxes to independent shops, or reserve a share of ground-floor units in new developments for small businesses at controlled rents. For these measures to work, however, they would need stable funding, which could come from a modest levy on large online sellers operating in the city."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, independent shops are closing mainly because of online competition and high rents. Helping these shops move online and protecting them from excessive rents would give them a realistic chance of survival."
+            }
+          ],
+          "note": "Không nêu ý kiến vì đề không hỏi. Ghép 1–1: bán hàng online đánh vào cạnh tranh online, chính sách thuế và mặt bằng đánh vào giá thuê. Câu *For these measures to work* là bước điều kiện tiền đề."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Khung câu đi theo thứ tự bài: nêu nguyên nhân, nêu giải pháp kèm ví dụ, nêu điều kiện, và thừa nhận độ khó."
         },
         {
           "kind": "frames",
@@ -1858,6 +2459,11 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Lỗi thường gặp và tự kiểm tra",
+          "md": "Lỗi của dạng này tập trung ở giải pháp: không khớp vấn đề, không có HOW, hoặc dừng ở \"rất khó\"."
+        },
+        {
           "kind": "pitfalls",
           "title": "Lỗi thường gặp",
           "core": true,
@@ -1885,36 +2491,6 @@
           ]
         },
         {
-          "kind": "teach",
-          "items": [
-            "Bài mẫu ghép 1–1: mỗi giải pháp đánh vào đúng một nguyên nhân đã nêu. Để ý câu *For these measures to work*: đó là bước \"điều kiện tiền đề\", cho thấy người viết nghĩ đến việc thực thi."
-          ]
-        },
-        {
-          "kind": "essay",
-          "title": "Bài mẫu: Causes – Solutions",
-          "prompt": "In many cities, small independent shops are closing down. What are the causes of this trend, and what solutions can you suggest?",
-          "paragraphs": [
-            {
-              "label": "Mở bài",
-              "en": "Small independent shops are disappearing from the streets of many cities, and with them goes much of the character of local neighbourhoods. This trend stems largely from the growth of online shopping and rising rents, and both causes can be addressed through targeted local policies."
-            },
-            {
-              "label": "Thân bài 1",
-              "en": "The first cause is competition from online retailers. Large e-commerce platforms can offer lower prices and home delivery, so many consumers no longer see a reason to visit a local shop for everyday goods. Even loyal customers find it hard to justify paying more for the same product a few streets away. The second cause is the rising cost of commercial property. As city centres become more attractive to investors, rents increase, and small shops with modest profit margins are often the first to be priced out. Their premises are then taken over by chain stores or banks that can afford higher rents, which further reduces the variety of local high streets."
-            },
-            {
-              "label": "Thân bài 2",
-              "en": "To address the first problem, local authorities could help small shops sell online rather than compete against the internet. For example, a city could fund a shared website and delivery service for independent retailers, together with short courses on digital marketing. The second problem calls for action on rents. Councils could offer reduced business taxes to independent shops, or reserve a share of ground-floor units in new developments for small businesses at controlled rents. For these measures to work, however, they would need stable funding, which could come from a modest levy on large online sellers operating in the city."
-            },
-            {
-              "label": "Kết bài",
-              "en": "In conclusion, independent shops are closing mainly because of online competition and high rents. Helping these shops move online and protecting them from excessive rents would give them a realistic chance of survival."
-            }
-          ],
-          "note": "Không nêu ý kiến vì đề không hỏi. Ghép 1–1: bán hàng online đánh vào cạnh tranh online, chính sách thuế và mặt bằng đánh vào giá thuê. Câu *For these measures to work* là bước điều kiện tiền đề."
-        },
-        {
           "kind": "mcq",
           "q": "Nguyên nhân bạn nêu là *giá thuê mặt bằng tăng* và *cạnh tranh từ mua sắm online*. Bộ giải pháp nào ghép 1–1?",
           "options": [
@@ -1927,7 +2503,13 @@
         }
       ],
       "goal": "Viết đoạn nguyên nhân và giải pháp **ghép 1–1**, và nâng một giải pháp chung chung thành giải pháp có HOW.",
-      "next": "Bài cuối của phần dạng đề gom mọi thứ lại: đề hai câu hỏi, mỗi câu hỏi con lại là một dạng bạn đã học."
+      "next": "Bài cuối của phần dạng đề gom mọi thứ lại: đề hai câu hỏi, mỗi câu hỏi con lại là một dạng bạn đã học.",
+      "remember": [
+        "**Không cần nêu ý kiến**; trả lời đủ mọi câu hỏi.",
+        "**Ghép 1–1**: mỗi giải pháp đánh vào một vấn đề hoặc nguyên nhân.",
+        "Giải pháp phải có **HOW**: ai làm, làm gì, bằng cách nào.",
+        "Thừa nhận độ khó rồi **vẫn đề xuất** một hướng khả thi."
+      ]
     },
     {
       "id": "two-part",
@@ -1937,14 +2519,42 @@
       "source": "course",
       "blocks": [
         {
-          "kind": "teach",
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Đề two-part có **hai câu hỏi riêng** ở cuối. Mỗi câu hỏi con là một dạng bạn đã học."
+        },
+        {
+          "kind": "prompts",
           "items": [
-            "Đề two-part trông như một dạng mới, nhưng thực ra là **hai dạng cũ ghép lại**. Bạn đã có công cụ cho từng phần; việc còn lại là ghép sao cho bài không giống hai bài nhỏ dán vào nhau."
+            {
+              "type": "Why + Positive/negative",
+              "q": "Many young people today spend a large share of their income on travel. Why is this the case? Is this a positive or negative development?",
+              "note": "Đề của bài mẫu cuối trang."
+            },
+            {
+              "type": "Why + What can be done",
+              "q": "Fewer people are reading books for pleasure. Why is this happening? What can be done to encourage reading?"
+            },
+            {
+              "type": "Do you think + Why",
+              "q": "Many people now prefer to shop online. Why is this? Do you think high-street shops will disappear in the future?",
+              "note": "Câu hỏi thứ hai là câu hỏi ý kiến: bắt buộc nêu ý kiến."
+            }
           ]
         },
         {
-          "kind": "text",
-          "md": "Two-part không có logic riêng. **Hỏi gì trả lời nấy**: mỗi câu hỏi con một thân bài, xử lý theo dạng đề tương ứng. Nếu có câu hỏi ý kiến (*Do you think…? Is this positive or negative?*) thì **bắt buộc** nêu ý kiến, ngay từ mở bài."
+          "kind": "part",
+          "title": "Hướng tư duy: hai dạng cũ ghép lại",
+          "md": "Không có logic mới. Việc đầu tiên là nhận ra mỗi câu hỏi con thuộc dạng nào, rồi xử lý theo đúng dạng đó."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Đề two-part trông như một dạng mới, nhưng thực ra là **hai dạng cũ ghép lại**.",
+            "Câu hỏi *Why…?* xử lý như phần nguyên nhân của Problem – Solution. Câu hỏi *Is it positive or negative?* xử lý như dạng Lợi – hại. Bạn đã có công cụ cho từng phần.",
+            "Quy tắc gốc là **hỏi gì trả lời nấy**: mỗi câu hỏi con một thân bài. Nếu một trong hai câu là câu hỏi ý kiến (*Do you think…? Is this positive or negative?*), bạn **bắt buộc** nêu ý kiến, ngay từ mở bài.",
+            "Việc còn lại là **ghép** sao cho bài đọc liền mạch, không giống hai bài nhỏ dán vào nhau. Kỹ thuật ghép ở phần sau của trang."
+          ]
         },
         {
           "kind": "table",
@@ -2006,9 +2616,16 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Nối hai câu hỏi thành một bài",
+          "md": "Nếu chỉ trả lời lần lượt, bài sẽ giống hai bài nhỏ dán vào nhau. Kỹ thuật dưới đây nối hai câu trả lời ngay từ mở bài."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Kỹ thuật ghép hay nhất là biến câu trả lời 1 thành phần nhượng bộ của câu trả lời 2. So sánh hai mở bài dưới đây."
+            "Kỹ thuật ghép hay nhất là biến **câu trả lời 1** thành **phần nhượng bộ** của câu trả lời 2.",
+            "Ví dụ: \"Dù có những lý do dễ hiểu cho xu hướng này (trả lời *Why?*), tôi cho rằng nó phần lớn tích cực (trả lời *positive or negative?*)\". Một câu, hai câu trả lời, nối bằng logic thay vì bằng từ nối.",
+            "So sánh hai mở bài dưới đây."
           ]
         },
         {
@@ -2028,9 +2645,53 @@
           "md": "Biến câu trả lời cho câu hỏi 1 thành phần nhượng bộ của câu hỏi 2: *Although there are understandable reasons for [xu hướng], I believe it is largely [positive / negative].* Một câu trả lời cả hai câu hỏi, và bài đọc liền mạch thay vì như hai bài nhỏ ghép lại."
         },
         {
+          "kind": "part",
+          "title": "Đề lạ: khi câu hỏi có vẻ \"không thể\"",
+          "md": "Một trường hợp riêng: đề hỏi *How can we…?* về một việc rất khó. Cách xử lý vẫn là bàn thật rồi đưa ra hướng khả thi."
+        },
+        {
           "kind": "text",
           "title": "Đề lạ, hoặc đề hỏi How can we…?",
           "md": "Giữ nguyên bố cục 4 đoạn, mỗi câu hỏi một thân bài. Nếu cho rằng việc đề hỏi là rất khó hoặc không thể, vẫn phải **bàn thật** các cách tiếp cận và vì sao chúng vấp phải giới hạn, rồi đưa một hướng khả thi hơn (*we can move closer to this by…*). Chỉ viết 'không thể' rồi dừng là chưa trả lời câu hỏi."
+        },
+        {
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu trả lời đề Why + Positive/negative ở Bước 1."
+        },
+        {
+          "kind": "anatomy",
+          "parts": [
+            {
+              "role": "Nối hai câu",
+              "text": "Although this spending is sometimes criticised as a lack of financial discipline, its causes are easy to understand, and I believe it is a largely positive development.",
+              "note": "Một câu trả lời **cả hai câu hỏi**: nguyên nhân dễ hiểu (câu 1) và phán đoán *largely positive* (câu 2). *Largely* báo trước rằng rủi ro sẽ được bàn."
+            },
+            {
+              "role": "Câu hỏi 1",
+              "text": "There are two main reasons for this trend.",
+              "note": "Thân bài 1 trả lời *Why?* theo đúng cách của phần nguyên nhân: hai lý do, mỗi lý do có cơ chế và ví dụ.",
+              "br": true
+            },
+            {
+              "role": "Câu hỏi 2",
+              "text": "This development is broadly beneficial.",
+              "note": "Thân bài 2 trả lời câu hỏi đánh giá theo cách của dạng Lợi – hại: vế mạnh trước, rồi cân rủi ro.",
+              "br": true
+            },
+            {
+              "role": "Cân rủi ro",
+              "text": "This risk is real, but it is a matter of balance rather than a reason to regard travel itself as harmful.",
+              "note": "Rủi ro (không tiết kiệm) được thừa nhận rồi cân, khớp với chữ *largely* ở mở bài."
+            },
+            {
+              "role": "Kết luận",
+              "text": "Provided that they continue to save, this trend is largely positive, as it broadens their outlook and develops useful skills.",
+              "note": "Kết bài tóm tắt **cả hai** câu trả lời; điều kiện *provided that* đã được bàn ở thân bài 2.",
+              "br": true
+            }
+          ],
+          "title": "Giải phẫu bài mẫu"
         },
         {
           "kind": "essay",
@@ -2057,6 +2718,11 @@
           "note": "Câu 2 mở bài trả lời cả hai câu hỏi: lý do dễ hiểu (câu hỏi 1) và phán đoán *largely positive* (câu hỏi 2). *Largely* nêu mức độ, nên thân bài 2 xử lý rủi ro tiết kiệm; điều kiện ở kết bài đã được bàn ở đó."
         },
         {
+          "kind": "part",
+          "title": "Tự kiểm tra",
+          "md": "Câu hỏi cuối kiểm tra điều quan trọng nhất của dạng này: khi nào phải nêu ý kiến."
+        },
+        {
           "kind": "mcq",
           "q": "Đề: *Why do people move to cities? What problems does this cause?* Có cần nêu ý kiến không?",
           "options": [
@@ -2069,7 +2735,12 @@
         }
       ],
       "goal": "Nhận ra mỗi câu hỏi con thuộc dạng nào, xử lý theo đúng dạng đó, và nối hai câu trả lời thành một bài liền mạch.",
-      "next": "Bạn đã có cấu trúc cho mọi dạng đề. Phần tiếp theo là vật liệu: những cụm từ diễn đạt lập luận một cách chính xác."
+      "next": "Bạn đã có cấu trúc cho mọi dạng đề. Phần tiếp theo là vật liệu: những cụm từ diễn đạt lập luận một cách chính xác.",
+      "remember": [
+        "Mỗi câu hỏi con xử lý **theo dạng tương ứng**, mỗi câu một thân bài.",
+        "Có câu hỏi ý kiến thì **bắt buộc** nêu ý kiến ngay ở mở bài.",
+        "Nối hai câu hỏi: câu trả lời 1 thành **phần nhượng bộ** của câu trả lời 2."
+      ]
     },
     {
       "id": "khung-lap-luan",
@@ -2159,7 +2830,9 @@
         {
           "kind": "teach",
           "items": [
-            "Khung phản biện ba bước là phiên bản có cấu trúc của đoạn \"phản biện\" ở bài Phát triển ý. Bước 2 là bước then chốt: phản bác mạnh nhất không phải là nói \"phía kia sai\", mà chỉ ra **điều họ ngầm coi là đúng**."
+            "Khung phản biện ba bước là phiên bản có cấu trúc của đoạn \"phản biện\" ở bài Phát triển ý.",
+            "**Bước 2 là bước then chốt.** Phản bác mạnh nhất không phải là nói \"phía kia sai\", mà chỉ ra **điều họ ngầm coi là đúng**. Ví dụ \"đại học cần cho việc làm tốt\" ngầm giả định rằng nhà tuyển dụng coi trọng bằng cấp. Chỉ ra giả định đó, bạn có chỗ để bẻ.",
+            "Bước 3 phải dài và mạnh hơn bước 1; nếu không, đoạn văn sẽ nghiêng về phía bạn không chọn."
           ]
         },
         {
@@ -2200,7 +2873,13 @@
         }
       ],
       "goal": "Có 10 cụm dùng được cho mọi chủ đề và một khung phản biện ba bước, để không phải \"nghĩ từ\" khi đang nghĩ ý.",
-      "next": "Khung lập luận dùng cho mọi đề. Bài tiếp theo bổ sung từ vựng theo **chủ đề**, để ý của bạn nghe như người hiểu lĩnh vực."
+      "next": "Khung lập luận dùng cho mọi đề. Bài tiếp theo bổ sung từ vựng theo **chủ đề**, để ý của bạn nghe như người hiểu lĩnh vực.",
+      "remember": [
+        "10 cụm dùng chéo mọi chủ đề: học kèm **collocation**.",
+        "Phản biện 3 bước: **nhượng bộ → nêu giả định ngầm → bẻ giả định**.",
+        "Bước 3 phải **dài và mạnh hơn** bước 1.",
+        "Học bước lập luận, **không học thuộc khuôn câu**."
+      ]
     },
     {
       "id": "chu-de",
@@ -2446,7 +3125,12 @@
         }
       ],
       "goal": "Có 3–4 cụm \"dùng chéo được\" cho mỗi chủ đề hay gặp, đủ để diễn đạt chính xác mà không phô trương.",
-      "next": "Từ vựng theo chủ đề cho bạn \"nội dung\". Bài tiếp theo là ngôn ngữ theo **chức năng**: nêu lập trường, nhượng bộ, nói nhân quả, và các cấu trúc câu."
+      "next": "Từ vựng theo chủ đề cho bạn \"nội dung\". Bài tiếp theo là ngôn ngữ theo **chức năng**: nêu lập trường, nhượng bộ, nói nhân quả, và các cấu trúc câu.",
+      "remember": [
+        "Chọn cụm **dùng chéo được** cho nhiều đề.",
+        "Từ **chính xác** hơn từ gây ấn tượng; tránh thành ngữ sáo.",
+        "Dùng **Tự kiểm tra** để nhớ chủ động."
+      ]
     },
     {
       "id": "ngon-ngu",
@@ -2458,7 +3142,8 @@
         {
           "kind": "teach",
           "items": [
-            "Mỗi nhóm cụm dưới đây ứng với một \"động tác\" trong bài: nêu lập trường ở mở bài, nhượng bộ ở đoạn phản biện, nhân quả ở chuỗi *So what?*, ví dụ ở phần phát triển. Học theo chức năng giúp bạn tìm đúng cụm khi cần."
+            "Mỗi nhóm cụm dưới đây ứng với một \"**động tác**\" trong bài: nêu lập trường ở mở bài, nhượng bộ ở đoạn phản biện, nói nhân quả trong chuỗi *So what?*, đưa ví dụ ở phần phát triển.",
+            "Học theo chức năng giúp bạn tìm đúng cụm **khi cần**, thay vì nhớ một danh sách dài rồi không biết đặt vào đâu. Khi viết đến chỗ nhượng bộ, bạn chỉ cần mở nhóm \"Nhượng bộ và phản bác\"."
           ]
         },
         {
@@ -2658,7 +3343,8 @@
         {
           "kind": "teach",
           "items": [
-            "Cuối cùng là từ vựng. Quy tắc đơn giản: một từ quen dùng đúng luôn hơn một từ hiếm dùng sai."
+            "Cuối cùng là từ vựng. Quy tắc đơn giản: **một từ quen dùng đúng luôn hơn một từ hiếm dùng sai**.",
+            "Lexical Resource band 7 chấm \"từ ít phổ biến dùng có ý thức về văn phong và collocation\", nghĩa là chấm **độ chính xác**, không chấm độ dài hay độ hiếm. Cách nhanh nhất để chính xác hơn là cụ thể hóa: *children* thành *teenagers* hay *primary school pupils* khi ngữ cảnh cho phép."
           ]
         },
         {
@@ -2674,7 +3360,13 @@
         }
       ],
       "goal": "Có cụm cho từng chức năng lập luận, và hiểu Grammar được chấm ở **độ đa dạng có kiểm soát**, không phải ở số cấu trúc khó.",
-      "next": "Bạn đã có đủ công cụ để viết. Phần cuối cùng giúp giữ điểm: tránh những lỗi giám khảo gặp nhiều nhất, và soát bài theo thứ tự."
+      "next": "Bạn đã có đủ công cụ để viết. Phần cuối cùng giúp giữ điểm: tránh những lỗi giám khảo gặp nhiều nhất, và soát bài theo thứ tự.",
+      "remember": [
+        "Học cụm theo **chức năng**: lập trường, nhượng bộ, nhân quả, ví dụ.",
+        "Grammar chấm **đa dạng + chính xác**; không có cấu trúc \"ăn điểm\".",
+        "Chỉ dùng cấu trúc khó khi **chắc chắn đúng** và câu tự nhiên.",
+        "Một từ quen dùng đúng hơn một từ hiếm dùng sai."
+      ]
     },
     {
       "id": "khong-nen-dung",
@@ -2872,7 +3564,8 @@
         {
           "kind": "teach",
           "items": [
-            "Nhóm cuối là lỗi lập luận. Chúng ít gây chú ý hơn lỗi ngữ pháp, nhưng chính chúng là rào cản giữa band 7 và band 8: một nhận định tuyệt đối hay một tiền đề yếu làm cả đoạn kém thuyết phục."
+            "Nhóm cuối là **lỗi lập luận**. Chúng ít gây chú ý hơn lỗi ngữ pháp, nhưng chính chúng là rào cản giữa band 7 và band 8.",
+            "Một nhận định tuyệt đối (*All teenagers are addicted*), một con số bịa, hay một tiền đề yếu đều làm cả đoạn kém thuyết phục, dù câu chữ không sai chỗ nào. Cách sửa thường rất nhỏ: hạ mức độ, bỏ số bịa, hoặc nêu cơ chế thay cho khẳng định."
           ]
         },
         {
@@ -2904,7 +3597,13 @@
         }
       ],
       "goal": "Nhận ra nhanh các lỗi văn phong, ngữ pháp, từ vựng và lập luận hay gặp nhất, để loại chúng khi soát bài.",
-      "next": "Biết lỗi rồi, bài cuối gom tất cả vào một checklist 5–10 phút để soát bài theo đúng thứ tự ưu tiên."
+      "next": "Biết lỗi rồi, bài cuối gom tất cả vào một checklist 5–10 phút để soát bài theo đúng thứ tự ưu tiên.",
+      "remember": [
+        "Văn viết: không dạng rút gọn, không khẩu ngữ, không *etc.*",
+        "Lỗi ngữ pháp hay gặp: *It is difficult* (không *There are*), *regardless of whether*, song song.",
+        "Collocation: *pose a challenge*, *prey on*, *curb*, *the preserve of*.",
+        "Lập luận: không **tuyệt đối hóa**, không **số liệu bịa**."
+      ]
     },
     {
       "id": "checklist",
@@ -2945,7 +3644,12 @@
           ]
         }
       ],
-      "goal": "Soát bài trong 5–10 phút cuối theo thứ tự **ưu tiên điểm**: lỗi gây trần trước, lỗi câu chữ sau."
+      "goal": "Soát bài trong 5–10 phút cuối theo thứ tự **ưu tiên điểm**: lỗi gây trần trước, lỗi câu chữ sau.",
+      "remember": [
+        "Soát theo thứ tự: **kết bài và lập trường → lỗi cơ bản → từ vựng → sát đề → liên kết**.",
+        "Lỗi gây trần trước, lỗi câu chữ sau.",
+        "Còn thời gian: kiểm tra từ khóa bẫy, câu nhắc lại, nhận định tuyệt đối."
+      ]
     }
   ],
   "teach": [

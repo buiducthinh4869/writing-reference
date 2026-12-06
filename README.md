@@ -32,6 +32,7 @@ Page = {
   source: "course" | "supplement",
   uses?: [sectionId],       // trang dùng chung, vd ["task2", "gre"] -> hiện "Dùng cho: Task 2, GRE"
   goal?,                    // "Sau bài này, bạn sẽ…": hiện ngay dưới tiêu đề
+  remember?: [md],          // "Cần nhớ trong bài này": 3–4 kiến thức chính, hiện dạng giấy ghi chú ở đầu trang (cả khi bật Trước khi viết)
   next?,                    // lời giáo viên nối sang bài sau, hiện cuối trang kèm link
   blocks: [Block]
 }
@@ -56,11 +57,17 @@ Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi
 | `checklist` | `items: [md]` | Ô tick (chỉ trong phiên, không lưu) |
 | `scale` | `levels: [{label, words}]`, `note?` | Thang ngang từ nhỏ đến lớn |
 | `links` | `items: [{label, section, page}]` | Liên kết sang trang khác |
-| `teach` | `items: [md]` hoặc `md` | Lời giảng của giáo viên (bong bóng thoại), các đoạn hiện dần khi cuộn tới |
+| `teach` | `items: [md]` hoặc `md` | Giáo viên đứng cạnh bảng và viết lên bảng: mỗi đoạn hiện ra như phấn viết. Nên viết 2–3 đoạn ngắn: cái gì, vì sao (kèm ví dụ nhỏ), cách dùng |
 | `compare` | `bad`, `good` (chuỗi; `\n` tách đoạn), `notes?: [md]`, `prompt?`, `badLabel?`, `goodLabel?` | Ví dụ chưa tốt → bản sửa → ghi chú chẩn đoán |
 | `anatomy` | `parts: [{role, text, note, br?}]`, `intro?` | Giải phẫu bài: mỗi câu tô màu theo vai trò; nút "Giảng câu tiếp" đi qua từng câu và hiện lời giảng. `br: true` mở đoạn mới |
 | `chain` | `items: [{label, md?}]`, `note?` | Các bước nối bằng mũi tên, hiện lần lượt |
+| `part` | `title`, `md?` | Một **Bước** lớn của bài giảng (Bước 1, 2…). Trang có `part` thì mục lục chỉ liệt kê các bước, tiêu đề khối con không đánh số |
+| `prompts` | `items: [{type?, q, note?}]` | Đề mẫu dạng tờ đề, có nhãn dạng; `*…*` trong đề hiện màu nhấn (dùng cho instruction) |
 | `mcq` | `q`, `options: [md]`, `answer` (chỉ số từ 0), `explain` | Câu hỏi "Thử ngay": bấm chọn để xem đúng sai và giải thích |
+
+Khối `essay` không có `paragraphs` (mảng rỗng) chỉ hiện đề bài và hình: dùng cho bước "Đề mẫu" ở đầu trang.
+
+Trang dạng đề đi theo một mạch cố định bằng các khối `part`: **Đề mẫu → Hướng tư duy → từng dạng con → Dàn ý và bài mẫu → Mẫu câu → Lỗi thường gặp và tự kiểm tra**.
 
 Markdown bổ sung: `==chữ==` tô sáng (trong `compare`: gạch sóng đỏ ở bản chưa tốt, nền xanh ở bản tốt), `((1))` chèn số tròn để khớp với `notes`.
 

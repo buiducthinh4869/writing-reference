@@ -92,7 +92,9 @@
         {
           "kind": "teach",
           "items": [
-            "Bố cục 4 đoạn trả lời câu hỏi của giám khảo theo thứ tự họ cần: đề nói về gì (mở bài), điều đáng chú ý nhất là gì (overview), rồi bằng chứng (hai thân bài)."
+            "Bố cục 4 đoạn không phải quy định hình thức. Nó trả lời câu hỏi của giám khảo **theo đúng thứ tự họ cần**: đề nói về gì, điều đáng chú ý nhất là gì, rồi bằng chứng ở đâu.",
+            "Vì vậy mỗi đoạn có một việc riêng. **Mở bài** chỉ cần một câu paraphrase. **Overview** là đoạn nặng ký nhất, vì Task Achievement chấm chủ yếu ở đây. **Hai thân bài** đưa số liệu minh họa cho những gì overview đã nói.",
+            "Nếu chỉ còn ít thời gian, hãy ưu tiên overview: một bài có overview rõ mà thân bài hơi mỏng vẫn tốt hơn một bài đủ số liệu mà không có overview."
           ]
         },
         {
@@ -139,7 +141,9 @@
         {
           "kind": "teach",
           "items": [
-            "Luật quan trọng nhất của Task 1: **chỉ tả những gì biểu đồ cho thấy**. Task 1 là báo cáo, không phải bình luận."
+            "Luật quan trọng nhất của Task 1: **chỉ tả những gì biểu đồ cho thấy**. Task 1 là một bản báo cáo, không phải một bài bình luận.",
+            "Người viết hay vi phạm luật này theo hai cách: **giải thích nguyên nhân** (\"vì chính phủ đầu tư quảng cáo\") và **đánh giá** (\"đây là quyết định đúng\"). Cả hai đều là thông tin không có trên biểu đồ, nên bị trừ Task Achievement.",
+            "Ngoại lệ duy nhất là biểu đồ có Total: được nói tổng tăng hay giảm *do thành phần nào*, vì thông tin đó nằm ngay trong biểu đồ."
           ]
         },
         {
@@ -179,7 +183,13 @@
         }
       ],
       "goal": "Làm Task 1 theo một quy trình 4 bước cố định, và hiểu vì sao **overview** là đoạn quan trọng nhất bài.",
-      "next": "Bạn đã có quy trình. Bài tiếp theo cho biết giám khảo dùng thang nào để đánh giá từng đoạn trong quy trình đó."
+      "next": "Bạn đã có quy trình. Bài tiếp theo cho biết giám khảo dùng thang nào để đánh giá từng đoạn trong quy trình đó.",
+      "remember": [
+        "Chia dạng bài theo **dữ liệu có thay đổi theo thời gian hay không**, không theo hình thức biểu đồ.",
+        "3 phút đầu: dạng bài → đơn vị → 6 main features → dàn ý.",
+        "Bố cục 4 đoạn: mở bài 1 câu, **overview** (đoạn quan trọng nhất), 2 thân bài.",
+        "**Chỉ tả những gì biểu đồ cho thấy**: không ý kiến, không giải thích nguyên nhân."
+      ]
     },
     {
       "id": "tieu-chi",
@@ -191,7 +201,9 @@
         {
           "kind": "teach",
           "items": [
-            "Task 1 dùng bốn tiêu chí giống Task 2, chỉ khác tiêu chí đầu: **Task Achievement** thay cho Task Response. Nó hỏi: bạn có chọn đúng điều quan trọng, tóm tắt được, và minh họa bằng số liệu chính xác không?"
+            "Task 1 dùng bốn tiêu chí giống Task 2, chỉ khác tiêu chí đầu tiên: **Task Achievement** thay cho Task Response.",
+            "Task Achievement hỏi ba điều: bạn có **chọn đúng** điều quan trọng không, có **tóm tắt** được bức tranh chung không, và có **minh họa bằng số liệu chính xác** không. Chọn và tóm tắt là kỹ năng, không phải may mắn: các bài sau sẽ dạy cách làm.",
+            "Ba tiêu chí còn lại (Coherence, Lexical, Grammar) chấm giống Task 2. Điểm riêng của Task 1 là từ vựng phải **khớp với độ lớn số liệu**: tăng 2% mà viết *soared* là sai cả từ vựng lẫn mô tả dữ liệu."
           ]
         },
         {
@@ -243,7 +255,9 @@
         {
           "kind": "teach",
           "items": [
-            "Đọc danh sách mức trần như những \"cái bẫy đắt giá\". Thiếu overview là bẫy phổ biến nhất: thân bài hay đến đâu, Task Achievement vẫn bị kéo về quanh band 5."
+            "Hãy đọc danh sách mức trần như những **cái bẫy đắt giá**: rơi vào một cái là tiêu chí đó bị khóa, dù các phần khác tốt đến đâu.",
+            "Bẫy phổ biến nhất là **thiếu overview**. Nhiều bài có thân bài rất đầy đủ số liệu, nhưng vì không có đoạn nào tóm tắt bức tranh chung, Task Achievement vẫn bị kéo về quanh band 5.",
+            "Ví dụ bên dưới cho thấy khác biệt giữa liệt kê và overview. Để ý bản overview không có con số nào mà vẫn nói được nhiều hơn."
           ]
         },
         {
@@ -272,7 +286,13 @@
         }
       ],
       "goal": "Biết bốn tiêu chí chấm Task 1, và những **mức trần** khiến bài không lên điểm, nhất là khi thiếu overview.",
-      "next": "Overview dựa trên các \"main features\". Bài sau là danh sách 6 thứ giám khảo tìm, để bạn không bỏ sót điều quan trọng."
+      "next": "Overview dựa trên các \"main features\". Bài sau là danh sách 6 thứ giám khảo tìm, để bạn không bỏ sót điều quan trọng.",
+      "remember": [
+        "4 tiêu chí, mỗi tiêu chí 25%; Task 1 chấm **Task Achievement** thay cho Task Response.",
+        "**Không có overview** thì Task Achievement thường không quá band 5.",
+        "Liệt kê máy móc, sai số liệu, thêm ý kiến đều bị trừ Task Achievement.",
+        "Dưới 150 từ bị trừ; từ chép từ đề không được tính."
+      ]
     },
     {
       "id": "main-features",
@@ -284,7 +304,9 @@
         {
           "kind": "teach",
           "items": [
-            "\"Main features\" nghe trừu tượng, nhưng thực ra chỉ có 6 loại. Trước khi viết, hãy nhìn biểu đồ và tick qua từng loại: loại nào nổi bật nhất sẽ vào overview, phần còn lại để dành cho thân bài."
+            "\"Main features\" nghe trừu tượng, nhưng thực ra chỉ có **6 loại**: cao nhất, thấp nhất, thay đổi mạnh nhất, ổn định, xu hướng giống nhau, xu hướng ngược nhau.",
+            "Trước khi viết, hãy nhìn biểu đồ và tick qua từng loại. Mất chưa đến một phút, nhưng bạn sẽ không bỏ sót điểm nổi bật nào.",
+            "Sau khi tick xong, chọn **hai điểm lớn nhất** cho overview. Các điểm còn lại không mất đi: chúng thành câu chủ đề cho hai thân bài."
           ]
         },
         {
@@ -303,7 +325,8 @@
         {
           "kind": "teach",
           "items": [
-            "Vì sao phải chọn? Vì Task Achievement band 7 đòi overview \"rõ về xu hướng, khác biệt hoặc giai đoạn chính\". Nêu tất cả là không chọn gì cả."
+            "Vì sao phải chọn mà không nói hết? Vì Task Achievement band 7 đòi overview \"**rõ** về xu hướng, khác biệt hoặc giai đoạn chính\". Nói hết mọi thứ thì không có gì nổi bật cả.",
+            "Một cách kiểm tra đơn giản: đọc lại overview và hỏi \"nếu người đọc chỉ đọc đoạn này, họ có biết điều quan trọng nhất của biểu đồ không?\". Nếu có, overview đã làm đúng việc."
           ]
         },
         {
@@ -328,7 +351,12 @@
         }
       ],
       "goal": "Rà nhanh 6 loại main features trước khi viết, và chọn đúng 2 điểm lớn nhất cho overview.",
-      "next": "Đã biết phải nói gì. Bài tiếp theo lo câu đầu tiên của bài viết: mở bài paraphrase đề sao cho đúng đơn vị và không chép nguyên."
+      "next": "Đã biết phải nói gì. Bài tiếp theo lo câu đầu tiên của bài viết: mở bài paraphrase đề sao cho đúng đơn vị và không chép nguyên.",
+      "remember": [
+        "6 main features: **cao nhất, thấp nhất, thay đổi mạnh nhất, ổn định, giống nhau, ngược nhau**.",
+        "Chọn **2 điểm lớn nhất** cho overview; phần còn lại cho thân bài.",
+        "Overview nêu đặc điểm chung, **không cần số liệu**."
+      ]
     },
     {
       "id": "mo-bai",
@@ -340,7 +368,9 @@
         {
           "kind": "teach",
           "items": [
-            "Mở bài chỉ có một câu, nhưng nó lộ ngay bạn có hiểu dữ liệu không. Lỗi hay gặp nhất là sai **đơn vị**: biểu đồ phần trăm mà viết *how much money*, như thể số tiền thật sự tăng."
+            "Mở bài chỉ có một câu, nhưng nó lộ ngay bạn có hiểu dữ liệu hay không.",
+            "Lỗi hay gặp nhất là **sai đơn vị**. Biểu đồ đơn vị % cho biết *tỷ trọng*, không cho biết *lượng*. Viết *how much money* cho biểu đồ phần trăm là mô tả sai dữ liệu ngay câu đầu tiên.",
+            "Quy tắc nhanh: đếm được dùng *the number of*, không đếm được dùng *the amount of*, phần trăm dùng *the proportion / percentage of*."
           ]
         },
         {
@@ -404,7 +434,9 @@
         {
           "kind": "teach",
           "items": [
-            "Paraphrase không phải là thay từ đồng nghĩa ở mọi chỗ. Bốn kỹ thuật dưới đây đổi **cấu trúc**, nên câu nghe tự nhiên hơn và ít rủi ro chọn sai từ."
+            "Paraphrase không có nghĩa là thay từ đồng nghĩa ở mọi chỗ. Thay từng chữ dễ chọn nhầm từ, và câu nghe gượng.",
+            "Bốn kỹ thuật dưới đây đổi **cấu trúc** thay vì đổi từng chữ: giải nghĩa bằng mệnh đề, đổi dạng từ, dùng cụm danh từ, đảo số liệu lên đầu câu. Câu vẫn tự nhiên, và rủi ro sai từ thấp hơn nhiều.",
+            "Lưu ý: từ chép nguyên từ đề không được tính vào số từ, nên paraphrase còn giúp bài đủ độ dài."
           ]
         },
         {
@@ -462,7 +494,12 @@
         }
       ],
       "goal": "Viết câu mở bài trong 1 phút: chọn đúng cấu trúc theo **đơn vị** dữ liệu và paraphrase không chép đề.",
-      "next": "Từ bài sau, ta đi vào từng nhóm dạng bài. Nhóm đầu tiên, phổ biến nhất: dữ liệu **thay đổi theo thời gian**."
+      "next": "Từ bài sau, ta đi vào từng nhóm dạng bài. Nhóm đầu tiên, phổ biến nhất: dữ liệu **thay đổi theo thời gian**.",
+      "remember": [
+        "Chọn cấu trúc theo đơn vị: **number** (đếm được), **amount** (không đếm được), **proportion** (phần trăm).",
+        "Biểu đồ % không cho biết lượng: đừng viết *how much* cho tỷ trọng.",
+        "Paraphrase bằng **đổi cấu trúc**, không thay từng chữ."
+      ]
     },
     {
       "id": "change-over-time",
@@ -472,10 +509,104 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Trước khi học cách viết, hãy nhìn đề. Dành vài giây trả lời câu hỏi của bước 1 trong quy trình: **dữ liệu có thay đổi theo thời gian không, đơn vị là gì?**"
+        },
+        {
+          "kind": "essay",
+          "prompt": "The line graph shows the number of visitors to four museums in a city between 2000 and 2020.",
+          "figure": {
+            "type": "line",
+            "title": "Visitors to four museums, 2000–2020",
+            "yLabel": "millions",
+            "yMax": 10,
+            "ticks": 5,
+            "x": [
+              "2000",
+              "2005",
+              "2010",
+              "2015",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "History Museum",
+                "values": [
+                  5,
+                  6,
+                  7,
+                  6.5,
+                  6
+                ]
+              },
+              {
+                "name": "Science Museum",
+                "values": [
+                  2,
+                  3,
+                  4.5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "name": "Natural History Museum",
+                "values": [
+                  1.5,
+                  2,
+                  2.5,
+                  3.2,
+                  4
+                ]
+              },
+              {
+                "name": "Art Gallery",
+                "values": [
+                  4,
+                  3.6,
+                  3.2,
+                  2.8,
+                  2.5
+                ]
+              }
+            ]
+          },
+          "data": "History Museum: 5 triệu → đỉnh 7 triệu (2010) → 6 triệu. Science Museum: 2 → 8 triệu. Natural History Museum: 1,5 → 4 triệu. Art Gallery: 4 → 2,5 triệu.",
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Line graph",
+              "q": "The graph shows the number of international students enrolled at universities in three countries between 2000 and 2020."
+            },
+            {
+              "type": "Bar chart nhiều năm",
+              "q": "The bar chart shows the percentage of households with internet access in four regions in 2005, 2010 and 2015.",
+              "note": "Bar chart nhưng có nhiều mốc thời gian: vẫn viết như change over time."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: người đọc muốn biết cái gì đã thay đổi",
+          "md": "Có nhiều mốc thời gian nghĩa là có **xu hướng** để kể. Mọi quyết định trong bài, từ overview đến cách chia đoạn, đều xuất phát từ câu hỏi \"cái gì đã thay đổi, và đối tượng nào nổi bật?\"."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Khi dữ liệu có nhiều mốc thời gian, câu hỏi của người đọc là \"**cái gì đã thay đổi?**\". Vì vậy overview nói về xu hướng: so điểm đầu với điểm cuối, bỏ qua dao động nhỏ."
+            "Khi dữ liệu có nhiều mốc thời gian, câu hỏi của người đọc là: \"**cái gì đã thay đổi?**\"",
+            "Vì vậy overview nói về **xu hướng**: so điểm đầu với điểm cuối, bỏ qua dao động nhỏ ở giữa. Sau đó thêm **khác biệt chính**: đối tượng cao nhất, thấp nhất, hoặc thay đổi mạnh nhất.",
+            "Một overview tốt thường chỉ có hai câu, không có con số: một câu xu hướng chung, một câu điểm nổi bật."
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Cách viết từng đoạn",
+          "md": "Giờ đến cách viết từng đoạn. Hai đoạn quyết định điểm Task Achievement là overview và cách chia thân bài, nên ta đi từ đó."
         },
         {
           "kind": "list",
@@ -489,7 +620,9 @@
         {
           "kind": "teach",
           "items": [
-            "Thân bài không chia theo năm, mà chia theo **nhóm đối tượng có xu hướng giống hoặc ngược nhau**. Gom như vậy thì mỗi câu đã là một phép so sánh, thay vì một dòng số liệu."
+            "Thân bài **không chia theo năm**, mà chia theo **nhóm đối tượng có xu hướng giống hoặc ngược nhau**.",
+            "Lý do: nếu chia theo năm, mỗi câu chỉ là một dòng số liệu (\"năm 2000 A là…, B là…\"). Nếu gom theo xu hướng, mỗi câu đã là một phép so sánh (\"A tăng mạnh, trong khi B giảm dần\"). Giám khảo chấm phép so sánh, không chấm số dòng.",
+            "Mẹo bắt đầu: Body 1 mở bằng đối tượng **cao nhất ở năm đầu**, rồi đặt cạnh nó một đối tượng cùng hoặc ngược xu hướng."
           ]
         },
         {
@@ -516,71 +649,16 @@
           ]
         },
         {
-          "kind": "frames",
-          "title": "Khung câu cốt lõi",
-          "core": true,
-          "items": [
-            {
-              "frame": "Overall, there was an increase / a decline in [X], with [Y] witnessing the most dramatic rise.",
-              "example": "Overall, there was an increase in the number of visitors to three of the four museums, with the Science Museum witnessing the most dramatic rise."
-            },
-            {
-              "frame": "Despite this, [Y] consistently had the lowest figures throughout the period.",
-              "example": "Despite this, the Natural History Museum consistently had the lowest figures throughout the period."
-            },
-            {
-              "frame": "The figure for [X] started at [A], after which it saw a [adj] rise to [B] before ending the period at [C].",
-              "example": "The figure for the History Museum started at 5 million, after which it saw a steady rise to 7 million in 2010 before ending the period at 6 million."
-            },
-            {
-              "frame": "[Số liệu] + S + V in [năm], with a subsequent [adj] rise to [B] (and a final drop to [C]).",
-              "example": "Around 2 million people visited the Science Museum in 2000, with a subsequent sharp rise to 8 million in 2020.",
-              "note": "Sau *with* là danh từ hoặc V-ing, không chia động từ."
-            },
-            {
-              "frame": "Similar changes, but to a lesser extent, can be seen in the figures for [Y] and [Z], which grew from [A] to [B] and from [C] to [D] respectively.",
-              "example": "Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which grew from 1.5 million to 4 million."
-            },
-            {
-              "frame": "[X] increased from [A] to [B], followed by a final drop to [C] [N] years later.",
-              "example": "The number of overseas students increased from 0.4 million in 1970 to 1.4 million in 1985, followed by a final drop to 0.8 million 15 years later."
-            },
-            {
-              "frame": "Conversely / By contrast, the figure for [Y] fell from [A] to [B].",
-              "example": "By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million."
-            }
-          ]
-        },
-        {
-          "kind": "pitfalls",
-          "title": "Lỗi hay gặp",
-          "items": [
-            {
-              "wrong": "with the UK saw the most dramatic rise",
-              "right": "with the UK seeing / witnessing the most dramatic rise",
-              "why": "Sau giới từ *with* không dùng động từ chia thì."
-            },
-            {
-              "wrong": "The figure of Germany",
-              "right": "The figure for Germany",
-              "why": "Collocation cố định là *the figure for*."
-            },
-            {
-              "wrong": "reach a peak at 35%",
-              "right": "reach a peak of 35% / peak at 35%",
-              "why": "Hai collocation khác nhau, không trộn."
-            },
-            {
-              "wrong": "Mô tả từng năm của từng đường",
-              "right": "Gom các đường cùng xu hướng",
-              "why": "Liệt kê máy móc bị giới hạn khoảng band 5 Task Achievement."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
         },
         {
           "kind": "teach",
           "items": [
-            "Hãy nhìn bài mẫu qua phần giải phẫu dưới đây. Để ý overview không có con số nào, còn thân bài mở bằng đối tượng cao nhất năm đầu và đặt cạnh nó một đối tượng có xu hướng ngược lại."
+            "Giờ hãy nhìn một bài mẫu hoàn chỉnh qua phần giải phẫu bên dưới.",
+            "Có hai điều cần để ý. Thứ nhất, **overview không có con số nào** mà vẫn nói đủ xu hướng chung và ngoại lệ. Thứ hai, **Body 1** mở bằng đối tượng cao nhất năm đầu và đặt ngay cạnh nó một đối tượng có xu hướng ngược lại.",
+            "Bấm \"Giảng câu tiếp\" để đi qua từng câu, hoặc bấm thẳng vào câu bạn muốn hỏi."
           ]
         },
         {
@@ -600,12 +678,12 @@
             {
               "role": "Overview",
               "text": "The Art Gallery was the only exception, attracting fewer visitors in 2020 than in 2000.",
-              "note": "Khác biệt chính: đối tượng đi ngược xu hướng."
+              "note": "Câu thứ hai của overview nêu **khác biệt chính**: một đối tượng đi ngược xu hướng chung. Ngoại lệ luôn là main feature đáng nói, vì nó làm bức tranh chung chính xác hơn."
             },
             {
               "role": "Thân bài 1",
               "text": "The number of visitors to the History Museum started at 5 million, after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million.",
-              "note": "Mở bằng đối tượng **cao nhất năm đầu**, tả điểm đầu, đỉnh, điểm cuối.",
+              "note": "Thân bài 1 mở bằng đối tượng **cao nhất năm đầu**. Thay vì đọc từng năm, câu chỉ tả ba điểm có ý nghĩa: điểm đầu, đỉnh, điểm cuối. Cấu trúc *started at…, after which… before ending…* gói cả ba vào một câu.",
               "br": true
             },
             {
@@ -707,10 +785,99 @@
             }
           ],
           "note": "Body 1 mở bằng đối tượng cao nhất năm đầu (History) và đối tượng có xu hướng ngược lại (Art Gallery). Body 2 gom hai bảo tàng cùng xu hướng tăng."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu cốt lõi",
+          "core": true,
+          "items": [
+            {
+              "frame": "Overall, there was an increase / a decline in [X], with [Y] witnessing the most dramatic rise.",
+              "example": "Overall, there was an increase in the number of visitors to three of the four museums, with the Science Museum witnessing the most dramatic rise."
+            },
+            {
+              "frame": "Despite this, [Y] consistently had the lowest figures throughout the period.",
+              "example": "Despite this, the Natural History Museum consistently had the lowest figures throughout the period."
+            },
+            {
+              "frame": "The figure for [X] started at [A], after which it saw a [adj] rise to [B] before ending the period at [C].",
+              "example": "The figure for the History Museum started at 5 million, after which it saw a steady rise to 7 million in 2010 before ending the period at 6 million."
+            },
+            {
+              "frame": "[Số liệu] + S + V in [năm], with a subsequent [adj] rise to [B] (and a final drop to [C]).",
+              "example": "Around 2 million people visited the Science Museum in 2000, with a subsequent sharp rise to 8 million in 2020.",
+              "note": "Sau *with* là danh từ hoặc V-ing, không chia động từ."
+            },
+            {
+              "frame": "Similar changes, but to a lesser extent, can be seen in the figures for [Y] and [Z], which grew from [A] to [B] and from [C] to [D] respectively.",
+              "example": "Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which grew from 1.5 million to 4 million."
+            },
+            {
+              "frame": "[X] increased from [A] to [B], followed by a final drop to [C] [N] years later.",
+              "example": "The number of overseas students increased from 0.4 million in 1970 to 1.4 million in 1985, followed by a final drop to 0.8 million 15 years later."
+            },
+            {
+              "frame": "Conversely / By contrast, the figure for [Y] fell from [A] to [B].",
+              "example": "By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Lỗi thường gặp",
+          "md": "Cuối cùng, rà lại những lỗi hay gặp nhất của dạng này."
+        },
+        {
+          "kind": "pitfalls",
+          "title": "Lỗi hay gặp",
+          "items": [
+            {
+              "wrong": "with the UK saw the most dramatic rise",
+              "right": "with the UK seeing / witnessing the most dramatic rise",
+              "why": "Sau giới từ *with* không dùng động từ chia thì."
+            },
+            {
+              "wrong": "The figure of Germany",
+              "right": "The figure for Germany",
+              "why": "Collocation cố định là *the figure for*."
+            },
+            {
+              "wrong": "reach a peak at 35%",
+              "right": "reach a peak of 35% / peak at 35%",
+              "why": "Hai collocation khác nhau, không trộn."
+            },
+            {
+              "wrong": "Mô tả từng năm của từng đường",
+              "right": "Gom các đường cùng xu hướng",
+              "why": "Liệt kê máy móc bị giới hạn khoảng band 5 Task Achievement."
+            }
+          ]
+        },
+        {
+          "kind": "mcq",
+          "q": "Overview nào đúng cho bài mẫu bảo tàng?",
+          "options": [
+            "The History Museum had 5 million visitors in 2000 and 6 million in 2020.",
+            "Overall, visitor numbers rose at most museums, with the Science Museum growing fastest, while the Art Gallery declined.",
+            "The graph shows four museums between 2000 and 2020."
+          ],
+          "answer": 1,
+          "explain": "B nêu xu hướng chung và hai điểm nổi bật, không cần số. A là câu thân bài; C là câu mở bài."
         }
       ],
       "goal": "Viết overview gồm **xu hướng chung + khác biệt chính**, và gom các đối tượng cùng xu hướng vào một đoạn.",
-      "next": "Một biến thể của change over time có thêm đường **Total**. Nó đổi cách viết overview, nên cần một bài riêng."
+      "next": "Một biến thể của change over time có thêm đường **Total**. Nó đổi cách viết overview, nên cần một bài riêng.",
+      "remember": [
+        "Overview = **xu hướng chung** (đầu so với cuối) + **khác biệt chính**.",
+        "Thân bài gom **theo xu hướng**, không theo năm; mở bằng đối tượng cao nhất năm đầu.",
+        "Nhiều đường giống nhau: gom bằng *to a greater / lesser extent*.",
+        "Sau *with* là danh từ hoặc V-ing: *with X seeing*, không *with X saw*."
+      ]
     },
     {
       "id": "total",
@@ -719,6 +886,83 @@
       "summary": "Phải nói về tổng và thành phần đóng góp.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Trước khi học cách viết, hãy nhìn đề. Dành vài giây trả lời câu hỏi của bước 1 trong quy trình: **dữ liệu có thay đổi theo thời gian không, đơn vị là gì?** Ở dạng này còn một câu nữa: **có đường Total không?**"
+        },
+        {
+          "kind": "essay",
+          "prompt": "The line graph shows the amount of air pollutants emitted in a country from three sources, and in total, between 1990 and 2005.",
+          "figure": {
+            "type": "line",
+            "title": "Air pollutant emissions (million tonnes)",
+            "yLabel": "million tonnes",
+            "yMax": 10,
+            "ticks": 5,
+            "x": [
+              "1990",
+              "1993",
+              "1996",
+              "1999",
+              "2002",
+              "2005"
+            ],
+            "series": [
+              {
+                "name": "Total",
+                "values": [
+                  8.0,
+                  7.4,
+                  6.7,
+                  5.6,
+                  4.5,
+                  4.0
+                ]
+              },
+              {
+                "name": "Industry",
+                "values": [
+                  4.5,
+                  4.0,
+                  3.4,
+                  2.6,
+                  1.6,
+                  1.2
+                ]
+              },
+              {
+                "name": "Households",
+                "values": [
+                  2.5,
+                  2.2,
+                  1.9,
+                  1.5,
+                  1.2,
+                  0.9
+                ]
+              },
+              {
+                "name": "Transport",
+                "values": [
+                  1.0,
+                  1.2,
+                  1.4,
+                  1.5,
+                  1.7,
+                  1.9
+                ]
+              }
+            ]
+          },
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: tổng và thành phần",
+          "md": "Có Total thì người đọc hỏi hai câu: tổng thay đổi thế nào, và thành phần nào gây ra điều đó."
+        },
         {
           "kind": "teach",
           "items": [
@@ -736,6 +980,11 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Cách viết overview và Body 1",
+          "md": "Overview nối tổng với thành phần đóng góp chính; Body 1 mở bằng đường Total. Ví dụ dưới cho thấy khác biệt giữa tả tách rời và nối lại."
+        },
+        {
           "kind": "compare",
           "bad": "Overall, the total amount of pollutants fell. Industry fell, households fell and transport rose.",
           "good": "Overall, total emissions fell by around half, ==which was largely the result of a sharp decline from industry((1))==.",
@@ -745,23 +994,9 @@
           "title": "Tổng và thành phần: tách rời hay nối lại"
         },
         {
-          "kind": "frames",
-          "title": "Khung câu",
-          "core": true,
-          "items": [
-            {
-              "frame": "Overall, there was a decline in the total amount of [X], which was the result of decreases in [A] and [B].",
-              "example": "Overall, there was a decline in the total amount of air pollutants emitted, which was the result of decreases in emissions from industry and households."
-            },
-            {
-              "frame": "[Số liệu] of [X] was [V-ed] in total in [năm], with a gradual decline to [B] at the end of the period.",
-              "example": "In total, 8 million tonnes of pollutants were emitted in 1990, with a gradual decline to 4 million tonnes by 2005."
-            },
-            {
-              "frame": "[Z] saw an increase, surpassing [Y] to become [the largest source] from [năm] onwards.",
-              "example": "Emissions from transport saw an increase, surpassing those from industry to become the largest source from 2002 onwards."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
         },
         {
           "kind": "essay",
@@ -847,10 +1082,39 @@
             }
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nêu tổng giảm một nửa **và lý do nằm ở thành phần nào**, đúng yêu cầu của dạng có Total. (2) Body 1 mở bằng đường Total rồi nối ngay sang thành phần đóng góp lớn nhất (*Industry was the main contributor to this fall*), nên Total không bị tả tách rời. (3) Số liệu được diễn giải thành tỷ lệ: *more than half of the total*, *by almost three quarters*, *nearly half of all emissions*. (4) Body 2 gom hai xu hướng ngược nhau (households giảm, transport tăng) bằng *By contrast*, rồi kết bằng hệ quả *As a result*. (5) Điểm vượt năm 2002 là chi tiết đắt giá, được nêu đúng mốc."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu",
+          "core": true,
+          "items": [
+            {
+              "frame": "Overall, there was a decline in the total amount of [X], which was the result of decreases in [A] and [B].",
+              "example": "Overall, there was a decline in the total amount of air pollutants emitted, which was the result of decreases in emissions from industry and households."
+            },
+            {
+              "frame": "[Số liệu] of [X] was [V-ed] in total in [năm], with a gradual decline to [B] at the end of the period.",
+              "example": "In total, 8 million tonnes of pollutants were emitted in 1990, with a gradual decline to 4 million tonnes by 2005."
+            },
+            {
+              "frame": "[Z] saw an increase, surpassing [Y] to become [the largest source] from [năm] onwards.",
+              "example": "Emissions from transport saw an increase, surpassing those from industry to become the largest source from 2002 onwards."
+            }
+          ]
         }
       ],
       "goal": "Viết overview cho biểu đồ có Total: tổng tăng hay giảm, và **thành phần nào gây ra** điều đó.",
-      "next": "Biến thể tiếp theo: biểu đồ có cả số liệu dự báo. Khung viết giữ nguyên, chỉ khác ở **thì** và ngôn ngữ dự báo."
+      "next": "Biến thể tiếp theo: biểu đồ có cả số liệu dự báo. Khung viết giữ nguyên, chỉ khác ở **thì** và ngôn ngữ dự báo.",
+      "remember": [
+        "Overview phải nói **tổng tăng hay giảm và thành phần nào gây ra**.",
+        "Body 1 mở bằng đường Total, rồi nối ngay sang thành phần đóng góp lớn nhất.",
+        "Bỏ sót Total là mất điểm Task Achievement."
+      ]
     },
     {
       "id": "future",
@@ -860,13 +1124,86 @@
       "source": "supplement",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Trước khi học cách viết, hãy nhìn đề. Dành vài giây trả lời câu hỏi của bước 1 trong quy trình: **dữ liệu có thay đổi theo thời gian không, đơn vị là gì?** Thêm một câu: **mốc nào là số liệu đã qua, mốc nào là dự báo?**"
+        },
+        {
+          "kind": "essay",
+          "prompt": "The line graph shows the percentage of the population aged 65 and over in three countries between 1980 and 2020, with projections to 2040.",
+          "figure": {
+            "type": "line",
+            "title": "Population aged 65 and over (%)",
+            "yLabel": "%",
+            "yMax": 40,
+            "ticks": 4,
+            "projectFrom": 5,
+            "x": [
+              "1980",
+              "1990",
+              "2000",
+              "2010",
+              "2020",
+              "2030",
+              "2040"
+            ],
+            "series": [
+              {
+                "name": "Country A",
+                "values": [
+                  9,
+                  12,
+                  17,
+                  23,
+                  28,
+                  32,
+                  35
+                ]
+              },
+              {
+                "name": "Country B",
+                "values": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  16,
+                  20,
+                  24
+                ]
+              },
+              {
+                "name": "Country C",
+                "values": [
+                  5,
+                  5,
+                  6,
+                  7,
+                  9,
+                  13,
+                  18
+                ]
+              }
+            ]
+          },
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: hai phần thời gian, hai kiểu ngôn ngữ",
+          "md": "Khung viết giữ nguyên như change over time. Khác biệt duy nhất là **thì**: quá khứ cho phần đã qua, ngôn ngữ dự báo cho phần tương lai."
+        },
+        {
           "kind": "text",
           "md": "Dạng này dùng nguyên khung change over time. Khác biệt chính là **thì**: quá khứ cho số liệu đã qua, ngôn ngữ dự báo cho số liệu tương lai, và không khẳng định chắc chắn."
         },
         {
           "kind": "teach",
           "items": [
-            "Số liệu tương lai là **dự báo**, không phải sự thật. Vì vậy câu tả chúng nên mang sắc thái \"được dự kiến\", và đây cũng là cơ hội thể hiện ngữ pháp đa dạng."
+            "Số liệu tương lai là **dự báo**, không phải sự thật. Câu tả chúng cần mang sắc thái \"được dự kiến\", không khẳng định chắc chắn.",
+            "Lỗi phổ biến là dùng *will* cho mọi câu. Câu vẫn đúng ngữ pháp, nhưng vừa đơn điệu, vừa nói dự báo như điều chắc chắn xảy ra.",
+            "Hãy luân phiên *is projected to, is expected to, is likely to, is forecast to*. Đây cũng là cơ hội tự nhiên để thể hiện ngữ pháp đa dạng cho tiêu chí Grammar."
           ]
         },
         {
@@ -880,56 +1217,9 @@
           "title": "Ngôn ngữ dự báo"
         },
         {
-          "kind": "phrases",
-          "title": "Ngôn ngữ dự báo",
-          "core": true,
-          "items": [
-            {
-              "en": "is projected / predicted / expected to + V",
-              "vi": "được dự báo sẽ",
-              "example": "The figure for solar power is projected to reach 30% by 2040."
-            },
-            {
-              "en": "is likely to + V",
-              "vi": "có khả năng sẽ",
-              "example": "Coal is likely to remain the least used source."
-            },
-            {
-              "en": "is forecast to + V",
-              "vi": "được dự báo",
-              "example": "Car ownership is forecast to fall slightly after 2030."
-            },
-            {
-              "en": "by + năm tương lai",
-              "vi": "trước / đến năm",
-              "example": "by 2050"
-            }
-          ]
-        },
-        {
-          "kind": "frames",
-          "title": "Khung câu",
-          "items": [
-            {
-              "frame": "Overall, [X] increased between [năm] and [năm] and is projected to continue rising until [năm].",
-              "example": "Overall, the use of renewable energy increased between 2000 and 2020 and is projected to continue rising until 2040."
-            }
-          ]
-        },
-        {
-          "kind": "pitfalls",
-          "items": [
-            {
-              "wrong": "Dùng *will* cho mọi câu dự báo",
-              "right": "Luân phiên *is projected to*, *is expected to*, *is likely to*",
-              "why": "Số liệu tương lai là dự báo, không phải sự thật."
-            },
-            {
-              "wrong": "Trộn thì quá khứ và tương lai trong cùng một mốc",
-              "right": "Mốc đã qua dùng quá khứ, mốc tương lai dùng ngôn ngữ dự báo",
-              "why": "Lệch thì làm mất điểm Grammatical Range & Accuracy."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Để ý thân bài chia theo mốc thời gian: Body 1 là quá khứ, Body 2 là dự báo."
         },
         {
           "kind": "essay",
@@ -1009,10 +1299,77 @@
             }
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nói cả quá khứ và dự báo, mỗi câu một ý lớn. (2) Thân bài chia theo **mốc thời gian**: Body 1 là số liệu đã qua (thì quá khứ), Body 2 là dự báo, nên không lẫn thì. (3) Ngôn ngữ dự báo luân phiên: *is projected to*, *is expected to*, *is forecast for*, *is set to*, *is likely to*. (4) Chi tiết được chọn lọc: điểm giao nhau năm 1990, mức tăng gấp đôi của C. (5) *The steepest relative increase* chính xác hơn *the fastest growth*: C tăng 100%, còn A chỉ tăng 25% dù cộng thêm nhiều điểm phần trăm hơn."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "phrases",
+          "title": "Ngôn ngữ dự báo",
+          "core": true,
+          "items": [
+            {
+              "en": "is projected / predicted / expected to + V",
+              "vi": "được dự báo sẽ",
+              "example": "The figure for solar power is projected to reach 30% by 2040."
+            },
+            {
+              "en": "is likely to + V",
+              "vi": "có khả năng sẽ",
+              "example": "Coal is likely to remain the least used source."
+            },
+            {
+              "en": "is forecast to + V",
+              "vi": "được dự báo",
+              "example": "Car ownership is forecast to fall slightly after 2030."
+            },
+            {
+              "en": "by + năm tương lai",
+              "vi": "trước / đến năm",
+              "example": "by 2050"
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu",
+          "items": [
+            {
+              "frame": "Overall, [X] increased between [năm] and [năm] and is projected to continue rising until [năm].",
+              "example": "Overall, the use of renewable energy increased between 2000 and 2020 and is projected to continue rising until 2040."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Lỗi thường gặp",
+          "md": "Cuối cùng, rà lại những lỗi hay gặp nhất của dạng này."
+        },
+        {
+          "kind": "pitfalls",
+          "items": [
+            {
+              "wrong": "Dùng *will* cho mọi câu dự báo",
+              "right": "Luân phiên *is projected to*, *is expected to*, *is likely to*",
+              "why": "Số liệu tương lai là dự báo, không phải sự thật."
+            },
+            {
+              "wrong": "Trộn thì quá khứ và tương lai trong cùng một mốc",
+              "right": "Mốc đã qua dùng quá khứ, mốc tương lai dùng ngôn ngữ dự báo",
+              "why": "Lệch thì làm mất điểm Grammatical Range & Accuracy."
+            }
+          ]
         }
       ],
       "goal": "Tách rõ số liệu đã qua và số liệu dự báo, và dùng ngôn ngữ dự báo thay cho *will*.",
-      "next": "Nhóm dạng bài thứ hai ngược hẳn: dữ liệu **chỉ ở một thời điểm**. Không còn xu hướng để tả, nên cả overview lẫn từ vựng đều đổi."
+      "next": "Nhóm dạng bài thứ hai ngược hẳn: dữ liệu **chỉ ở một thời điểm**. Không còn xu hướng để tả, nên cả overview lẫn từ vựng đều đổi.",
+      "remember": [
+        "Khung giống change over time; khác ở **thì**.",
+        "Số liệu đã qua dùng quá khứ; số liệu tương lai dùng **ngôn ngữ dự báo**.",
+        "Luân phiên *is projected / expected / likely to*, không lặp *will*."
+      ]
     },
     {
       "id": "no-change",
@@ -1022,9 +1379,106 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Trước khi học cách viết, hãy nhìn đề. Dành vài giây trả lời câu hỏi của bước 1 trong quy trình: **dữ liệu có thay đổi theo thời gian không, đơn vị là gì?** Ở đây câu trả lời là **không**: chỉ có một thời điểm."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The bar chart shows the percentage of employees in two cities who use different means of transport to travel to work.",
+          "figure": {
+            "type": "hbar",
+            "title": "Means of transport used to travel to work (% of employees)",
+            "unit": "%",
+            "xMax": 50,
+            "ticks": 5,
+            "categories": [
+              "Car",
+              "Bus",
+              "Metro",
+              "Walking",
+              "Cycling",
+              "Other"
+            ],
+            "series": [
+              {
+                "name": "City A",
+                "values": [
+                  45,
+                  20,
+                  5,
+                  15,
+                  10,
+                  5
+                ]
+              },
+              {
+                "name": "City B",
+                "values": [
+                  20,
+                  35,
+                  25,
+                  5,
+                  10,
+                  5
+                ]
+              }
+            ]
+          },
+          "data": "City A: car 45%, bus 20%, walking 15%, cycling 10%, metro 5%, other 5%. City B: bus 35%, metro 25%, car 20%, cycling 10%, walking 5%, other 5%.",
+          "paragraphs": [],
+          "title": "Đề mẫu 1: bar chart"
+        },
+        {
+          "kind": "essay",
+          "prompt": "The pie charts show the main sources of electricity in two countries, X and Y, in 2020.",
+          "figure": {
+            "type": "pie",
+            "title": "Sources of electricity, 2020",
+            "categories": [
+              "Coal",
+              "Natural gas",
+              "Nuclear",
+              "Hydroelectric",
+              "Wind and solar"
+            ],
+            "pies": [
+              {
+                "name": "Country X",
+                "values": [
+                  45,
+                  25,
+                  15,
+                  10,
+                  5
+                ]
+              },
+              {
+                "name": "Country Y",
+                "values": [
+                  8,
+                  20,
+                  32,
+                  12,
+                  28
+                ]
+              }
+            ]
+          },
+          "paragraphs": [],
+          "title": "Đề mẫu 2: pie chart"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: so sánh, không kể xu hướng",
+          "md": "Một thời điểm nghĩa là không có gì tăng hay giảm. Nhiệm vụ chuyển hẳn sang **so sánh**, và từ vựng xu hướng phải bỏ."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Khi chỉ có một thời điểm, không có gì \"tăng\" hay \"giảm\". Câu hỏi của người đọc lúc này là \"**cái gì lớn nhất, nhỏ nhất, và đâu là điểm giống nhau?**\". Nhiệm vụ chuyển từ kể chuyện thay đổi sang so sánh."
+            "Khi chỉ có **một thời điểm**, không có gì \"tăng\" hay \"giảm\". Câu hỏi của người đọc lúc này là: \"**cái gì lớn nhất, nhỏ nhất, và đâu là điểm giống nhau?**\"",
+            "Nhiệm vụ chuyển từ kể chuyện thay đổi sang **so sánh**. Overview vì vậy gồm hai phần: **khác biệt** (cao nhất, thấp nhất, ngoại lệ) và **tương đồng** (hạng mục chiếm ưu thế chung, số liệu ngang nhau).",
+            "Hệ quả về từ vựng: bỏ hẳn *increase, decrease, throughout the period*. Ví dụ dưới cho thấy vì sao."
           ]
         },
         {
@@ -1048,6 +1502,11 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Cách chia thân bài",
+          "md": "Số liệu lớn nhất nói trước, gom theo hạng mục hoặc theo cặp đối tượng, hạng mục Other nói cuối."
+        },
+        {
           "kind": "steps",
           "title": "Chia thân bài",
           "items": [
@@ -1066,95 +1525,15 @@
           ]
         },
         {
-          "kind": "teach",
-          "items": [
-            "Các khung câu dưới đây đều là phép so sánh. Để ý cách gom số liệu: *followed by*, *respectively*, *twice as much as*, giúp một câu chứa ba con số mà vẫn dễ đọc."
-          ]
-        },
-        {
-          "kind": "frames",
-          "title": "Khung câu so sánh",
-          "core": true,
-          "items": [
-            {
-              "frame": "[A] was highest at [x], followed by [B] ([y]) and [C] ([z]).",
-              "example": "Oil consumption was highest in Japan at about 70 million tonnes, followed by Canada (35 million) and the UAE (20 million)."
-            },
-            {
-              "frame": "The figures for [B] and [C] were lower, at [y] and [z] respectively.",
-              "example": "The figures for the UAE and Canada were lower, at 20 million and 35 million tonnes respectively."
-            },
-            {
-              "frame": "[N] in [A] far exceeded that in [B] and [C], with respective figures being [x], [y] and [z].",
-              "example": "Oil consumption in Japan far exceeded that in the UAE and Canada, with respective figures being 70, 20 and 35 million tonnes.",
-              "note": "Lặp lại đúng giới từ của cụm gốc: *consumption in Japan* → *that in*; *Japan's consumption* → *that of*."
-            },
-            {
-              "frame": "[A] produced twice / three times as much [N] as [B].",
-              "example": "The Middle East produced twice as much oil as Europe, with respective figures being 20 and 10 million barrels."
-            },
-            {
-              "frame": "About [x]% of [nhóm 1] ..., compared to only [y]% of their [female / male] counterparts.",
-              "example": "About 27% of boys said they often played sports in their free time, compared to only 12% of their female counterparts."
-            },
-            {
-              "frame": "..., which was [x]% and [y]% in that order.",
-              "example": "Dramatic differences were also seen in the proportions of girls and boys doing arts and crafts, which were 25% and 4% in that order."
-            }
-          ]
-        },
-        {
-          "kind": "phrases",
-          "title": "Ngôn ngữ cho pie chart",
-          "source": "supplement",
-          "items": [
-            {
-              "en": "account for / make up / constitute",
-              "vi": "chiếm",
-              "example": "Housing accounted for 35% of household spending."
-            },
-            {
-              "en": "the largest / smallest share",
-              "vi": "phần lớn nhất / nhỏ nhất",
-              "example": "Food made up the largest share of the budget."
-            },
-            {
-              "en": "a quarter / a third / half",
-              "vi": "một phần tư / một phần ba / một nửa",
-              "example": "Transport represented roughly a quarter of the total.",
-              "note": "Luân phiên phân số với % để tránh lặp con số."
-            },
-            {
-              "en": "the majority / a minority of",
-              "vi": "đa số / thiểu số",
-              "example": "The majority of respondents (62%) preferred public transport."
-            }
-          ]
-        },
-        {
-          "kind": "pitfalls",
-          "items": [
-            {
-              "wrong": "...twice as much oil as Europe throughout the period",
-              "right": "...twice as much oil as Europe",
-              "why": "Biểu đồ tĩnh không có khoảng thời gian."
-            },
-            {
-              "wrong": "boys generally enjoy..., girls tended to...",
-              "right": "boys generally enjoyed..., girls tended to...",
-              "why": "Thống nhất một thì trong cùng một câu."
-            },
-            {
-              "wrong": "watching TVs",
-              "right": "watching TV",
-              "why": "Collocation cố định."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Hai bài mẫu viết cho hai đề ở Bước 1. Bài pie chart cho thấy cách gom nhóm theo loại nguồn điện thay vì tả từng nước."
         },
         {
           "kind": "teach",
           "items": [
-            "Bài mẫu bar chart dưới đây làm đúng cả hai việc: overview nêu khác biệt (ô tô ở A, công cộng ở B) và tương đồng (xe đạp bằng nhau), thân bài mở bằng con số lớn nhất."
+            "Bài mẫu bar chart dưới đây làm đúng cả hai việc của overview: nêu **khác biệt** (ô tô áp đảo ở City A, phương tiện công cộng ở City B) và **tương đồng** (xe đạp bằng nhau ở hai thành phố).",
+            "Thân bài mở bằng con số lớn nhất, và hạng mục \"Other\" được để cuối cùng. Toàn bài dùng một thì quá khứ, không có từ chỉ xu hướng."
           ]
         },
         {
@@ -1279,6 +1658,103 @@
           "note": "**Vì sao đạt band cao.** (1) Overview không nêu số, chỉ nêu bức tranh lớn: X dựa vào nhiên liệu hóa thạch, Y cân bằng hơn. (2) Thân bài **gom nhóm** theo loại nguồn (hóa thạch, rồi ít carbon), không tả từng nước riêng, nên mỗi câu đều là một phép so sánh. (3) Cộng gộp từ chính số liệu (*70%*, *just over a quarter* = 28%) là phân tích hợp lệ, không thêm ý ngoài biểu đồ. (4) Xen kẽ phân số và phần trăm: *almost half*, *a further quarter*, *more than double*. (5) Nhắc cả điểm tương đồng (hydro) cho cân đối. Pie chart một thời điểm: không dùng *increase*, *decrease*."
         },
         {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Mọi khung câu ở dạng này đều là phép so sánh."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Các khung câu dưới đây đều là **phép so sánh**, vì đó là nhiệm vụ của dạng này.",
+            "Để ý cách chúng gom số liệu: *followed by* xếp hạng, *respectively* gắn nhiều số vào nhiều đối tượng, *twice as much as* biến hai con số thành một quan hệ. Nhờ vậy một câu chứa được ba con số mà vẫn dễ đọc."
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu so sánh",
+          "core": true,
+          "items": [
+            {
+              "frame": "[A] was highest at [x], followed by [B] ([y]) and [C] ([z]).",
+              "example": "Oil consumption was highest in Japan at about 70 million tonnes, followed by Canada (35 million) and the UAE (20 million)."
+            },
+            {
+              "frame": "The figures for [B] and [C] were lower, at [y] and [z] respectively.",
+              "example": "The figures for the UAE and Canada were lower, at 20 million and 35 million tonnes respectively."
+            },
+            {
+              "frame": "[N] in [A] far exceeded that in [B] and [C], with respective figures being [x], [y] and [z].",
+              "example": "Oil consumption in Japan far exceeded that in the UAE and Canada, with respective figures being 70, 20 and 35 million tonnes.",
+              "note": "Lặp lại đúng giới từ của cụm gốc: *consumption in Japan* → *that in*; *Japan's consumption* → *that of*."
+            },
+            {
+              "frame": "[A] produced twice / three times as much [N] as [B].",
+              "example": "The Middle East produced twice as much oil as Europe, with respective figures being 20 and 10 million barrels."
+            },
+            {
+              "frame": "About [x]% of [nhóm 1] ..., compared to only [y]% of their [female / male] counterparts.",
+              "example": "About 27% of boys said they often played sports in their free time, compared to only 12% of their female counterparts."
+            },
+            {
+              "frame": "..., which was [x]% and [y]% in that order.",
+              "example": "Dramatic differences were also seen in the proportions of girls and boys doing arts and crafts, which were 25% and 4% in that order."
+            }
+          ]
+        },
+        {
+          "kind": "phrases",
+          "title": "Ngôn ngữ cho pie chart",
+          "source": "supplement",
+          "items": [
+            {
+              "en": "account for / make up / constitute",
+              "vi": "chiếm",
+              "example": "Housing accounted for 35% of household spending."
+            },
+            {
+              "en": "the largest / smallest share",
+              "vi": "phần lớn nhất / nhỏ nhất",
+              "example": "Food made up the largest share of the budget."
+            },
+            {
+              "en": "a quarter / a third / half",
+              "vi": "một phần tư / một phần ba / một nửa",
+              "example": "Transport represented roughly a quarter of the total.",
+              "note": "Luân phiên phân số với % để tránh lặp con số."
+            },
+            {
+              "en": "the majority / a minority of",
+              "vi": "đa số / thiểu số",
+              "example": "The majority of respondents (62%) preferred public transport."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Lỗi thường gặp và tự kiểm tra",
+          "md": "Cuối cùng, rà lại những lỗi hay gặp nhất của dạng này."
+        },
+        {
+          "kind": "pitfalls",
+          "items": [
+            {
+              "wrong": "...twice as much oil as Europe throughout the period",
+              "right": "...twice as much oil as Europe",
+              "why": "Biểu đồ tĩnh không có khoảng thời gian."
+            },
+            {
+              "wrong": "boys generally enjoy..., girls tended to...",
+              "right": "boys generally enjoyed..., girls tended to...",
+              "why": "Thống nhất một thì trong cùng một câu."
+            },
+            {
+              "wrong": "watching TVs",
+              "right": "watching TV",
+              "why": "Collocation cố định."
+            }
+          ]
+        },
+        {
           "kind": "mcq",
           "q": "Pie chart một năm: điện từ than 40%, khí 30%, gió 20%, khác 10%. Câu nào **sai** về văn phong dạng này?",
           "options": [
@@ -1291,7 +1767,13 @@
         }
       ],
       "goal": "Viết overview so sánh (**khác biệt + tương đồng**) cho dữ liệu một thời điểm, không dùng ngôn ngữ xu hướng.",
-      "next": "Biểu đồ tĩnh có một trường hợp khó: bảng số liệu dày đặc. Nguyên tắc so sánh giữ nguyên, nhưng phải gom nhóm mạnh tay hơn."
+      "next": "Biểu đồ tĩnh có một trường hợp khó: bảng số liệu dày đặc. Nguyên tắc so sánh giữ nguyên, nhưng phải gom nhóm mạnh tay hơn.",
+      "remember": [
+        "Một thời điểm = **so sánh**, không có xu hướng.",
+        "Overview = **khác biệt + tương đồng**.",
+        "Không dùng *increase, decrease, throughout the period*.",
+        "Số lớn nhất nói trước, hạng mục Other nói cuối."
+      ]
     },
     {
       "id": "table-heavy",
@@ -1301,9 +1783,75 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Đề bảng thường có 4–6 dòng và 3–5 cột: quá nhiều số để nhắc hết trong 20 phút."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The table shows how much money five organisations spent on four areas in 2010.",
+          "figure": {
+            "type": "table",
+            "title": "Spending by five organisations, 2010 ($ million)",
+            "columns": [
+              "Organisation",
+              "Staff",
+              "Buildings",
+              "Marketing",
+              "Research"
+            ],
+            "rows": [
+              [
+                "Charity",
+                "12",
+                "3",
+                "4",
+                "1"
+              ],
+              [
+                "Hospital",
+                "40",
+                "15",
+                "2",
+                "8"
+              ],
+              [
+                "University",
+                "35",
+                "20",
+                "5",
+                "25"
+              ],
+              [
+                "Museum",
+                "10",
+                "8",
+                "3",
+                "2"
+              ],
+              [
+                "Sports club",
+                "7",
+                "5",
+                "6",
+                "0.5"
+              ]
+            ]
+          },
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: đọc theo cột, gom phần còn lại",
+          "md": "Bảng dày là bẫy về thời gian. Cách thoát là đọc theo **hạng mục** và chỉ nêu số nổi bật."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Bảng nhiều số là cái bẫy về thời gian: 20 phút không đủ để nhắc mọi ô, và nhắc mọi ô cũng là liệt kê máy móc. Mẹo là đọc bảng theo **cột**: mỗi hạng mục có một người dẫn đầu và một nhóm \"còn lại\"."
+            "Bảng nhiều số là **cái bẫy về thời gian**: 20 phút không đủ để nhắc mọi ô, và nhắc mọi ô cũng chính là liệt kê máy móc, thứ bị chặn trần Task Achievement.",
+            "Mẹo là đọc bảng theo **cột (hạng mục)** thay vì theo dòng. Mỗi hạng mục có một \"người dẫn đầu\" và một nhóm \"còn lại\". Nêu người dẫn đầu bằng số chính xác, gom nhóm còn lại bằng số xấp xỉ.",
+            "Kết quả là thân bài có cấu trúc rõ: mỗi đoạn một vài hạng mục, mỗi hạng mục một phép so sánh."
           ]
         },
         {
@@ -1315,6 +1863,11 @@
             "Chia đoạn theo **hạng mục** (cột), không theo từng quốc gia hay tổ chức.",
             "Lấy số cao nhất làm mốc, gom phần còn lại bằng số xấp xỉ (*around*, *about*) hoặc *the remaining [N]*."
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Cách viết câu gom nhóm",
+          "md": "Ví dụ dưới so sánh đọc từng dòng với gom theo hạng mục; các khung câu tiếp theo là công cụ để gom."
         },
         {
           "kind": "compare",
@@ -1348,6 +1901,11 @@
               "example": "Some 19% of household income in Germany went on entertainment, in comparison with 15% in Spain and 13% in France."
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Thân bài chia theo hạng mục, không theo tổ chức."
         },
         {
           "kind": "essay",
@@ -1423,7 +1981,12 @@
         }
       ],
       "goal": "Không đi từng ô trong bảng: chia đoạn theo **hạng mục**, lấy số nổi bật làm mốc và gom phần còn lại.",
-      "next": "Ngược với bảng dày là biểu đồ quá ít số liệu. Nguy cơ lúc này là bài quá mỏng."
+      "next": "Ngược với bảng dày là biểu đồ quá ít số liệu. Nguy cơ lúc này là bài quá mỏng.",
+      "remember": [
+        "Không đi từng ô: chia đoạn theo **hạng mục (cột)**.",
+        "Nêu người dẫn đầu bằng số chính xác, **gom phần còn lại** bằng số xấp xỉ.",
+        "Dùng *ranging from… to…*, *the remaining N*, *around*."
+      ]
     },
     {
       "id": "few-data",
@@ -1433,13 +1996,39 @@
       "source": "supplement",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Ngược với bảng dày: chỉ 1–2 đối tượng và vài mốc thời gian."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Line graph 2 đường",
+              "q": "The graph shows the number of cars and bicycles sold in a city between 2000 and 2020.",
+              "note": "Hai đường cắt nhau năm 2012: chi tiết đắt giá nhất của bài."
+            },
+            {
+              "type": "Bar chart 1 đối tượng",
+              "q": "The chart shows the average price of a cup of coffee in a café from 1990 to 2020."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: nhìn hình dạng, không chỉ hai đầu",
+          "md": "Nguy cơ chính là bài quá mỏng. Lời giải là tả kỹ hình dạng và chia theo giai đoạn."
+        },
+        {
           "kind": "text",
           "md": "Khi chỉ có 1–2 đối tượng và ít mốc, nguy cơ là **không đủ 150 từ** và overview quá mỏng."
         },
         {
           "kind": "teach",
           "items": [
-            "Ít số liệu không có nghĩa là ít điều để nói. Thay vì chỉ nói điểm đầu và cuối, hãy nhìn **hình dạng** của đường: đỉnh, đáy, tốc độ, và lúc hai đường cắt nhau. Chia thân bài theo **giai đoạn** để mỗi đoạn có chuyện để kể."
+            "Ít số liệu không có nghĩa là ít điều để nói. Nguy cơ thật là bài **quá mỏng**: overview một câu, thân bài vài con số, không đủ 150 từ.",
+            "Hãy nhìn **hình dạng** của đường thay vì chỉ điểm đầu và điểm cuối: đỉnh ở đâu, đáy ở đâu, tốc độ nhanh hay chậm, và **lúc hai đường cắt nhau**. Điểm giao nhau thường là chi tiết đắt giá nhất.",
+            "Rồi chia thân bài theo **giai đoạn** (trước và sau điểm giao nhau) thay vì theo đối tượng, để mỗi đoạn có một câu chuyện so sánh riêng."
           ]
         },
         {
@@ -1451,6 +2040,11 @@
             "Chỉ ra các **điểm giao nhau** và đối tượng nào cao hơn trong từng giai đoạn.",
             "Chia thân bài **theo giai đoạn thời gian** thay vì theo đối tượng."
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu và tự kiểm tra",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
         },
         {
           "kind": "frames",
@@ -1482,7 +2076,12 @@
         }
       ],
       "goal": "Viết đủ 150 từ chất lượng khi biểu đồ chỉ có 1–2 đối tượng: tả kỹ giai đoạn, điểm giao nhau và tốc độ.",
-      "next": "Hết các biểu đồ số liệu. Nhóm cuối là các dạng đặc biệt, mỗi dạng có bố cục riêng, bắt đầu từ hai biểu đồ trong cùng một đề."
+      "next": "Hết các biểu đồ số liệu. Nhóm cuối là các dạng đặc biệt, mỗi dạng có bố cục riêng, bắt đầu từ hai biểu đồ trong cùng một đề.",
+      "remember": [
+        "Nguy cơ chính là **bài quá mỏng**, không đủ 150 từ.",
+        "Tả kỹ **hình dạng**: đỉnh, đáy, tốc độ, **điểm giao nhau**.",
+        "Chia thân bài **theo giai đoạn** thay vì theo đối tượng."
+      ]
     },
     {
       "id": "mixed",
@@ -1492,9 +2091,96 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Hai biểu đồ trong một đề, thường một cái theo thời gian và một cái tại một thời điểm."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The line graph shows the number of domestic and international students at a university between 2010 and 2020. The bar chart shows the home countries of its international students in 2020.",
+          "figure": {
+            "type": "multi",
+            "charts": [
+              {
+                "type": "line",
+                "title": "Students at the university, 2010–2020",
+                "yMax": 20000,
+                "ticks": 4,
+                "x": [
+                  "2010",
+                  "2012",
+                  "2014",
+                  "2016",
+                  "2018",
+                  "2020"
+                ],
+                "series": [
+                  {
+                    "name": "Domestic",
+                    "values": [
+                      15000,
+                      15200,
+                      15300,
+                      15500,
+                      15800,
+                      16000
+                    ]
+                  },
+                  {
+                    "name": "International",
+                    "values": [
+                      2000,
+                      2700,
+                      3500,
+                      4400,
+                      5400,
+                      6500
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "hbar",
+                "title": "International students by home country, 2020",
+                "xMax": 2500,
+                "ticks": 5,
+                "categories": [
+                  "China",
+                  "India",
+                  "Vietnam",
+                  "Indonesia",
+                  "Other"
+                ],
+                "series": [
+                  {
+                    "name": "Students",
+                    "values": [
+                      2200,
+                      1500,
+                      900,
+                      600,
+                      1300
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "data": "Line: international 2.000 → 6.500; domestic 15.000 → 16.000. Bar (2020): China 2.200, India 1.500, Vietnam 900, Indonesia 600, other 1.300.",
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: một overview chung, hai thân bài riêng",
+          "md": "Overview cho thấy bạn nhìn được bức tranh chung; thân bài tách riêng để số liệu không lẫn."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Hai biểu đồ thường bổ sung cho nhau, ví dụ một cái cho xu hướng, một cái cho cơ cấu. Nguyên tắc rất đơn giản: overview gom **điểm nổi bật nhất của cả hai** vào một đoạn, còn thân bài tách riêng để số liệu không lẫn."
+            "Hai biểu đồ trong một đề thường **bổ sung cho nhau**: một cái cho xu hướng theo thời gian, một cái cho cơ cấu tại một thời điểm.",
+            "Nguyên tắc đơn giản: **overview gom điểm nổi bật nhất của cả hai** vào một đoạn, vì giám khảo muốn thấy bạn nhìn được bức tranh chung. **Thân bài tách riêng**, mỗi đoạn một biểu đồ, để số liệu của hai biểu đồ không lẫn vào nhau.",
+            "Bài có thể dài hơn bài thường một chút, nhưng vẫn phải chọn lọc: mỗi biểu đồ chỉ cần những điểm nổi bật nhất."
           ]
         },
         {
@@ -1509,14 +2195,9 @@
           ]
         },
         {
-          "kind": "frames",
-          "core": true,
-          "items": [
-            {
-              "frame": "The [line graph] illustrates [A], while the [bar chart] gives information about [B].",
-              "example": "The line graph illustrates the number of UK residents travelling abroad between 1979 and 1999, while the bar chart gives information about their five most popular destinations in 1999."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
         },
         {
           "kind": "essay",
@@ -1609,10 +2290,30 @@
               "en": "Students from China numbered approximately 2,200 in 2020, followed by those from India at 1,500. The figures for Vietnam and Indonesia were lower, at 900 and 600 respectively, while the remaining 1,300 came from a range of other countries. Together, China and India accounted for more than half of all international students."
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Khung câu mở bài giới thiệu cả hai biểu đồ."
+        },
+        {
+          "kind": "frames",
+          "core": true,
+          "items": [
+            {
+              "frame": "The [line graph] illustrates [A], while the [bar chart] gives information about [B].",
+              "example": "The line graph illustrates the number of UK residents travelling abroad between 1979 and 1999, while the bar chart gives information about their five most popular destinations in 1999."
+            }
+          ]
         }
       ],
       "goal": "Xử lý đề có hai biểu đồ: một overview chung, mỗi thân bài một biểu đồ.",
-      "next": "Dạng đặc biệt tiếp theo không có con số nào: bản đồ. Ở đây \"dữ liệu\" là vị trí và sự thay đổi của các công trình."
+      "next": "Dạng đặc biệt tiếp theo không có con số nào: bản đồ. Ở đây \"dữ liệu\" là vị trí và sự thay đổi của các công trình.",
+      "remember": [
+        "Mở bài giới thiệu cả hai biểu đồ, nối bằng *while*.",
+        "Một overview chứa **điểm nổi bật nhất của cả hai**.",
+        "Body 1 = biểu đồ 1, Body 2 = biểu đồ 2; không trộn số liệu."
+      ]
     },
     {
       "id": "map",
@@ -1622,9 +2323,192 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Hai bản đồ của cùng một nơi ở hai thời điểm. \"Dữ liệu\" ở đây là vị trí và sự thay đổi của các công trình."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The maps show the village of Ashford in 2000 and today.",
+          "figure": {
+            "type": "map",
+            "panels": [
+              {
+                "title": "Ashford, 2000",
+                "items": [
+                  {
+                    "t": "wood",
+                    "x": 12,
+                    "y": 14,
+                    "w": 110,
+                    "h": 78,
+                    "label": "Woodland"
+                  },
+                  {
+                    "t": "farm",
+                    "x": 160,
+                    "y": 14,
+                    "w": 104,
+                    "h": 78,
+                    "label": "Farmland"
+                  },
+                  {
+                    "t": "road",
+                    "x": 0,
+                    "y": 112,
+                    "w": 300,
+                    "h": 12
+                  },
+                  {
+                    "t": "civic",
+                    "x": 124,
+                    "y": 88,
+                    "w": 56,
+                    "h": 20,
+                    "label": "Post office"
+                  },
+                  {
+                    "t": "civic",
+                    "x": 20,
+                    "y": 150,
+                    "w": 80,
+                    "h": 40,
+                    "label": "School"
+                  },
+                  {
+                    "t": "green",
+                    "x": 110,
+                    "y": 150,
+                    "w": 62,
+                    "h": 40,
+                    "label": "Playing\nfield"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "river",
+                    "d": "M160,240 C205,195 250,185 310,165"
+                  },
+                  {
+                    "t": "shop",
+                    "x": 190,
+                    "y": 158,
+                    "w": 60,
+                    "h": 18,
+                    "label": "Shops"
+                  }
+                ]
+              },
+              {
+                "title": "Ashford, today",
+                "items": [
+                  {
+                    "t": "house",
+                    "x": 12,
+                    "y": 14,
+                    "w": 110,
+                    "h": 78,
+                    "label": "Housing estate"
+                  },
+                  {
+                    "t": "shop",
+                    "x": 160,
+                    "y": 14,
+                    "w": 56,
+                    "h": 78,
+                    "label": "Super-\nmarket"
+                  },
+                  {
+                    "t": "road",
+                    "x": 220,
+                    "y": 14,
+                    "w": 44,
+                    "h": 78,
+                    "label": "Car\npark"
+                  },
+                  {
+                    "t": "road",
+                    "x": 0,
+                    "y": 108,
+                    "w": 300,
+                    "h": 20
+                  },
+                  {
+                    "t": "civic",
+                    "x": 124,
+                    "y": 84,
+                    "w": 56,
+                    "h": 20,
+                    "label": "Post office"
+                  },
+                  {
+                    "t": "civic",
+                    "x": 130,
+                    "y": 132,
+                    "w": 44,
+                    "h": 14,
+                    "label": "Bus stop"
+                  },
+                  {
+                    "t": "civic",
+                    "x": 20,
+                    "y": 152,
+                    "w": 104,
+                    "h": 40,
+                    "label": "School\n(extended)"
+                  },
+                  {
+                    "t": "civic",
+                    "x": 130,
+                    "y": 152,
+                    "w": 58,
+                    "h": 40,
+                    "label": "Sports\ncentre"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "river",
+                    "d": "M160,240 C205,195 250,185 310,165"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M174,250 C218,207 260,198 310,180"
+                  },
+                  {
+                    "t": "shop",
+                    "x": 186,
+                    "y": 158,
+                    "w": 34,
+                    "h": 18,
+                    "label": "Café"
+                  },
+                  {
+                    "t": "water",
+                    "x": 226,
+                    "y": 158,
+                    "w": 44,
+                    "h": 18,
+                    "label": "Marina"
+                  }
+                ]
+              }
+            ]
+          },
+          "data": "Tây bắc: rừng nhỏ → khu nhà ở. Đông bắc: đất nông nghiệp → siêu thị và bãi đỗ xe. Trung tâm: đường chính được mở rộng, bưu điện giữ nguyên, thêm trạm xe buýt đối diện bưu điện. Nam: trường học mở rộng, sân chơi → trung tâm thể thao. Đông nam: dãy cửa hàng ven sông → quán cà phê và bến du thuyền, thêm lối đi ven sông.",
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: giúp người đọc vẽ lại bản đồ",
+          "md": "Người đọc không thấy hình, nên mọi câu phải có vị trí và thân bài đi theo một đường cố định."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Với bản đồ, người đọc không nhìn thấy hình, nên câu của bạn phải giúp họ **vẽ lại** được bản đồ trong đầu. Đó là lý do mọi thay đổi phải có vị trí, và thân bài đi theo một đường cố định qua các vùng."
+            "Với bản đồ, người đọc **không nhìn thấy hình**. Câu của bạn phải giúp họ vẽ lại bản đồ trong đầu.",
+            "Đó là lý do có hai quy tắc. Một: **mọi thay đổi phải gắn với vị trí** (\"ở phía tây bắc\", \"dọc bờ sông\"). Hai: thân bài đi theo **một đường cố định** qua các vùng (ví dụ từ tây bắc vào trung tâm rồi các vùng còn lại), để người đọc không bị \"nhảy\" lung tung.",
+            "Overview thì ngược lại: nêu 2–3 thay đổi lớn nhất **mà không cần vị trí chi tiết**, như \"khu dân cư mở rộng, rừng bị thu hẹp\"."
           ]
         },
         {
@@ -1649,102 +2533,9 @@
           "title": "Thay đổi không có vị trí và có vị trí"
         },
         {
-          "kind": "phrases",
-          "title": "Vị trí",
-          "core": true,
-          "items": [
-            {
-              "en": "in the north-west / south-east of the town",
-              "vi": "ở phía tây bắc / đông nam"
-            },
-            {
-              "en": "in the centre",
-              "vi": "ở trung tâm"
-            },
-            {
-              "en": "to the east of / next to / opposite",
-              "vi": "ở phía đông của / cạnh / đối diện"
-            },
-            {
-              "en": "along the river / on the shore of",
-              "vi": "dọc bờ sông / trên bờ"
-            }
-          ]
-        },
-        {
-          "kind": "phrases",
-          "title": "Động từ thay đổi",
-          "core": true,
-          "items": [
-            {
-              "en": "was converted into",
-              "vi": "được chuyển thành",
-              "example": "In the south-west, the cycle track was converted into a road."
-            },
-            {
-              "en": "was replaced by",
-              "vi": "bị thay bằng",
-              "example": "The sports centre was replaced by a restaurant complex."
-            },
-            {
-              "en": "was demolished to make way for",
-              "vi": "bị phá để nhường chỗ cho",
-              "example": "The old factory was demolished to make way for a shopping mall."
-            },
-            {
-              "en": "was redeveloped into",
-              "vi": "được tái phát triển thành"
-            },
-            {
-              "en": "was extended / expanded",
-              "vi": "được mở rộng"
-            },
-            {
-              "en": "was relocated to",
-              "vi": "được dời đến"
-            },
-            {
-              "en": "remained",
-              "vi": "giữ nguyên",
-              "note": "Nội động từ, không dùng bị động: *remained*, không phải *was remained*."
-            }
-          ]
-        },
-        {
-          "kind": "frames",
-          "title": "Khung câu",
-          "items": [
-            {
-              "frame": "Overall, the town underwent a number of dramatic changes, the most significant of which were [A] and [B].",
-              "example": "Overall, the town underwent a number of dramatic changes, the most significant of which were the development of a large residential area and the addition of more shops."
-            },
-            {
-              "frame": "The [vùng] of the town saw several changes, with [A] being expanded and [B] being replaced by [C].",
-              "example": "The north-west of the town saw several changes, with the housing area being expanded and the sports centre being replaced by a restaurant complex."
-            },
-            {
-              "frame": "There used to be [A] in the [vùng], but it was later redeveloped into [B].",
-              "example": "There used to be a fish market in the south-east, but it was later redeveloped into an apartment complex."
-            },
-            {
-              "frame": "[A] remained, while [B] was converted into [C].",
-              "example": "In the centre, the post office and library remained, while the two shops to the north were converted into a supermarket."
-            },
-            {
-              "frame": "..., which was accompanied by [N] being built [vị trí].",
-              "example": "The river was turned into a lake, which was accompanied by a large residential area being built on its shore."
-            }
-          ]
-        },
-        {
-          "kind": "list",
-          "title": "Dạng 1 bản đồ, chọn địa điểm (hiếm)",
-          "source": "supplement",
-          "items": [
-            "So sánh hai vị trí theo từng tiêu chí: giao thông, khu dân cư, cảnh quan.",
-            "Overview nêu khác biệt chính giữa hai vị trí.",
-            "Không đưa quan điểm nên chọn vị trí nào."
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Để ý mỗi thay đổi đều gắn với một vị trí."
         },
         {
           "kind": "essay",
@@ -1933,10 +2724,124 @@
               "en": "To the south, the school was extended, and the playing field next to it was converted into a sports centre. There used to be a row of shops along the river in the south-east, but they were later redeveloped into a café and a small marina, which was accompanied by a footpath being built along the riverbank."
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Ngôn ngữ và mẫu câu",
+          "md": "Hai nhóm từ cần nhất: từ chỉ vị trí và động từ chỉ thay đổi (phần lớn ở bị động)."
+        },
+        {
+          "kind": "phrases",
+          "title": "Vị trí",
+          "core": true,
+          "items": [
+            {
+              "en": "in the north-west / south-east of the town",
+              "vi": "ở phía tây bắc / đông nam"
+            },
+            {
+              "en": "in the centre",
+              "vi": "ở trung tâm"
+            },
+            {
+              "en": "to the east of / next to / opposite",
+              "vi": "ở phía đông của / cạnh / đối diện"
+            },
+            {
+              "en": "along the river / on the shore of",
+              "vi": "dọc bờ sông / trên bờ"
+            }
+          ]
+        },
+        {
+          "kind": "phrases",
+          "title": "Động từ thay đổi",
+          "core": true,
+          "items": [
+            {
+              "en": "was converted into",
+              "vi": "được chuyển thành",
+              "example": "In the south-west, the cycle track was converted into a road."
+            },
+            {
+              "en": "was replaced by",
+              "vi": "bị thay bằng",
+              "example": "The sports centre was replaced by a restaurant complex."
+            },
+            {
+              "en": "was demolished to make way for",
+              "vi": "bị phá để nhường chỗ cho",
+              "example": "The old factory was demolished to make way for a shopping mall."
+            },
+            {
+              "en": "was redeveloped into",
+              "vi": "được tái phát triển thành"
+            },
+            {
+              "en": "was extended / expanded",
+              "vi": "được mở rộng"
+            },
+            {
+              "en": "was relocated to",
+              "vi": "được dời đến"
+            },
+            {
+              "en": "remained",
+              "vi": "giữ nguyên",
+              "note": "Nội động từ, không dùng bị động: *remained*, không phải *was remained*."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Khung câu",
+          "items": [
+            {
+              "frame": "Overall, the town underwent a number of dramatic changes, the most significant of which were [A] and [B].",
+              "example": "Overall, the town underwent a number of dramatic changes, the most significant of which were the development of a large residential area and the addition of more shops."
+            },
+            {
+              "frame": "The [vùng] of the town saw several changes, with [A] being expanded and [B] being replaced by [C].",
+              "example": "The north-west of the town saw several changes, with the housing area being expanded and the sports centre being replaced by a restaurant complex."
+            },
+            {
+              "frame": "There used to be [A] in the [vùng], but it was later redeveloped into [B].",
+              "example": "There used to be a fish market in the south-east, but it was later redeveloped into an apartment complex."
+            },
+            {
+              "frame": "[A] remained, while [B] was converted into [C].",
+              "example": "In the centre, the post office and library remained, while the two shops to the north were converted into a supermarket."
+            },
+            {
+              "frame": "..., which was accompanied by [N] being built [vị trí].",
+              "example": "The river was turned into a lake, which was accompanied by a large residential area being built on its shore."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Biến thể hiếm",
+          "md": "Một bản đồ với hai địa điểm đề xuất: vẫn là so sánh, nhưng không đưa ý kiến chọn chỗ nào."
+        },
+        {
+          "kind": "list",
+          "title": "Dạng 1 bản đồ, chọn địa điểm (hiếm)",
+          "source": "supplement",
+          "items": [
+            "So sánh hai vị trí theo từng tiêu chí: giao thông, khu dân cư, cảnh quan.",
+            "Overview nêu khác biệt chính giữa hai vị trí.",
+            "Không đưa quan điểm nên chọn vị trí nào."
+          ]
         }
       ],
       "goal": "Tả thay đổi trên bản đồ: overview nêu 2–3 thay đổi lớn nhất, thân bài đi theo vùng và **gắn mọi thay đổi với vị trí**.",
-      "next": "Từ bản đồ chuyển sang quy trình. Dạng đầu tiên: quy trình sản xuất, nơi câu bị động là công cụ chính."
+      "next": "Từ bản đồ chuyển sang quy trình. Dạng đầu tiên: quy trình sản xuất, nơi câu bị động là công cụ chính.",
+      "remember": [
+        "Overview: **2–3 thay đổi lớn nhất**, không cần vị trí chi tiết.",
+        "Thân bài đi theo **vùng**, theo một đường cố định.",
+        "**Mọi thay đổi gắn với vị trí**; dùng bị động chính xác (*was replaced by, was converted into*).",
+        "*Remain* không có bị động."
+      ]
     },
     {
       "id": "manufacturing-process",
@@ -1946,9 +2851,62 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Một sơ đồ các bước biến nguyên liệu thành sản phẩm."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The diagram shows how black tea is produced.",
+          "figure": {
+            "type": "process",
+            "title": "Black tea production",
+            "steps": [
+              {
+                "label": "Picking",
+                "sub": "by hand, early morning"
+              },
+              {
+                "label": "Withering",
+                "sub": "on racks, about 12 hours"
+              },
+              {
+                "label": "Rolling",
+                "sub": "by machine, juices released"
+              },
+              {
+                "label": "Fermenting",
+                "sub": "leaves turn dark brown"
+              },
+              {
+                "label": "Drying",
+                "sub": "ovens, high temperature"
+              },
+              {
+                "label": "Sieving and grading",
+                "sub": "by leaf size"
+              },
+              {
+                "label": "Packing and shipping",
+                "sub": "bags or boxes, to retailers"
+              }
+            ]
+          },
+          "data": "Hái lá bằng tay vào sáng sớm → làm héo trên giàn khoảng 12 giờ → vò bằng máy → lên men → sấy trong lò nhiệt độ cao → sàng và phân loại theo kích cỡ lá → đóng gói và vận chuyển.",
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: cái gì được làm, theo thứ tự nào",
+          "md": "Quy trình sản xuất không quan tâm ai làm, nên câu bị động là công cụ chính."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Trong quy trình sản xuất, điều quan trọng là **cái gì được làm**, không phải ai làm. Vì vậy bị động là lựa chọn tự nhiên. Overview giống một bản tóm tắt cho người vội: bao nhiêu bước, bắt đầu và kết thúc ở đâu."
+            "Trong quy trình sản xuất, điều quan trọng là **cái gì được làm**, không phải ai làm. Vì vậy câu **bị động** là lựa chọn tự nhiên: *the leaves are dried*, không phải *workers dry the leaves*.",
+            "Overview giống một bản tóm tắt cho người vội: quy trình có **bao nhiêu bước**, **bắt đầu** bằng gì và **kết thúc** bằng gì.",
+            "Thân bài chia đôi quy trình thành hai giai đoạn cân bằng, và dùng từ nối trình tự đa dạng thay vì lặp *then*."
           ]
         },
         {
@@ -1963,6 +2921,89 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Viết câu nối trình tự",
+          "md": "Lỗi phổ biến nhất của dạng này là chuỗi *then*. Ví dụ dưới cho thấy cách gộp bước thành câu phức."
+        },
+        {
+          "kind": "compare",
+          "bad": "First, leaves are picked. ==Then((1))== they are dried. ==Then((1))== they are rolled. ==Then((1))== they are packed.",
+          "good": "Once the leaves have been picked, they are dried, ==after which((1))== they are rolled ==before being packed((2))==.",
+          "notes": [
+            "Lặp *Then* biến đoạn văn thành danh sách.",
+            "Gộp bước bằng *after which, before being V-ed* tạo câu phức tự nhiên."
+          ],
+          "title": "Chuỗi \"Then\" và câu nối trình tự"
+        },
+        {
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu",
+          "prompt": "The diagram shows how black tea is produced.",
+          "figure": {
+            "type": "process",
+            "title": "Black tea production",
+            "steps": [
+              {
+                "label": "Picking",
+                "sub": "by hand, early morning"
+              },
+              {
+                "label": "Withering",
+                "sub": "on racks, about 12 hours"
+              },
+              {
+                "label": "Rolling",
+                "sub": "by machine, juices released"
+              },
+              {
+                "label": "Fermenting",
+                "sub": "leaves turn dark brown"
+              },
+              {
+                "label": "Drying",
+                "sub": "ovens, high temperature"
+              },
+              {
+                "label": "Sieving and grading",
+                "sub": "by leaf size"
+              },
+              {
+                "label": "Packing and shipping",
+                "sub": "bags or boxes, to retailers"
+              }
+            ]
+          },
+          "data": "Hái lá bằng tay vào sáng sớm → làm héo trên giàn khoảng 12 giờ → vò bằng máy → lên men → sấy trong lò nhiệt độ cao → sàng và phân loại theo kích cỡ lá → đóng gói và vận chuyển.",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagram illustrates the process of producing black tea."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the process comprises seven main stages, beginning with tea leaves being picked by hand and ending with the finished tea being packed and shipped."
+            },
+            {
+              "label": "Body 1",
+              "en": "At the beginning of the process, fresh leaves are picked by hand, usually early in the morning, after which they are spread on racks and left to wither for around 12 hours. Once they have softened, the leaves are rolled by machine in order to break their surface and release their natural juices. They are then left to ferment, during which time they turn dark brown."
+            },
+            {
+              "label": "Body 2",
+              "en": "The process continues with the fermented leaves being dried in large ovens at high temperatures to stop the fermentation. Subsequently, the dried tea is passed through a series of sieves, where it is sorted and graded according to leaf size. Finally, it is packed into bags or boxes before being shipped to retailers and supermarkets."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu và ngôn ngữ",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
           "kind": "frames",
           "core": true,
           "items": [
@@ -1975,16 +3016,6 @@
               "example": "The process continues with the chopped fruit being packed into cans."
             }
           ]
-        },
-        {
-          "kind": "compare",
-          "bad": "First, leaves are picked. ==Then((1))== they are dried. ==Then((1))== they are rolled. ==Then((1))== they are packed.",
-          "good": "Once the leaves have been picked, they are dried, ==after which((1))== they are rolled ==before being packed((2))==.",
-          "notes": [
-            "Lặp *Then* biến đoạn văn thành danh sách.",
-            "Gộp bước bằng *after which, before being V-ed* tạo câu phức tự nhiên."
-          ],
-          "title": "Chuỗi \"Then\" và câu nối trình tự"
         },
         {
           "kind": "phrases",
@@ -2051,68 +3082,15 @@
               "example": "Chemicals are added in order to purify the water."
             }
           ]
-        },
-        {
-          "kind": "essay",
-          "title": "Bài mẫu",
-          "prompt": "The diagram shows how black tea is produced.",
-          "figure": {
-            "type": "process",
-            "title": "Black tea production",
-            "steps": [
-              {
-                "label": "Picking",
-                "sub": "by hand, early morning"
-              },
-              {
-                "label": "Withering",
-                "sub": "on racks, about 12 hours"
-              },
-              {
-                "label": "Rolling",
-                "sub": "by machine, juices released"
-              },
-              {
-                "label": "Fermenting",
-                "sub": "leaves turn dark brown"
-              },
-              {
-                "label": "Drying",
-                "sub": "ovens, high temperature"
-              },
-              {
-                "label": "Sieving and grading",
-                "sub": "by leaf size"
-              },
-              {
-                "label": "Packing and shipping",
-                "sub": "bags or boxes, to retailers"
-              }
-            ]
-          },
-          "data": "Hái lá bằng tay vào sáng sớm → làm héo trên giàn khoảng 12 giờ → vò bằng máy → lên men → sấy trong lò nhiệt độ cao → sàng và phân loại theo kích cỡ lá → đóng gói và vận chuyển.",
-          "paragraphs": [
-            {
-              "label": "Introduction",
-              "en": "The diagram illustrates the process of producing black tea."
-            },
-            {
-              "label": "Overview",
-              "en": "Overall, the process comprises seven main stages, beginning with tea leaves being picked by hand and ending with the finished tea being packed and shipped."
-            },
-            {
-              "label": "Body 1",
-              "en": "At the beginning of the process, fresh leaves are picked by hand, usually early in the morning, after which they are spread on racks and left to wither for around 12 hours. Once they have softened, the leaves are rolled by machine in order to break their surface and release their natural juices. They are then left to ferment, during which time they turn dark brown."
-            },
-            {
-              "label": "Body 2",
-              "en": "The process continues with the fermented leaves being dried in large ovens at high temperatures to stop the fermentation. Subsequently, the dried tea is passed through a series of sieves, where it is sorted and graded according to leaf size. Finally, it is packed into bags or boxes before being shipped to retailers and supermarkets."
-            }
-          ]
         }
       ],
       "goal": "Tả quy trình sản xuất bằng câu bị động, với overview gồm **số bước, bước đầu và bước cuối**.",
-      "next": "Quy trình tự nhiên trông giống quy trình sản xuất, nhưng có hai khác biệt quan trọng: nó không có điểm kết thúc, và dùng chủ động là chính."
+      "next": "Quy trình tự nhiên trông giống quy trình sản xuất, nhưng có hai khác biệt quan trọng: nó không có điểm kết thúc, và dùng chủ động là chính.",
+      "remember": [
+        "Dùng **câu bị động**: điều quan trọng là cái gì được làm.",
+        "Overview = **số bước + bước đầu + bước cuối**.",
+        "Luân phiên từ nối trình tự (*after which, once…, before being…*), không lặp *then*."
+      ]
     },
     {
       "id": "natural-process",
@@ -2122,9 +3100,54 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Một vòng đời hoặc chu trình tự nhiên, không có người làm và không có điểm kết thúc."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The diagram shows the life cycle of a butterfly.",
+          "figure": {
+            "type": "cycle",
+            "title": "Life cycle of a butterfly",
+            "steps": [
+              {
+                "label": "Eggs",
+                "sub": "underside of a leaf",
+                "next": "hatch: ~1 week"
+              },
+              {
+                "label": "Caterpillar",
+                "sub": "feeds, sheds skin",
+                "next": "2–3 weeks"
+              },
+              {
+                "label": "Pupa",
+                "sub": "body transforms",
+                "next": "~2 weeks"
+              },
+              {
+                "label": "Adult butterfly",
+                "sub": "mates, lays eggs",
+                "next": "new eggs"
+              }
+            ]
+          },
+          "data": "Trứng dưới mặt lá của cây làm thức ăn cho sâu → nở sau khoảng 1 tuần → sâu ăn lá, lột da nhiều lần trong 2–3 tuần → kết nhộng → khoảng 2 tuần sau bướm trưởng thành chui ra → giao phối, đẻ trứng mới.",
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: chủ động, và một vòng tròn",
+          "md": "Hai khác biệt với quy trình sản xuất quyết định cả bài: chủ động là chính, và kết bằng vòng lặp."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Vòng đời con bướm không có \"người làm\", nên câu bị động trở nên gượng. Và vì là vòng tròn, không có \"bước cuối\": thay vì *ending with*, ta nói chu trình **bắt đầu lại**."
+            "Quy trình tự nhiên (vòng đời con bướm, chu trình nước) trông giống quy trình sản xuất, nhưng khác ở hai điểm.",
+            "Thứ nhất, **không có \"người làm\"**, nên câu bị động trở nên gượng: *the egg hatches*, không phải *the egg is hatched*. Dùng chủ động là chính, chỉ giữ bị động ở chỗ tự nhiên như *eggs are laid*.",
+            "Thứ hai, đây là **vòng tròn**, không có bước cuối. Thay vì *beginning with… ending with*, overview dùng *from A to B to C*, và thân bài kết bằng việc chu trình **bắt đầu lại**."
           ]
         },
         {
@@ -2139,48 +3162,9 @@
           ]
         },
         {
-          "kind": "frames",
-          "core": true,
-          "items": [
-            {
-              "frame": "Overall, there are [several] stages in the life cycle of [X], from [A] to [B] to [C].",
-              "example": "Overall, there are four main stages in the life cycle of a butterfly, from eggs laid on a leaf to a growing caterpillar to an adult butterfly emerging from its pupa."
-            },
-            {
-              "frame": "This is followed by [N] developing into [N], at which point ...",
-              "example": "This is followed by the eggs developing into tiny tadpoles, at which point they gradually grow limbs."
-            },
-            {
-              "frame": "Finally, the cycle begins again when ...",
-              "example": "Finally, the cycle begins again when two adult frogs mate."
-            }
-          ]
-        },
-        {
-          "kind": "phrases",
-          "items": [
-            {
-              "en": "develop / grow into",
-              "vi": "phát triển thành"
-            },
-            {
-              "en": "emerge from",
-              "vi": "chui ra từ"
-            },
-            {
-              "en": "hatch",
-              "vi": "nở"
-            },
-            {
-              "en": "take place",
-              "vi": "diễn ra",
-              "example": "Mating takes place on the bank of a pond."
-            },
-            {
-              "en": "at which point",
-              "vi": "lúc đó thì"
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
         },
         {
           "kind": "essay",
@@ -2231,10 +3215,64 @@
               "en": "Once fully grown, each caterpillar attaches itself to a stem and forms a hard pupa, inside which its body is gradually transformed. After about two weeks, an adult butterfly emerges with fully developed wings. Finally, the cycle begins again when the adults mate and the female lays new eggs."
             }
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu và ngôn ngữ",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "frames",
+          "core": true,
+          "items": [
+            {
+              "frame": "Overall, there are [several] stages in the life cycle of [X], from [A] to [B] to [C].",
+              "example": "Overall, there are four main stages in the life cycle of a butterfly, from eggs laid on a leaf to a growing caterpillar to an adult butterfly emerging from its pupa."
+            },
+            {
+              "frame": "This is followed by [N] developing into [N], at which point ...",
+              "example": "This is followed by the eggs developing into tiny tadpoles, at which point they gradually grow limbs."
+            },
+            {
+              "frame": "Finally, the cycle begins again when ...",
+              "example": "Finally, the cycle begins again when two adult frogs mate."
+            }
+          ]
+        },
+        {
+          "kind": "phrases",
+          "items": [
+            {
+              "en": "develop / grow into",
+              "vi": "phát triển thành"
+            },
+            {
+              "en": "emerge from",
+              "vi": "chui ra từ"
+            },
+            {
+              "en": "hatch",
+              "vi": "nở"
+            },
+            {
+              "en": "take place",
+              "vi": "diễn ra",
+              "example": "Mating takes place on the bank of a pond."
+            },
+            {
+              "en": "at which point",
+              "vi": "lúc đó thì"
+            }
+          ]
         }
       ],
       "goal": "Tả vòng đời hoặc quy trình tự nhiên: chủ yếu chủ động, overview dạng *from… to… to…*, kết bằng vòng lặp.",
-      "next": "Dạng tiếp theo khó nhất vì không có khung cố định: tả cách một thiết bị hoạt động."
+      "next": "Dạng tiếp theo khó nhất vì không có khung cố định: tả cách một thiết bị hoạt động.",
+      "remember": [
+        "**Chủ động là chính**; chỉ giữ bị động ở chỗ tự nhiên.",
+        "Vòng đời không có điểm kết thúc: overview dùng *from A to B to C*.",
+        "Kết thân bài bằng *the cycle begins again*."
+      ]
     },
     {
       "id": "mechanism",
@@ -2244,9 +3282,159 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Một sơ đồ thiết bị kèm mũi tên chỉ cách vận hành."
+        },
+        {
+          "kind": "essay",
+          "prompt": "The diagram shows how a solar water heater works.",
+          "figure": {
+            "type": "map",
+            "compass": false,
+            "panels": [
+              {
+                "title": "Solar water heater",
+                "items": [
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M10,232 L200,118 L290,118 L290,232 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "sun",
+                    "d": "M30,42 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "ray",
+                    "d": "M42,56 L80,150"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "ray",
+                    "d": "M50,48 L120,124"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "panel",
+                    "d": "M40,192 L150,126 L160,142 L50,208 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "cold",
+                    "d": "M196,100 V162 L60,214 L48,206",
+                    "arrow": true
+                  },
+                  {
+                    "t": "path",
+                    "cls": "hot",
+                    "d": "M155,129 L182,90",
+                    "arrow": true
+                  },
+                  {
+                    "t": "tank",
+                    "x": 182,
+                    "y": 58,
+                    "w": 86,
+                    "h": 42,
+                    "label": "Insulated tank\n+ backup heater"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "cold",
+                    "d": "M298,150 H256 V104",
+                    "arrow": true
+                  },
+                  {
+                    "t": "path",
+                    "cls": "hot",
+                    "d": "M268,66 H296",
+                    "arrow": true
+                  },
+                  {
+                    "t": "text",
+                    "x": 32,
+                    "y": 76,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Sun"
+                  },
+                  {
+                    "t": "text",
+                    "x": 122,
+                    "y": 219,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Panel: glass cover,"
+                  },
+                  {
+                    "t": "text",
+                    "x": 122,
+                    "y": 230,
+                    "w": 0,
+                    "h": 0,
+                    "label": "black plate, copper tubes"
+                  },
+                  {
+                    "t": "text",
+                    "x": 282,
+                    "y": 52,
+                    "w": 0,
+                    "h": 0,
+                    "label": "To taps"
+                  },
+                  {
+                    "t": "text",
+                    "x": 258,
+                    "y": 164,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Cold water"
+                  },
+                  {
+                    "t": "text",
+                    "x": 258,
+                    "y": 175,
+                    "w": 0,
+                    "h": 0,
+                    "label": "from mains"
+                  },
+                  {
+                    "t": "text",
+                    "x": 116,
+                    "y": 98,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Hot water rises"
+                  },
+                  {
+                    "t": "text",
+                    "x": 214,
+                    "y": 196,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Cooler water sinks"
+                  }
+                ]
+              }
+            ]
+          },
+          "paragraphs": [],
+          "title": "Đề mẫu"
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: cấu tạo trước, vận hành sau",
+          "md": "Không có khung cố định, nên ta tự tạo khung bằng hai lớp."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Người đọc cần biết thiết bị **gồm gì** trước khi hiểu nó **chạy thế nào**. Chia đúng hai lớp này thì dạng khó nhất cũng có khung rõ ràng."
+            "Dạng \"thiết bị hoạt động thế nào\" khó vì không có khung cố định. Cách gỡ là chia làm **hai lớp**.",
+            "Lớp 1, **cấu tạo** (Body 1): thiết bị gồm những bộ phận nào, nằm ở đâu, để làm gì. Lớp 2, **vận hành** (Body 2): khi dùng, mọi thứ diễn ra theo thứ tự nào.",
+            "Người đọc cần biết thiết bị *gồm gì* trước khi hiểu nó *chạy thế nào*, nên thứ tự này cũng là thứ tự dễ hiểu nhất."
           ]
         },
         {
@@ -2261,25 +3449,9 @@
           ]
         },
         {
-          "kind": "frames",
-          "items": [
-            {
-              "frame": "There is a [bộ phận] on the [vị trí] for [N] to be [V-ed].",
-              "example": "There is a slot on the left side for coins to be inserted."
-            },
-            {
-              "frame": "Under / Above this part are [N], one to [V] and the other to [V].",
-              "example": "Under this part are two buttons, one to choose a large photo and the other to choose four passport-sized ones."
-            },
-            {
-              "frame": "[Bộ phận] allows users to [V].",
-              "example": "A mirror above the screen allows users to check their appearance."
-            },
-            {
-              "frame": "Turning to how the [device] works, ...",
-              "example": "Turning to how the booth works, users must first close the curtain."
-            }
-          ]
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
         },
         {
           "kind": "essay",
@@ -2436,10 +3608,41 @@
             }
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nêu hai bộ phận chính và đặc điểm vận hành nổi bật nhất (nước tự tuần hoàn, không cần bơm). (2) Đúng bố cục của dạng: Body 1 tả **cấu tạo** theo vị trí (*fixed to a sloping roof*, *sits higher up*, *beneath which*), Body 2 tả **vận hành** theo trình tự. (3) Câu mở Body 2 dùng khung *Turning to how the heater works*. (4) Liên kết bằng quan hệ nhân quả thay vì từ nối máy móc: *which in turn heats*, *As the water warms up, it becomes lighter and rises*. (5) Chỉ tả những gì sơ đồ thể hiện; *lighter* và *sinks* là cách diễn đạt hình mũi tên trên sơ đồ, không thêm kiến thức ngoài."
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "frames",
+          "items": [
+            {
+              "frame": "There is a [bộ phận] on the [vị trí] for [N] to be [V-ed].",
+              "example": "There is a slot on the left side for coins to be inserted."
+            },
+            {
+              "frame": "Under / Above this part are [N], one to [V] and the other to [V].",
+              "example": "Under this part are two buttons, one to choose a large photo and the other to choose four passport-sized ones."
+            },
+            {
+              "frame": "[Bộ phận] allows users to [V].",
+              "example": "A mirror above the screen allows users to check their appearance."
+            },
+            {
+              "frame": "Turning to how the [device] works, ...",
+              "example": "Turning to how the booth works, users must first close the curtain."
+            }
+          ]
         }
       ],
       "goal": "Tả một thiết bị theo hai lớp: Body 1 là **cấu tạo**, Body 2 là **vận hành**.",
-      "next": "Dạng cuối cùng là các đề lạ: vật thể, tiến hóa. Tin tốt là bản chất của chúng vẫn là so sánh."
+      "next": "Dạng cuối cùng là các đề lạ: vật thể, tiến hóa. Tin tốt là bản chất của chúng vẫn là so sánh.",
+      "remember": [
+        "Body 1 = **cấu tạo**: bộ phận, vị trí, chức năng.",
+        "Body 2 = **vận hành**: theo trình tự sử dụng.",
+        "Overview: mục đích thiết bị + đặc điểm vận hành nổi bật nhất."
+      ]
     },
     {
       "id": "unusual",
@@ -2448,6 +3651,31 @@
       "summary": "Bản chất là so sánh đặc điểm giữa các vật thể hoặc giai đoạn.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "part",
+          "title": "Đề mẫu: dạng này trông như thế nào",
+          "md": "Đề lạ: hình vật thể từ nhiều góc nhìn, hoặc các giai đoạn tiến hóa."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Tiến hóa",
+              "q": "The diagrams show how the horse has evolved over 50 million years.",
+              "note": "Có thay đổi theo thời gian: viết như change over time."
+            },
+            {
+              "type": "Vật thể",
+              "q": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
+              "note": "Không có thời gian: viết như so sánh."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: quay về câu hỏi đầu tiên",
+          "md": "Đề lạ không cần khung mới. Hỏi lại câu đầu tiên của cả mục: dữ liệu có thay đổi theo thời gian không?"
+        },
         {
           "kind": "teach",
           "items": [
@@ -2463,6 +3691,11 @@
             "Overview: thay đổi tổng quát lớn nhất (to hơn, tinh xảo hơn, xuất hiện đặc điểm mới).",
             "Chia thân bài theo góc nhìn (trước, sau, cạnh) hoặc theo giai đoạn thời gian."
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Ngôn ngữ và mẫu câu",
+          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
         },
         {
           "kind": "phrases",
@@ -2519,7 +3752,12 @@
         }
       ],
       "goal": "Bình tĩnh trước đề lạ: nhận ra bản chất là **so sánh đặc điểm**, rồi dùng lại khung đã học.",
-      "next": "Bạn đã đi qua mọi dạng bài. Phần cuối là công cụ: ngân hàng ngôn ngữ, sổ lỗi và checklist."
+      "next": "Bạn đã đi qua mọi dạng bài. Phần cuối là công cụ: ngân hàng ngôn ngữ, sổ lỗi và checklist.",
+      "remember": [
+        "Đề lạ vẫn là **so sánh** kích thước, hình dạng, chức năng.",
+        "Có thay đổi theo thời gian (tiến hóa) thì viết như change over time.",
+        "Overview: thay đổi tổng quát lớn nhất (to hơn, tinh xảo hơn, có đặc điểm mới)."
+      ]
     },
     {
       "id": "ngon-ngu",
@@ -2531,7 +3769,9 @@
         {
           "kind": "teach",
           "items": [
-            "Ngân hàng ngôn ngữ được sắp theo **chức năng**: tả xu hướng, nói mức độ, so sánh, nói tỷ lệ. Lexical Resource band 7 đòi dùng từ \"linh hoạt và chính xác\", nghĩa là mỗi từ phải khớp đúng độ lớn của số liệu."
+            "Ngân hàng ngôn ngữ được sắp theo **chức năng**: tả xu hướng, nói mức độ, so sánh, nói tỷ lệ, nói số gần đúng, nói thời gian. Khi viết, bạn tìm theo việc mình đang cần làm.",
+            "Lexical Resource band 7 đòi dùng từ \"**linh hoạt và chính xác**\". Ở Task 1, chính xác nghĩa là mỗi từ phải **khớp đúng độ lớn của số liệu**. Linh hoạt nghĩa là luân phiên cách nói, không lặp *increase* năm lần.",
+            "Bật **Tự kiểm tra** để che phần tiếng Anh và tự nhớ lại: cách này giúp nhớ lâu hơn đọc lại."
           ]
         },
         {
@@ -2611,7 +3851,9 @@
         {
           "kind": "teach",
           "items": [
-            "Thang mức độ là nơi chính xác quan trọng nhất. Tăng từ 10 lên 11 mà viết *dramatically* là mô tả sai dữ liệu, tức là lỗi Task Achievement chứ không chỉ là lỗi từ vựng."
+            "Thang mức độ là nơi **chính xác** quan trọng nhất.",
+            "Ví dụ: tăng từ 100 lên 104 mà viết *dramatically* không chỉ là lỗi từ vựng, mà là **mô tả sai dữ liệu**, tức lỗi Task Achievement. Ngược lại, gấp đôi mà viết *slightly* cũng sai.",
+            "Quy tắc nhanh: nhìn tỷ lệ thay đổi trước, rồi mới chọn từ. Dưới 5% là *slight*, khoảng 10–30% là *moderate / considerable*, gấp đôi trở lên mới là *sharp / dramatic*."
           ]
         },
         {
@@ -2777,7 +4019,13 @@
         }
       ],
       "goal": "Có đủ ngôn ngữ cho xu hướng, mức độ, so sánh, tỷ lệ và số gần đúng, dùng **chính xác** thay vì phô trương.",
-      "next": "Có ngôn ngữ rồi, bài sau là sổ lỗi: những lỗi nhỏ nhưng lặp lại nhiều nhất trong bài Task 1."
+      "next": "Có ngôn ngữ rồi, bài sau là sổ lỗi: những lỗi nhỏ nhưng lặp lại nhiều nhất trong bài Task 1.",
+      "remember": [
+        "Từ mức độ phải **khớp độ lớn số liệu**: nhìn tỷ lệ thay đổi trước khi chọn từ.",
+        "Thang: *slight* < *moderate* < *significant / considerable* < *sharp / dramatic*; tốc độ: *gradual, steady*.",
+        "*the figure for*, *peak at* hoặc *reach a peak of*, *growth* không có *a*.",
+        "Luân phiên phân số và phần trăm để tránh lặp số."
+      ]
     },
     {
       "id": "khong-nen-dung",
@@ -2930,7 +4178,13 @@
         }
       ],
       "goal": "Nhận ra và loại các lỗi văn phong, ngữ pháp, collocation hay gặp nhất của Task 1.",
-      "next": "Bài cuối gom mọi thứ thành checklist 3 phút để soát bài trước khi nộp."
+      "next": "Bài cuối gom mọi thứ thành checklist 3 phút để soát bài trước khi nộp.",
+      "remember": [
+        "*was remained* sai: **remain** không có bị động; *maintain* cần tân ngữ.",
+        "*the figure for*, không *the figure of*.",
+        "Không trộn *reach a peak of* và *peak at*.",
+        "Biểu đồ tĩnh: bỏ *throughout the period*."
+      ]
     },
     {
       "id": "checklist",
@@ -2942,7 +4196,9 @@
         {
           "kind": "teach",
           "items": [
-            "Ba phút cuối, hãy soát theo đúng thứ tự dưới đây. Các dòng đầu kiểm tra những thứ gây trần Task Achievement (overview, nhóm thông tin); các dòng sau mới là lỗi câu chữ."
+            "Ba phút cuối, hãy soát theo **đúng thứ tự** dưới đây.",
+            "Các dòng đầu kiểm tra những thứ **gây trần Task Achievement**: mở bài có paraphrase không, overview có rõ không, thân bài có gom nhóm không. Sửa được một lỗi ở đây đáng giá hơn sửa mười lỗi chính tả.",
+            "Các dòng sau mới là lỗi câu chữ: từ mạo hiểm, đuôi từ, thì và hòa hợp chủ ngữ. Nếu hết giờ giữa chừng, ít nhất bạn đã soát phần quan trọng nhất."
           ]
         },
         {
@@ -2978,7 +4234,13 @@
           ]
         }
       ],
-      "goal": "Soát bài Task 1 trong 3 phút theo thứ tự: overview và nhóm thông tin trước, lỗi nhỏ sau."
+      "goal": "Soát bài Task 1 trong 3 phút theo thứ tự: overview và nhóm thông tin trước, lỗi nhỏ sau.",
+      "remember": [
+        "Soát **overview và nhóm thông tin trước**, lỗi câu chữ sau.",
+        "Kiểm tra đơn vị: *number / amount / proportion*.",
+        "Kiểm tra thì thống nhất và sau *with* là danh từ hoặc V-ing.",
+        "Đủ 150 từ; không ý kiến, không nguyên nhân ngoài dữ liệu."
+      ]
     }
   ],
   "teach": [

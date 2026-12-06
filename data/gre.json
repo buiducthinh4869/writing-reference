@@ -70,7 +70,9 @@
         {
           "kind": "teach",
           "items": [
-            "Đọc bảng điểm theo chiều đi lên. Từ 4 lên 5 là từ \"có lý do và ví dụ liên quan\" sang \"phân tích chu đáo\"; từ 5 lên 6 là \"sâu và tinh\". Khoảng cách nằm ở **chất lượng phân tích**, không ở độ dài hay từ hiếm."
+            "Hãy đọc bảng điểm **theo chiều đi lên**.",
+            "Từ 3 lên 4 là từ \"có quan điểm nhưng phát triển yếu\" sang \"lập trường rõ, có lý do và ví dụ liên quan\". Từ 4 lên 5 là sang \"phân tích chu đáo\". Từ 5 lên 6 là \"sâu và tinh\".",
+            "Khoảng cách giữa các mức nằm ở **chất lượng phân tích**: lý do có được giải thích không, ví dụ có được phân tích không, độ phức tạp của vấn đề có được nhìn thấy không. Không nằm ở độ dài hay từ hiếm."
           ]
         },
         {
@@ -107,7 +109,9 @@
         {
           "kind": "teach",
           "items": [
-            "ETS không quy định bố cục. Khung 5 đoạn dưới đây là **một cách hiệu quả** trong 30 phút: nó dành sẵn chỗ cho thesis có sắc thái và cho phản biện, hai thứ người chấm đánh giá cao."
+            "ETS **không quy định bố cục**. Khung 5 đoạn dưới đây là một cách hiệu quả trong 30 phút, không phải yêu cầu.",
+            "Lý do nó hiệu quả: khung **dành sẵn chỗ** cho hai thứ người chấm đánh giá cao. Mở bài chứa một lập trường có sắc thái; thân bài 3 chứa phần xử lý phản biện. Khi chỗ đã có sẵn, bạn không quên chúng khi đang viết vội.",
+            "Sơ đồ dưới đây cho thấy vai trò của từng đoạn."
           ]
         },
         {
@@ -197,13 +201,9 @@
         {
           "kind": "teach",
           "items": [
-            "Một cảnh báo không thể bỏ qua: ETS kiểm tra độ trùng lặp. Học bố cục và các bước lập luận thì an toàn; học thuộc câu chữ dài là rủi ro bị hủy điểm."
+            "Một cảnh báo không thể bỏ qua: ETS dùng phần mềm phát hiện **độ trùng lặp** cùng với người chấm.",
+            "Bài có đoạn trùng với nguồn khác hoặc với bài của người khác có thể **bị hủy điểm**. Học bố cục và các bước lập luận thì hoàn toàn an toàn; học thuộc câu chữ dài, đặc biệt là đoạn mẫu trên mạng, là rủi ro thật."
           ]
-        },
-        {
-          "kind": "text",
-          "title": "Không học thuộc bài hay đoạn mẫu",
-          "md": "ETS dùng phần mềm phát hiện tương đồng cùng người chấm. Bài có đoạn trùng với nguồn khác hoặc bài của người khác có thể **bị hủy điểm**. Học thuộc **bố cục và bước lập luận** thì được; học thuộc câu chữ dài thì không. Cùng nguyên tắc với Task 2."
         },
         {
           "kind": "links",
@@ -233,7 +233,13 @@
         }
       ],
       "goal": "Biết bài Issue được chấm thế nào, một bài 4, 5, 6 khác nhau ở đâu, và một bố cục 5 đoạn hiệu quả cho 30 phút.",
-      "next": "Nếu bạn đã học IELTS Task 2, bài tiếp theo cho biết kỹ năng nào dùng lại được ngay và chỗ nào phải điều chỉnh."
+      "next": "Nếu bạn đã học IELTS Task 2, bài tiếp theo cho biết kỹ năng nào dùng lại được ngay và chỗ nào phải điều chỉnh.",
+      "remember": [
+        "1 bài Issue, **30 phút**, chấm tổng thể **0–6** (người chấm + e-rater), **không có spell-check**.",
+        "Bài 4 cần: đúng instruction, lập trường rõ, lý do có **ví dụ cụ thể được phân tích**, ngôn ngữ sạch.",
+        "Khung 5 đoạn hiệu quả: mở bài, 2 thân bài ủng hộ, **1 đoạn phản biện**, kết bài.",
+        "**Không học thuộc** câu chữ dài: rủi ro bị hủy điểm."
+      ]
     },
     {
       "id": "tu-ielts-sang-gre",
@@ -249,7 +255,9 @@
         {
           "kind": "teach",
           "items": [
-            "Tin tốt: phần lớn công cụ đã có. Bảng dưới cho thấy mỗi kỹ năng Task 2 \"đổi tên\" thế nào khi sang GRE."
+            "Tin tốt: phần lớn công cụ bạn đã có từ Task 2.",
+            "Bảng dưới cho thấy mỗi kỹ năng Task 2 \"đổi tên\" thế nào khi sang GRE. Ví dụ, lập trường \"chia theo hoàn cảnh\" ở Discussion chính là thesis có điều kiện của GRE; khung phản biện ba bước chính là thân bài 3.",
+            "Nhờ vậy, mỗi bài Task 2 bạn luyện cũng là một buổi luyện một phần kỹ năng GRE."
           ]
         },
         {
@@ -459,7 +467,13 @@
         }
       ],
       "goal": "Dùng lại kỹ năng Task 2 cho GRE, và nắm ba điều chỉnh: lập trường có sắc thái, xử lý phản biện, ví dụ được phân tích.",
-      "next": "Điều chỉnh đầu tiên khi vào phòng thi: đọc instruction. Mỗi đề kèm một trong sáu instruction, và bỏ qua nó là lỗi mất điểm phổ biến nhất."
+      "next": "Điều chỉnh đầu tiên khi vào phòng thi: đọc instruction. Mỗi đề kèm một trong sáu instruction, và bỏ qua nó là lỗi mất điểm phổ biến nhất.",
+      "remember": [
+        "Phần lớn kỹ năng **dùng lại từ Task 2**.",
+        "Ba điều chỉnh: lập trường **có sắc thái**, **xử lý phản biện**, ví dụ **cụ thể và được phân tích**.",
+        "Ví dụ thật, giả định hay cá nhân **đều được ETS chấp nhận**.",
+        "GRE dài hơn (khoảng 450–500 từ), ít thời gian hơn (30 phút)."
+      ]
     },
     {
       "id": "instructions",
@@ -469,9 +483,56 @@
       "source": "supplement",
       "blocks": [
         {
+          "kind": "part",
+          "title": "Đề mẫu: một nhận định, sáu kiểu yêu cầu",
+          "md": "Mỗi đề Issue gồm một nhận định ngắn và một **instruction**. Sáu đề dưới đây (nhận định tự soạn theo phong cách ETS) cho thấy sáu kiểu instruction. Đọc phần in nghiêng cuối mỗi đề: đó là chỗ quyết định bài phải làm gì."
+        },
+        {
+          "kind": "prompts",
+          "items": [
+            {
+              "type": "Statement",
+              "q": "Technology has made people less creative. *…consider ways in which the statement might or might not hold true.*",
+              "note": "Phải xét khi nào nhận định đúng và khi nào không."
+            },
+            {
+              "type": "Recommendation",
+              "q": "Universities should require every student to study a foreign language. *…describe specific circumstances in which adopting the recommendation would or would not be advantageous.*",
+              "note": "Phải nêu hoàn cảnh cụ thể cho cả hai phía."
+            },
+            {
+              "type": "Claim + phản biện",
+              "q": "Great leaders are shaped by circumstances rather than by talent. *…address the most compelling reasons and/or examples that could be used to challenge your position.*",
+              "note": "Bắt buộc có đoạn xử lý phản biện mạnh nhất."
+            },
+            {
+              "type": "Hai quan điểm",
+              "q": "Some believe schools should teach practical skills; others believe they should teach broad knowledge. *…discuss which view more closely aligns with your own… address both of the views.*",
+              "note": "Phải bàn cả hai quan điểm."
+            },
+            {
+              "type": "Claim + reason",
+              "q": "Schools should abolish grades, because grades discourage learning. *…agree or disagree with the claim and the reason on which that claim is based.*",
+              "note": "Phải đánh giá riêng claim và riêng reason."
+            },
+            {
+              "type": "Policy",
+              "q": "Cities should ban private cars from their centres. *…consider the possible consequences of implementing the policy.*",
+              "note": "Phải phân tích hệ quả khi thực thi."
+            }
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Hướng tư duy: instruction quyết định bố cục",
+          "md": "Nhận định cho bạn chủ đề; instruction cho bạn **việc phải làm**. Quy trình 1 phút dưới đây đọc cả hai, theo đúng thứ tự."
+        },
+        {
           "kind": "teach",
           "items": [
-            "Hai bài viết cùng một nhận định có thể phải làm hai việc khác nhau, vì instruction khác nhau. ETS chấm \"kỹ năng xử lý đúng instruction\", nên một bài lập luận sâu mà bỏ instruction vẫn bị trừ."
+            "Hai bài viết về **cùng một nhận định** có thể phải làm hai việc khác nhau, vì **instruction** khác nhau.",
+            "ETS nói rõ người chấm đánh giá kỹ năng xử lý đúng instruction. Vì vậy một bài lập luận sâu sắc mà bỏ qua instruction (ví dụ không xử lý phản biện khi instruction yêu cầu) vẫn bị trừ điểm.",
+            "Quy trình 1 phút dưới đây giúp bạn không bỏ sót."
           ]
         },
         {
@@ -498,20 +559,16 @@
           ]
         },
         {
-          "kind": "teach",
-          "items": [
-            "Bảng dưới đọc theo cột \"Việc cần làm\": đó là phần **bắt buộc** phải có trong dàn ý. Cột cuối nối mỗi dạng với dạng Task 2 bạn đã biết."
-          ]
+          "kind": "part",
+          "title": "Phân tích sáu dạng instruction",
+          "md": "Bảng dưới đọc theo cột \"Việc cần làm\": đó là phần bắt buộc phải có trong dàn ý. Ví dụ sau bảng cho thấy hậu quả khi bỏ qua nó."
         },
         {
-          "kind": "compare",
-          "bad": "Đề: *Claim + reason*.\nBài: đồng ý với claim, đưa hai lý do của riêng mình, ==không nhắc gì đến reason trong đề((1))==.",
-          "good": "Bài: ==đánh giá riêng reason((1))== (đúng một phần), rồi ==đánh giá claim((2))== (không suy ra được từ reason), mỗi phần một đoạn.",
-          "notes": [
-            "Instruction *claim + reason* yêu cầu bàn cả lý do mà đề đưa ra.",
-            "Được phép đồng ý claim mà bác reason, hoặc ngược lại."
-          ],
-          "title": "Làm lệch instruction"
+          "kind": "teach",
+          "items": [
+            "Bảng dưới có sáu dạng instruction. Hãy đọc theo cột **\"Việc cần làm\"**: đó là phần **bắt buộc** phải có trong dàn ý.",
+            "Cột cuối nối mỗi dạng với dạng Task 2 tương ứng, để bạn dùng lại kỹ năng đã có. Ví dụ dạng \"Hai quan điểm\" gần với Discussion; dạng \"Claim + reason\" gần với đề có chữ *and* của IELTS."
+          ]
         },
         {
           "kind": "table",
@@ -566,6 +623,21 @@
           "md": "Trước khi viết, **gạch chân instruction** và kiểm tra dàn ý đã có phần mà instruction yêu cầu chưa. Bỏ instruction là lỗi mất điểm phổ biến nhất."
         },
         {
+          "kind": "compare",
+          "bad": "Đề: *Claim + reason*.\nBài: đồng ý với claim, đưa hai lý do của riêng mình, ==không nhắc gì đến reason trong đề((1))==.",
+          "good": "Bài: ==đánh giá riêng reason((1))== (đúng một phần), rồi ==đánh giá claim((2))== (không suy ra được từ reason), mỗi phần một đoạn.",
+          "notes": [
+            "Instruction *claim + reason* yêu cầu bàn cả lý do mà đề đưa ra.",
+            "Được phép đồng ý claim mà bác reason, hoặc ngược lại."
+          ],
+          "title": "Làm lệch instruction"
+        },
+        {
+          "kind": "part",
+          "title": "Thesis mẫu cho từng dạng",
+          "md": "Mỗi dạng instruction dẫn đến một kiểu thesis hơi khác. Các thesis dưới đây viết cho chính sáu đề ở Bước 1, để bạn thấy đường đi từ đề đến câu lập trường."
+        },
+        {
           "kind": "frames",
           "title": "Thesis mẫu cho từng dạng",
           "items": [
@@ -596,6 +668,11 @@
           ]
         },
         {
+          "kind": "part",
+          "title": "Tự kiểm tra",
+          "md": "Câu hỏi cuối kiểm tra kỹ năng quan trọng nhất của bài: đọc instruction và biết dàn ý phải có gì."
+        },
+        {
           "kind": "mcq",
           "q": "Instruction: *\"…address the most compelling reasons and/or examples that could be used to challenge your position.\"* Dàn ý bắt buộc phải có gì?",
           "options": [
@@ -608,7 +685,13 @@
         }
       ],
       "goal": "Nhận ra 6 dạng instruction trong 1 phút và biết mỗi dạng bắt dàn ý phải có phần nào.",
-      "next": "Đọc xong instruction, bước tiếp theo là chốt thesis trong một câu. Bài sau dạy cách viết thesis có điều kiện mà không thành rào đón."
+      "next": "Đọc xong instruction, bước tiếp theo là chốt thesis trong một câu. Bài sau dạy cách viết thesis có điều kiện mà không thành rào đón.",
+      "remember": [
+        "Mỗi đề kèm **1 trong 6 instruction**; instruction quyết định bố cục.",
+        "**Gạch chân instruction**, kiểm tra dàn ý có phần nó yêu cầu.",
+        "Claim + phản biện: bắt buộc xử lý phản biện **mạnh nhất**.",
+        "Claim + reason: đánh giá **riêng** claim và reason."
+      ]
     },
     {
       "id": "thesis",
@@ -644,7 +727,9 @@
         {
           "kind": "teach",
           "items": [
-            "Điều kiện có thể đặt theo ba trục. Chọn trục nào tùy đề, nhưng tiêu chí là một: người đọc phải **tự phân loại** được một trường hợp mới vào phía đúng hay sai của thesis."
+            "Điều kiện có thể đặt theo **ba trục**: theo hoàn cảnh (đúng khi nào), theo nhóm (đúng với ai), theo mức độ (đúng đến đâu).",
+            "Chọn trục nào tùy đề, nhưng tiêu chí đánh giá chỉ có một: người đọc phải **tự phân loại** được một trường hợp mới vào phía đúng hay phía sai của thesis. Nếu làm được, điều kiện đủ cụ thể. Nếu không, đó là rào đón.",
+            "Sơ đồ dưới đặt ba kiểu thesis trên một trục, từ nói quá đến rào quá."
           ]
         },
         {
@@ -750,7 +835,13 @@
         }
       ],
       "goal": "Viết một thesis có lập trường, có **điều kiện cụ thể** và có cơ chế, phân biệt nó với câu \"it depends\".",
-      "next": "Thesis đã chốt. Giờ đến thân bài: mỗi lý do cần một ví dụ được phân tích, và đoạn phản biện phải giới hạn thesis chứ không lật đổ nó."
+      "next": "Thesis đã chốt. Giờ đến thân bài: mỗi lý do cần một ví dụ được phân tích, và đoạn phản biện phải giới hạn thesis chứ không lật đổ nó.",
+      "remember": [
+        "Thesis tốt có **lập trường + điều kiện cụ thể + cơ chế**.",
+        "Tránh hai cực: **overclaim** (mọi trường hợp) và **hedge** (\"it depends\" không nói phụ thuộc vào gì).",
+        "Ba trục điều kiện: **hoàn cảnh, nhóm, mức độ**.",
+        "Phép thử: người đọc **tự phân loại** được một trường hợp mới."
+      ]
     },
     {
       "id": "doan-van",
@@ -762,7 +853,9 @@
         {
           "kind": "teach",
           "items": [
-            "Chỗ phân biệt bài 4 với bài 3 thường nằm ở một câu: câu nói ví dụ **chứng minh điều gì**. Không có câu đó, ví dụ chỉ là một câu chuyện; có nó, ví dụ trở thành bằng chứng."
+            "Chỗ phân biệt bài 4 với bài 3 thường nằm ở **một câu**: câu nói ví dụ **chứng minh điều gì**.",
+            "Không có câu đó, ví dụ chỉ là một câu chuyện, và người chấm phải tự đoán nó liên quan gì đến lập luận. Có câu đó, ví dụ trở thành **bằng chứng**. Cụm *What this case shows is that…* là cách đơn giản nhất để viết câu này.",
+            "So sánh hai cách dùng cùng một ví dụ ở dưới."
           ]
         },
         {
@@ -804,7 +897,9 @@
         {
           "kind": "teach",
           "items": [
-            "Đoạn phản biện ở GRE khác IELTS một chút: nó thường **không kết bằng bác bỏ hoàn toàn**, mà bằng việc tinh chỉnh thesis. Phản biện đúng ở đâu, và vì vậy thesis đúng trong phạm vi nào."
+            "Đoạn phản biện ở GRE khác IELTS một chút.",
+            "Ở IELTS, phản biện thường kết bằng việc **bẻ gãy** phía kia để củng cố lập trường. Ở GRE, nó thường kết bằng việc **tinh chỉnh thesis**: phản biện đúng ở đâu, và vì vậy thesis đúng trong phạm vi nào. Câu *This objection does not overturn my position; it marks its limit* làm đúng việc đó.",
+            "Kết bài sau đó nêu lại thesis đã được tinh chỉnh, nên bài có cảm giác \"đi đến đâu đó\" thay vì chỉ nhắc lại."
           ]
         },
         {
@@ -863,7 +958,9 @@
         {
           "kind": "teach",
           "items": [
-            "Các lỗi dưới đây đều làm người chấm khó thấy lập luận: ví dụ chung chung, ví dụ không có phân tích, hai đoạn cùng một lý do, phản biện yếu, hoặc đổi lập trường giữa chừng."
+            "Các lỗi dưới đây có một điểm chung: chúng làm người chấm **khó thấy lập luận**.",
+            "Ví dụ chung chung không chứng minh được gì; ví dụ kể dài không có câu phân tích thì không nối về luận điểm; hai thân bài cùng một lý do làm bài dài mà không phát triển; phản biện yếu bỏ lỡ yêu cầu \"mạnh nhất\"; đổi lập trường giữa chừng làm mất quan điểm rõ ràng.",
+            "Che cột \"Đúng\" và thử tự sửa trước."
           ]
         },
         {
@@ -900,7 +997,13 @@
         }
       ],
       "goal": "Viết thân bài ủng hộ có **ví dụ + câu phân tích**, và đoạn phản biện dùng phản bác để xác định phạm vi thesis.",
-      "next": "Thân bài cần ví dụ, và 30 phút không đủ để nghĩ ví dụ mới. Bài tiếp theo là một ngân hàng ví dụ chuẩn bị sẵn."
+      "next": "Thân bài cần ví dụ, và 30 phút không đủ để nghĩ ví dụ mới. Bài tiếp theo là một ngân hàng ví dụ chuẩn bị sẵn.",
+      "remember": [
+        "Thân bài: **câu chủ đề → cơ chế → ví dụ → câu phân tích → nối về thesis**.",
+        "**Câu phân tích** (*What this case shows…*) phân biệt bài 4 với bài 3.",
+        "Phản biện: **mạnh nhất → nhượng bộ thật → chỉ giới hạn → tinh chỉnh thesis**.",
+        "Mỗi thân bài **một lý do khác nhau**; không đổi lập trường."
+      ]
     },
     {
       "id": "vi-du",
@@ -930,7 +1033,8 @@
         {
           "kind": "teach",
           "items": [
-            "Mỗi thẻ dưới đây có ba phần: sự kiện, một câu minh họa, và dòng \"Chứng minh\". Hãy học dòng cuối kỹ nhất, vì đó là thứ bạn sẽ viết thành câu phân tích."
+            "Mỗi thẻ dưới đây có ba phần: **sự kiện** (2–3 chi tiết chắc chắn), **một câu minh họa** cách đưa vào bài, và dòng **\"Chứng minh\"**.",
+            "Hãy học dòng \"Chứng minh\" kỹ nhất, vì đó chính là thứ bạn sẽ viết thành câu phân tích. Câu minh họa chỉ để tham khảo: đừng học thuộc nó, vì học thuộc câu chữ là rủi ro trùng lặp."
           ]
         },
         {
@@ -1065,7 +1169,8 @@
         {
           "kind": "teach",
           "items": [
-            "Bảng cuối là \"bản đồ\": khi gặp một đề, tra chủ đề để lấy 2–3 ví dụ ứng viên. Một ví dụ tốt thường phục vụ được nhiều chủ đề."
+            "Bảng cuối là \"**bản đồ**\" của ngân hàng: khi gặp một đề, tra chủ đề để lấy 2–3 ví dụ ứng viên, rồi chọn cái hợp nhất.",
+            "Để ý một ví dụ tốt thường phục vụ được nhiều chủ đề. Penicillin dùng được cho đề về khoa học, về hợp tác, và về vai trò của nhà nước. Học ít ví dụ nhưng hiểu sâu hiệu quả hơn học nhiều ví dụ nông."
           ]
         },
         {
@@ -1108,7 +1213,13 @@
         }
       ],
       "goal": "Chuẩn bị sẵn khoảng 10 ví dụ linh hoạt, nắm chắc sự kiện và **điều mỗi ví dụ chứng minh**.",
-      "next": "Có ví dụ, có thesis, có đoạn văn. Bước cuối trong phòng thi là 3 phút soát bài, nơi GRE có vài lỗi riêng vì không có spell-check."
+      "next": "Có ví dụ, có thesis, có đoạn văn. Bước cuối trong phòng thi là 3 phút soát bài, nơi GRE có vài lỗi riêng vì không có spell-check.",
+      "remember": [
+        "ETS chấp nhận ví dụ thật, giả định và cá nhân **như nhau**.",
+        "Chuẩn bị khoảng **10 ví dụ linh hoạt**, mỗi ví dụ 2–3 sự kiện chắc chắn.",
+        "Học **sự kiện và điều nó chứng minh**, không học câu.",
+        "Không chắc chi tiết thì dùng tình huống giả định, **đừng bịa**."
+      ]
     },
     {
       "id": "bai-mau",
@@ -1120,7 +1231,9 @@
         {
           "kind": "teach",
           "items": [
-            "Trước khi đọc toàn bài, hãy đi qua các câu then chốt cùng giáo viên. Mỗi màu là một \"động tác\" bạn đã học ở các bài trước."
+            "Trước khi đọc toàn bài, hãy đi qua **các câu then chốt** cùng giáo viên.",
+            "Mỗi màu là một \"động tác\" bạn đã học ở các bài trước: thesis có mức độ, lý do, ví dụ, câu phân tích, phản biện, nhượng bộ, giới hạn thesis, kết luận tinh hơn. Đi hết mười câu, bạn sẽ thấy cả quy trình gói trong một bài hoàn chỉnh.",
+            "Bấm \"Giảng câu tiếp\", hoặc bấm thẳng vào một câu."
           ]
         },
         {
@@ -1134,18 +1247,18 @@
             {
               "role": "Lý do 1",
               "text": "The clearest reason to doubt the statement is that most scientific advances extend earlier work rather than overturn it.",
-              "note": "Câu chủ đề nêu một lý do, gắn thẳng với thesis.",
+              "note": "Câu chủ đề nêu **một lý do** và gắn thẳng với thesis (*to doubt the statement*). Người chấm đọc câu này là biết cả đoạn sẽ chứng minh điều gì.",
               "br": true
             },
             {
               "role": "Ví dụ",
               "text": "Only when Howard Florey and Ernst Chain built on his findings around 1940 was penicillin purified and tested on patients.",
-              "note": "Ví dụ thật, có tên, có thời gian, chỉ dùng chi tiết chắc chắn."
+              "note": "Ví dụ thật, có **tên người và mốc thời gian**, nhưng chỉ dùng chi tiết chắc chắn (*around 1940*). Không nhớ chính xác thì nói khoảng, đừng bịa."
             },
             {
               "role": "Phân tích",
               "text": "What this case shows is that progress often comes from many people refining and applying an idea that already exists.",
-              "note": "Câu phân tích: chỗ phân biệt bài 4 với bài 3."
+              "note": "Đây là **câu phân tích**: nó nói ví dụ chứng minh điều gì. Thiếu câu này, đoạn văn chỉ là một câu chuyện lịch sử; có nó, câu chuyện thành bằng chứng."
             },
             {
               "role": "Lý do 2",
@@ -1156,18 +1269,18 @@
             {
               "role": "Phân tích",
               "text": "A challenge, in other words, needs a framework that others can build on before it can change science.",
-              "note": "*in other words* biến câu chuyện Semmelweis thành một luận điểm."
+              "note": "*in other words* biến câu chuyện Semmelweis thành **một luận điểm khái quát**: thách thức cần một khung lý thuyết để người khác xây tiếp. Lại một câu phân tích, viết theo cách khác."
             },
             {
               "role": "Phản biện",
               "text": "A strong objection is that the greatest moments in science, such as Darwin's theory of evolution, did involve overturning established beliefs.",
-              "note": "Chọn phản biện **mạnh nhất**, không phải phản biện dễ bác.",
+              "note": "Chọn phản biện **mạnh nhất** (Darwin thật sự đã lật đổ một niềm tin), không phải một phản biện yếu dễ bác. Instruction thường yêu cầu đúng điều này.",
               "br": true
             },
             {
               "role": "Nhượng bộ",
               "text": "This is true, and it is the main reason I do not reject the statement entirely.",
-              "note": "Nhượng bộ thật, và cho thấy nó đã định hình thesis từ đầu."
+              "note": "Nhượng bộ **thật**, không nửa vời: *This is true*. Câu còn cho thấy chính phản biện này là lý do thesis ngay từ đầu chỉ \"đồng ý một phần\"."
             },
             {
               "role": "Giới hạn",
@@ -1177,7 +1290,7 @@
             {
               "role": "Kết luận",
               "text": "Originality matters most when it is grounded in what others have already established.",
-              "note": "Kết bài tinh hơn mở bài: không nhắc lại, mà nói rõ hơn điều kiện.",
+              "note": "Kết bài **tinh hơn** mở bài: không nhắc lại nguyên văn, mà nói rõ hơn điều kiện (sự độc đáo có giá trị nhất khi dựa trên nền tảng có sẵn). Bài khép lại ở một ý rõ hơn chỗ nó bắt đầu.",
               "br": true
             }
           ],
@@ -1213,7 +1326,13 @@
         }
       ],
       "goal": "Thấy cả quy trình trong một bài hoàn chỉnh: thesis theo mức độ, hai lý do có ví dụ phân tích, phản biện giới hạn thesis.",
-      "next": "Bài cuối là kế hoạch luyện: luyện GRE song song với Task 2 để không tốn thêm nhiều thời gian."
+      "next": "Bài cuối là kế hoạch luyện: luyện GRE song song với Task 2 để không tốn thêm nhiều thời gian.",
+      "remember": [
+        "Thesis **theo mức độ**: đồng ý một phần, nói rõ phần nào.",
+        "Hai lý do **khác nhau**, mỗi lý do một ví dụ có **câu phân tích**.",
+        "Phản biện mạnh nhất được dùng để **giới hạn** thesis.",
+        "Kết bài **tinh hơn** mở bài."
+      ]
     },
     {
       "id": "soat-bai",
@@ -1307,7 +1426,13 @@
         }
       ],
       "goal": "Soát bài trong 3 phút theo thứ tự: instruction và thesis trước, lỗi chính tả sau.",
-      "next": "Bạn đã đi qua mọi bước. Bài mẫu tiếp theo ghép tất cả lại, và bạn có thể đi qua từng câu cùng giáo viên."
+      "next": "Bạn đã đi qua mọi bước. Bài mẫu tiếp theo ghép tất cả lại, và bạn có thể đi qua từng câu cùng giáo viên.",
+      "remember": [
+        "3 phút cuối: **instruction và thesis trước**, chính tả sau.",
+        "Mỗi thân bài có **ví dụ và câu phân tích**.",
+        "Không spell-check: rà danh sách **từ hay gõ sai**.",
+        "Không mở bài sáo kiểu *In today's world*."
+      ]
     },
     {
       "id": "ke-hoach",
@@ -1319,12 +1444,10 @@
         {
           "kind": "teach",
           "items": [
-            "Kế hoạch này dành cho người học cả IELTS và GRE, hoặc người cần dồn sức cho phần khác của GRE. Ý tưởng chính: vì kỹ năng trùng nhau nhiều, mỗi bài Task 2 có lập trường chia hoàn cảnh hoặc có phản biện đã là một buổi luyện GRE. Bạn chỉ cần thêm vài bài tính giờ đúng điều kiện thi."
+            "Kế hoạch này dành cho người học cả IELTS và GRE, hoặc người cần dồn sức cho phần khác của GRE như Quant.",
+            "Ý tưởng chính: vì kỹ năng trùng nhau nhiều, GRE **không cần buổi học riêng** mà đi kèm việc luyện Task 2. Mỗi bài Task 2 có lập trường chia hoàn cảnh hoặc có đoạn phản biện đã là một buổi luyện một phần kỹ năng GRE.",
+            "Bạn chỉ cần thêm khoảng **4 bài GRE trong 5 tuần**: một bài chuyển đổi từ Task 2 và ba bài tính giờ đúng điều kiện thi."
           ]
-        },
-        {
-          "kind": "text",
-          "md": "Nếu GRE Writing không phải ưu tiên số một của bạn (ví dụ cần dồn thời gian cho Quant, hoặc đang luyện IELTS), không cần buổi học riêng: GRE **đi kèm** việc luyện Task 2. Tổng cộng khoảng **4 bài GRE** trong 5 tuần."
         },
         {
           "kind": "steps",
@@ -1374,7 +1497,13 @@
           ]
         }
       ],
-      "goal": "Có một kế hoạch 5 tuần luyện GRE Writing kèm Task 2, với tiêu chí rõ ràng để biết khi nào đủ."
+      "goal": "Có một kế hoạch 5 tuần luyện GRE Writing kèm Task 2, với tiêu chí rõ ràng để biết khi nào đủ.",
+      "remember": [
+        "Luyện GRE **kèm Task 2**: bài Task 2 có lập trường chia hoàn cảnh hoặc phản biện cũng là luyện GRE.",
+        "Khoảng **4 bài GRE** trong 5 tuần: 1 bài chuyển đổi, 3 bài tính giờ.",
+        "Viết tính giờ, gõ máy, **tắt spell-check**.",
+        "Đạt mục tiêu ổn định thì chuyển thời gian sang phần khác."
+      ]
     }
   ],
   "teach": [
