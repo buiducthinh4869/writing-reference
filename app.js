@@ -25,9 +25,14 @@
     essay: ['prompt', 'figure', 'data', 'paragraphs', 'note'],
     checklist: ['items'],
     scale: ['levels', 'note'],
-    links: ['items']
+    links: ['items'],
+    teach: ['md', 'items'],
+    compare: ['prompt', 'bad', 'good', 'notes', 'badLabel', 'goodLabel'],
+    anatomy: ['intro', 'parts'],
+    chain: ['items', 'note'],
+    mcq: ['q', 'options', 'answer', 'explain']
   };
-  var PAGE_FIELDS = ['id', 'group', 'title', 'summary', 'source', 'uses', 'blocks'];
+  var PAGE_FIELDS = ['id', 'group', 'title', 'summary', 'source', 'uses', 'blocks', 'goal', 'next'];
 
   var state = {
     data: {},          // id -> section JSON
@@ -59,6 +64,8 @@
     if (s == null) return '';
     if (typeof s !== 'string') s = typeof s === 'object' ? JSON.stringify(s) : String(s);
     return esc(s)
+      .replace(/==(?=\S)([\s\S]*?\S)==/g, '<mark class="hl">$1</mark>')
+      .replace(/\(\((\d{1,2})\)\)/g, '<sup class="cnum">$1</sup>')
       .replace(/\*\*(?=\S)([\s\S]*?\S)\*\*/g, '<strong>$1</strong>')
       .replace(/\*(?=\S)([^*]*?\S)\*/g, '<em>$1</em>');
   }
@@ -66,12 +73,13 @@
     return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
       .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
   }
-  function plain(s) { return String(s || '').replace(/\*\*?/g, ''); }
+  function plain(s) { return String(s || '').replace(/\*\*?|==|\(\(\d{1,2}\)\)/g, ''); }
   function wordCount(s) { var m = String(s || '').match(/[^\s—–]+/g); return m ? m.length : 0; }
   function badge(text, tip, cls) {
     return '<span class="badge ' + (cls || '') + '" tabindex="0" data-tip="' + esc(tip) + '" title="' + esc(tip) + '">' + esc(text) + '</span>';
   }
-  function supplementBadge() { return badge('bổ sung', TIP_SUPPLEMENT, 'badge-supp'); }
+  // Không hiện nhãn nguồn (khóa học / bổ sung): nội dung được trình bày như một bài giảng thống nhất.
+  function supplementBadge() { return ''; }
   function arr(x, label) {
     if (Array.isArray(x)) return x;
     if (x != null) warn(label + ': cần mảng, nhận ' + typeof x);
@@ -413,6 +421,83 @@
     }).join('') + '</div>';
   };
 
+  // ---------- Khối bài giảng ----------
+  var TEACHER_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" class="av-bg"/>' +
+    '<path d="M11 43c1.5-8 7-12.5 13-12.5S35.5 35 37 43" class="av-body"/>' +
+    '<circle cx="24" cy="20" r="8.5" class="av-face"/>' +
+    '<path d="M15.5 18.5c.5-6.5 4.5-9.5 8.5-9.5s8.5 3 8.5 9.5c-2-3-5-4.5-8.5-4.5s-6.5 1.5-8.5 4.5z" class="av-hair"/>' +
+    '<circle cx="20.5" cy="20.5" r="2.6" class="av-glass"/><circle cx="27.5" cy="20.5" r="2.6" class="av-glass"/><path d="M23.1 20.5h1.8" class="av-glass"/>' +
+    '<path d="M21.5 25.2c1.6 1.2 3.4 1.2 5 0" class="av-glass"/></svg>';
+  function teacher(inner, cls) {
+    return '<div class="teach reveal' + (cls ? ' ' + cls : '') + '"><div class="teacher">' + TEACHER_SVG + '</div>' +
+      '<div class="bubble"><div class="t-name">Giáo viên</div>' + inner + '</div></div>';
+  }
+
+  // Lời giảng: một hoặc nhiều đoạn, hiện dần khi cuộn tới.
+  R.teach = function (b) {
+    var items = b.items ? arr(b.items, 'teach.items') : [b.md];
+    return teacher(items.map(function (t, i) { return '<p class="tp" style="--i:' + i + '">' + md(t) + '</p>'; }).join(''));
+  };
+
+  // Ví dụ chưa tốt → bản sửa → chẩn đoán. ==...== tô chỗ cần nhìn, ((n)) đánh số khớp với ghi chú.
+  R.compare = function (b) {
+    var side = function (x, cls, tag) {
+      if (!x) return '';
+      if (typeof x === 'string') x = { text: x };
+      return '<div class="cmp ' + cls + ' reveal"><div class="cmp-tag">' + tag + '</div>' +
+        String(x.text).split('\n').map(function (t) { return '<p>' + md(t) + '</p>'; }).join('') +
+        (x.note ? '<div class="cmp-foot">' + md(x.note) + '</div>' : '') + '</div>';
+    };
+    var notes = arr(b.notes || [], 'compare.notes');
+    return '<div class="compare">' +
+      (b.prompt ? '<div class="cmp-prompt"><span class="essay-label">Tình huống</span> ' + md(b.prompt) + '</div>' : '') +
+      '<div class="cmp-grid">' + side(b.bad, 'bad', '✗ ' + esc(b.badLabel || 'Chưa tốt')) +
+      '<div class="cmp-arrow reveal" aria-hidden="true"><span>sửa</span></div>' +
+      side(b.good, 'good', '✓ ' + esc(b.goodLabel || 'Tốt hơn')) + '</div>' +
+      (notes.length ? '<ol class="cmp-notes reveal">' + notes.map(function (n) { return '<li>' + md(n) + '</li>'; }).join('') + '</ol>' : '') +
+      '</div>';
+  };
+
+  // Giải phẫu một đoạn hoặc một bài: giáo viên đi qua từng câu, mỗi câu một vai trò.
+  R.anatomy = function (b) {
+    var parts = arr(b.parts, 'anatomy.parts'), roles = [];
+    parts.forEach(function (p) { if (p.role && roles.indexOf(p.role) === -1) roles.push(p.role); });
+    var text = '<p class="ana-p">';
+    parts.forEach(function (p, i) {
+      if (p.br && i) text += '</p><p class="ana-p">';
+      text += '<span class="ana-s r' + (roles.indexOf(p.role) % 9) + '" data-i="' + i + '" tabindex="0">' + md(p.text) + '</span> ';
+    });
+    text += '</p>';
+    return '<div class="anatomy reveal" data-step="-1" data-n="' + parts.length + '">' +
+      (b.intro ? '<div class="ana-intro">' + md(b.intro) + '</div>' : '') +
+      '<div class="ana-legend">' + roles.map(function (r, i) { return '<span class="ana-key r' + (i % 9) + '">' + esc(r) + '</span>'; }).join('') + '</div>' +
+      '<div class="ana-text">' + text + '</div>' +
+      '<div class="ana-notes">' + parts.map(function (p, i) {
+        return '<div class="ana-note" data-i="' + i + '" hidden>' + teacher('<p><span class="ana-role r' + (roles.indexOf(p.role) % 9) + '">' + esc(p.role) + '</span> ' + md(p.note || '') + '</p>', 'in') + '</div>';
+      }).join('') + '</div>' +
+      '<div class="ana-ctrl"><button type="button" class="btn-ghost" data-ana="prev" disabled>← Câu trước</button>' +
+      '<span class="ana-count">Bấm "Giảng câu tiếp" hoặc bấm vào một câu</span>' +
+      '<button type="button" class="btn-solid" data-ana="next">Giảng câu tiếp →</button></div></div>';
+  };
+
+  // Chuỗi các bước nối bằng mũi tên, hiện lần lượt.
+  R.chain = function (b) {
+    var items = arr(b.items, 'chain.items');
+    return '<div class="chain reveal">' + items.map(function (it, i) {
+      if (typeof it === 'string') it = { label: it };
+      return (i ? '<div class="ch-arrow" style="--i:' + i + '" aria-hidden="true"></div>' : '') +
+        '<div class="ch-node" style="--i:' + i + '"><div class="ch-label">' + md(it.label) + '</div>' + (it.md ? '<div class="ch-md">' + md(it.md) + '</div>' : '') + '</div>';
+    }).join('') + '</div>' + (b.note ? '<p class="note chain-note">' + md(b.note) + '</p>' : '');
+  };
+
+  // Câu hỏi trắc nghiệm để tự áp dụng ngay.
+  R.mcq = function (b) {
+    return '<div class="mcq reveal" data-answer="' + (b.answer | 0) + '"><div class="mcq-q"><span class="mcq-tag">Thử ngay</span> ' + md(b.q) + '</div>' +
+      '<div class="mcq-opts">' + arr(b.options, 'mcq.options').map(function (o, i) {
+        return '<button type="button" class="mcq-opt" data-opt="' + i + '"><span class="mcq-letter">' + 'ABCDE'.charAt(i) + '</span><span>' + md(o) + '</span></button>';
+      }).join('') + '</div><div class="mcq-explain" hidden>' + md(b.explain) + '</div></div>';
+  };
+
   // kind lạ: hiện dạng văn bản đơn giản.
   function renderUnknown(b) {
     var parts = [];
@@ -630,8 +715,12 @@
 
   function renderHome() {
     document.title = 'Ôn Writing';
-    main.innerHTML = '<div class="home"><h1>Ôn Writing</h1><p class="lead">Tra cứu nhanh cụm từ, khung câu, lỗi hay gặp và bài mẫu. Bật <strong>Tự kiểm tra</strong> để che đáp án; bật <strong>Trước khi viết</strong> trong mỗi trang để chỉ xem phần lõi.</p>' +
-      '<div class="home-cards">' + SECTIONS.map(function (s) {
+    var art = '<svg class="hero-art" viewBox="0 0 200 190" aria-hidden="true"><rect class="page-sheet" x="22" y="10" width="140" height="170" rx="8"/>' +
+      '<path class="wline" d="M44 44h96"/><path class="wline w2" d="M44 68h82"/><path class="wline w3" d="M44 92h96"/><path class="wline w4" d="M44 116h70"/><path class="wline w5" d="M44 140h88"/>' +
+      '<g class="pen"><path d="M150 26l22-22 10 10-22 22-14 4z"/></g></svg>';
+    main.innerHTML = '<div class="home"><div class="home-hero"><div><h1>Ôn Writing</h1><p class="lead">Ba khóa ngắn, mỗi trang là một bài giảng: giáo viên giải thích <strong>vì sao</strong> trước khi nói <strong>làm thế nào</strong>, kèm ví dụ chưa tốt và bản sửa. Học lần lượt theo lộ trình, rồi dùng <strong>Trước khi viết</strong> để ôn nhanh phần lõi, <strong>Tự kiểm tra</strong> để che đáp án.</p></div>' + art + '</div>' +
+      R.chain({ items: [{ label: '1. Hiểu giám khảo chấm gì', md: 'Tiêu chí chấm quyết định mọi kỹ thuật phía sau.' }, { label: '2. Học từng bài theo lộ trình', md: 'Mỗi bài nối tiếp bài trước, có ví dụ tốt và chưa tốt.' }, { label: '3. Tự kiểm tra và soát bài', md: 'Che đáp án, làm câu hỏi nhanh, dùng checklist.' }] }) +
+      '<div class="home-cards home-steps">' + SECTIONS.map(function (s) {
         var d = state.data[s.id];
         if (!d) return '<div class="home-card disabled" data-sec="' + s.id + '"><span class="hc-short">' + esc(s.short) + '</span><span class="hc-title">Không tải được dữ liệu</span></div>';
         return '<a class="home-card" data-sec="' + s.id + '" href="#/' + s.id + '"><span class="hc-short">' + esc(s.short) + '</span>' +
@@ -643,18 +732,20 @@
   function renderSection(secId) {
     var sec = state.data[secId];
     document.title = sec.title + ' · Ôn Writing';
-    var h = '<div class="section-home"><h1>' + esc(sec.title) + '</h1>' + (sec.description ? '<p class="lead">' + md(sec.description) + '</p>' : '');
+    var h = '<div class="section-home"><h1>' + esc(sec.title) + '</h1>' + (sec.description ? '<p class="lead">' + md(sec.description) + '</p>' : '') +
+      (sec.teach ? R.teach({ items: sec.teach }) : '') + '<div class="roadmap">';
     sec._groups.forEach(function (g) {
       var ps = pagesInGroup(secId, g);
       if (!ps.length) return;
       h += '<section class="group"><header class="group-head"><span class="group-num">' + esc(g._num) + '</span><div><h2 class="group-title">' + esc(g.title) + '</h2>' +
         (g.intro ? '<p class="group-intro">' + md(g.intro) + '</p>' : '') + '</div></header><ol class="page-list">' + ps.map(function (p) {
         return '<li><a class="page-item" href="#/' + secId + '/' + esc(p.id) + '"><span class="pi-num">' + esc(p._num) + '</span><span class="pi-body"><span class="pi-title">' + esc(plain(p.title)) +
-          (p.source === 'supplement' ? ' ' + badge('bổ sung', TIP_SUPPLEMENT, 'badge-supp') : '') + '</span>' +
+          '</span>' +
           (p.summary ? '<span class="pi-sum">' + md(p.summary) + '</span>' : '') + '</span></a></li>';
       }).join('') + '</ol></section>';
     });
-    main.innerHTML = h + '</div>';
+    main.innerHTML = h + '</div></div>';
+    animateIn();
   }
 
   function renderPage(secId, page, blockIdx) {
@@ -682,6 +773,7 @@
       '<h1>' + num(page._num) + esc(plain(page.title)) + '</h1>' +
       '<div class="page-meta">' + (page.source === 'supplement' ? supplementBadge() : '') + usesLabel(page) + '</div>' +
       (page.summary ? '<p class="summary">' + md(page.summary) + '</p>' : '') +
+      (page.goal ? '<div class="goal reveal"><div class="goal-label">Sau bài này, bạn sẽ</div>' + md(page.goal) + '</div>' : '') +
       '<div class="page-tools"><label class="switch switch-sm" title="Chỉ hiện các khối lõi để liếc 2 phút trước khi viết">' +
       '<input type="checkbox" id="coreToggle"' + (state.coreOnly && nCore ? ' checked' : '') + (nCore ? '' : ' disabled') + '>' +
       '<span class="switch-track" aria-hidden="true"></span><span class="switch-label">Trước khi viết</span></label>' +
@@ -690,11 +782,13 @@
       '<div class="blocks">' + blocks.map(function (b, bi) {
         return renderBlock(b, bi, { key: ctxBase + ':' + bi, where: ctxBase + ' block #' + bi, num: bnums[bi] });
       }).join('') + '</div>' +
+      (page.next && next ? '<div class="bridge">' + teacher('<p>' + md(page.next) + '</p><p><a class="bridge-link" href="#/' + secId + '/' + esc(next.id) + '">Sang bài ' + esc(next._num) + ': ' + esc(plain(next.title)) + ' →</a></p>') + '</div>' : '') +
       '<nav class="pager" aria-label="Trang trước / sau">' +
       (prev ? '<a class="pager-prev" href="#/' + secId + '/' + esc(prev.id) + '"><span class="pager-dir">← Trang trước</span><span class="pager-title">' + num(prev._num) + esc(plain(prev.title)) + '</span></a>' : '<span></span>') +
       (next ? '<a class="pager-next" href="#/' + secId + '/' + esc(next.id) + '"><span class="pager-dir">Trang sau →</span><span class="pager-title">' + num(next._num) + esc(plain(next.title)) + '</span></a>' : '<span></span>') +
       '</nav></article>';
     main.innerHTML = h;
+    animateIn();
 
     if (blockIdx != null) {
       var el = document.getElementById('b' + blockIdx);
@@ -722,7 +816,7 @@
     var activeSec = sec ? r.sec : '';
     document.body.setAttribute('data-section', activeSec);
     renderTabs(activeSec);
-    if (!r.sec) { renderSidebar(null); renderHome(); }
+    if (!r.sec) { renderSidebar(null); renderHome(); animateIn(); }
     else if (!sec) { renderSidebar(null); renderNotFound(state.data.hasOwnProperty(r.sec) ? 'Không tải được dữ liệu mục “' + r.sec + '”.' : 'Không có mục “' + r.sec + '”.'); }
     else if (!r.page) { renderSidebar(r.sec, null); renderSection(r.sec); }
     else {
@@ -733,6 +827,42 @@
     }
     closeMenu();
     if (r.block == null && prevKey !== r.sec + '/' + r.page) window.scrollTo(0, 0);
+  }
+
+  // ---------- Chuyển động khi cuộn ----------
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io = (!reduceMotion && 'IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }) : null;
+  function animateIn() {
+    var els = main.querySelectorAll('.reveal:not(.in), .essay-figure, .kind-table .table-wrap, .kind-steps .steps, .kind-pitfalls .pitfalls, .group');
+    Array.prototype.forEach.call(els, function (el) {
+      el.classList.add('reveal');
+      if (io) io.observe(el); else el.classList.add('in');
+    });
+    updateProgress();
+  }
+  function updateProgress() {
+    var bar = $('#readProgress');
+    if (!bar) return;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + ($('.page') && h > 0 ? Math.min(1, window.scrollY / h) : 0) + ')';
+  }
+
+  // Giải phẫu: đi qua từng câu. dir: 'next' | 'prev' | 'all' (bỏ chọn, xem toàn bài).
+  function anatomyStep(box, dir) {
+    var n = +box.getAttribute('data-n'), i = +box.getAttribute('data-step');
+    i = dir === 'all' ? -1 : Math.max(0, Math.min(n - 1, i + (dir === 'next' ? 1 : -1)));
+    box.setAttribute('data-step', i);
+    box.classList.toggle('focusing', i >= 0);
+    Array.prototype.forEach.call(box.querySelectorAll('.ana-s'), function (s) { s.classList.toggle('on', +s.getAttribute('data-i') === i); });
+    Array.prototype.forEach.call(box.querySelectorAll('.ana-note'), function (s) { s.hidden = +s.getAttribute('data-i') !== i; });
+    var prev = box.querySelector('[data-ana=prev]'), next = box.querySelector('[data-ana=next],[data-ana=all]');
+    prev.disabled = i <= 0;
+    var last = i >= n - 1;
+    next.textContent = last ? 'Xem lại toàn bài ↺' : 'Giảng câu tiếp →';
+    next.setAttribute('data-ana', last ? 'all' : 'next');
+    box.querySelector('.ana-count').textContent = i >= 0 ? 'Câu ' + (i + 1) + '/' + n : 'Bấm "Giảng câu tiếp" hoặc bấm vào một câu';
   }
 
   // ---------- Công tắc ----------
@@ -795,6 +925,32 @@
     });
     function toggleCard(card) { if (state.selftest) card.classList.toggle('revealed'); }
     main.addEventListener('click', function (e) {
+      var ab = e.target.closest('[data-ana]');
+      if (ab) { anatomyStep(ab.closest('.anatomy'), ab.getAttribute('data-ana')); return; }
+      var sent = e.target.closest('.ana-s');
+      if (sent) {
+        var bx = sent.closest('.anatomy');
+        bx.setAttribute('data-step', +sent.getAttribute('data-i') - 1);
+        anatomyStep(bx, 'next');
+        return;
+      }
+      var opt = e.target.closest('.mcq-opt');
+      if (opt) {
+        var q = opt.closest('.mcq');
+        if (q.classList.contains('done')) return;
+        var ans = +q.getAttribute('data-answer'), pick = +opt.getAttribute('data-opt');
+        q.classList.add('done');
+        Array.prototype.forEach.call(q.querySelectorAll('.mcq-opt'), function (o) {
+          var k = +o.getAttribute('data-opt');
+          o.classList.toggle('right', k === ans);
+          o.classList.toggle('wrong', k === pick && k !== ans);
+          o.disabled = true;
+        });
+        var ex = q.querySelector('.mcq-explain');
+        ex.hidden = false;
+        ex.insertAdjacentHTML('afterbegin', '<strong class="mcq-verdict">' + (pick === ans ? 'Chính xác. ' : 'Chưa đúng. ') + '</strong>');
+        return;
+      }
       var card = e.target.closest('.quiz');
       if (card && !e.target.closest('a')) toggleCard(card);
     });
@@ -809,6 +965,7 @@
       else if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
     });
     window.addEventListener('hashchange', route);
+    window.addEventListener('scroll', function () { window.requestAnimationFrame(updateProgress); }, { passive: true });
     window.addEventListener('beforeprint', function () { document.body.classList.add('printing'); });
     window.addEventListener('afterprint', function () { document.body.classList.remove('printing'); });
   }

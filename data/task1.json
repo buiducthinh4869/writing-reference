@@ -5,19 +5,29 @@
   "groups": [
     {
       "id": "nen-tang",
-      "title": "Nền tảng", "intro": "Đọc trước tiên. Quy trình, tiêu chí chấm và cách mở bài dùng cho mọi dạng." },
+      "title": "Nền tảng",
+      "intro": "Đọc trước tiên. Quy trình, tiêu chí chấm và cách mở bài dùng cho mọi dạng."
+    },
     {
       "id": "change",
-      "title": "Có thay đổi theo thời gian", "intro": "Dữ liệu có nhiều mốc thời gian. Overview = xu hướng chung + khác biệt chính." },
+      "title": "Có thay đổi theo thời gian",
+      "intro": "Dữ liệu có nhiều mốc thời gian. Overview = xu hướng chung + khác biệt chính."
+    },
     {
       "id": "static",
-      "title": "Không thay đổi theo thời gian", "intro": "Dữ liệu tại một thời điểm. Overview = khác biệt + tương đồng; không dùng ngôn ngữ xu hướng." },
+      "title": "Không thay đổi theo thời gian",
+      "intro": "Dữ liệu tại một thời điểm. Overview = khác biệt + tương đồng; không dùng ngôn ngữ xu hướng."
+    },
     {
       "id": "dac-biet",
-      "title": "Dạng đặc biệt", "intro": "Mixed charts, map, process và vật thể. Mỗi dạng có bố cục riêng." },
+      "title": "Dạng đặc biệt",
+      "intro": "Mixed charts, map, process và vật thể. Mỗi dạng có bố cục riêng."
+    },
     {
       "id": "cong-cu",
-      "title": "Công cụ", "intro": "Tra cứu khi viết và soát bài: ngân hàng ngôn ngữ, lỗi cần tránh, checklist." }
+      "title": "Công cụ",
+      "intro": "Tra cứu khi viết và soát bài: ngân hàng ngôn ngữ, lỗi cần tránh, checklist."
+    }
   ],
   "pages": [
     {
@@ -27,6 +37,35 @@
       "summary": "4 bước phân tích đề, bố cục 4 đoạn, thời gian và độ dài.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Task 1 chỉ có 20 phút, nên bạn không thể \"nghĩ trong lúc viết\". Quy trình 4 bước dưới đây biến 3 phút đầu thành dàn ý: sau 3 phút, bạn đã biết mình sẽ viết câu nào ở đoạn nào.",
+            "Bước quan trọng nhất là bước 1: xác định dữ liệu **có hay không thay đổi theo thời gian**. Câu trả lời quyết định overview nói về xu hướng hay về so sánh."
+          ]
+        },
+        {
+          "kind": "chain",
+          "items": [
+            {
+              "label": "Nhóm dạng bài",
+              "md": "Có mốc thời gian không?"
+            },
+            {
+              "label": "Đơn vị",
+              "md": "number, amount hay proportion?"
+            },
+            {
+              "label": "Main features",
+              "md": "Cao nhất, thấp nhất, thay đổi mạnh…"
+            },
+            {
+              "label": "Dàn ý",
+              "md": "2 ý cho overview, 2 nhóm cho thân bài"
+            }
+          ],
+          "title": "3 phút đầu: từ biểu đồ đến dàn ý"
+        },
         {
           "kind": "steps",
           "title": "4 bước phân tích đề (khoảng 3 phút)",
@@ -48,6 +87,12 @@
               "title": "Lập dàn ý",
               "md": "Chọn 2 điểm lớn nhất cho overview. Gom các đối tượng cùng tính chất vào 2 đoạn thân bài."
             }
+          ]
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Bố cục 4 đoạn trả lời câu hỏi của giám khảo theo thứ tự họ cần: đề nói về gì (mở bài), điều đáng chú ý nhất là gì (overview), rồi bằng chứng (hai thân bài)."
           ]
         },
         {
@@ -92,6 +137,22 @@
           ]
         },
         {
+          "kind": "teach",
+          "items": [
+            "Luật quan trọng nhất của Task 1: **chỉ tả những gì biểu đồ cho thấy**. Task 1 là báo cáo, không phải bình luận."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "The number of tourists rose sharply ==because the government invested heavily in advertising((1))==, which ==I think was a good decision((2))==.",
+          "good": "The number of tourists rose sharply, from 2 million in 2010 to 5 million in 2020.",
+          "notes": [
+            "Nguyên nhân không có trong biểu đồ là suy đoán.",
+            "Ý kiến cá nhân không thuộc Task 1. Cả hai đều bị trừ Task Achievement."
+          ],
+          "title": "Báo cáo, không bình luận"
+        },
+        {
           "kind": "list",
           "title": "Luật khách quan",
           "core": true,
@@ -104,8 +165,21 @@
         {
           "kind": "text",
           "md": "Đặt overview ở **đoạn 2** là thực hành tốt nhất: giám khảo thấy ngay. Band descriptor không bắt buộc vị trí, nhưng không có overview rõ ràng thì Task Achievement bị giới hạn quanh band 5."
+        },
+        {
+          "kind": "mcq",
+          "q": "Bar chart cho số học sinh ở 5 trường trong các năm 2000, 2010, 2020. Đây thuộc nhóm nào?",
+          "options": [
+            "No change over time, vì là bar chart",
+            "Change over time, vì có nhiều mốc thời gian",
+            "Dạng đặc biệt"
+          ],
+          "answer": 1,
+          "explain": "Hình thức biểu đồ không quan trọng. Có nhiều mốc thời gian là có xu hướng để tả, nên dùng cách viết của change over time."
         }
-      ]
+      ],
+      "goal": "Làm Task 1 theo một quy trình 4 bước cố định, và hiểu vì sao **overview** là đoạn quan trọng nhất bài.",
+      "next": "Bạn đã có quy trình. Bài tiếp theo cho biết giám khảo dùng thang nào để đánh giá từng đoạn trong quy trình đó."
     },
     {
       "id": "tieu-chi",
@@ -114,6 +188,12 @@
       "summary": "4 tiêu chí của band descriptor, khác biệt giữa band 6, 7 và 8, và các mức trần dễ dính.",
       "source": "supplement",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Task 1 dùng bốn tiêu chí giống Task 2, chỉ khác tiêu chí đầu: **Task Achievement** thay cho Task Response. Nó hỏi: bạn có chọn đúng điều quan trọng, tóm tắt được, và minh họa bằng số liệu chính xác không?"
+          ]
+        },
         {
           "kind": "text",
           "md": "Điểm bài = trung bình 4 tiêu chí, mỗi tiêu chí 25%. Điểm Writing tổng: Task 2 nặng gấp đôi Task 1. Bảng dưới diễn đạt lại ý chính của band descriptor công khai (bản cập nhật 2023), không phải nguyên văn."
@@ -161,6 +241,24 @@
           ]
         },
         {
+          "kind": "teach",
+          "items": [
+            "Đọc danh sách mức trần như những \"cái bẫy đắt giá\". Thiếu overview là bẫy phổ biến nhất: thân bài hay đến đâu, Task Achievement vẫn bị kéo về quanh band 5."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "In 2000, the History Museum had 5 million visitors, the Art Gallery 4 million, the Science Museum 2 million and the Natural History Museum 1.5 million. In 2010…",
+          "good": "Overall, visitor numbers rose at three of the four museums, ==with the Science Museum witnessing the most dramatic increase((1))==. ==The Art Gallery was the only exception((2))==.",
+          "notes": [
+            "Bản phải nêu xu hướng chung và đối tượng nổi bật nhất, không cần số.",
+            "Bản trái chép số liệu theo năm: đó là liệt kê máy móc, không có overview."
+          ],
+          "badLabel": "Liệt kê",
+          "goodLabel": "Overview",
+          "title": "Liệt kê số liệu và overview"
+        },
+        {
           "kind": "list",
           "title": "Các mức trần dễ dính",
           "core": true,
@@ -172,7 +270,9 @@
             "Không có số liệu minh họa cho main features: khó lên 6."
           ]
         }
-      ]
+      ],
+      "goal": "Biết bốn tiêu chí chấm Task 1, và những **mức trần** khiến bài không lên điểm, nhất là khi thiếu overview.",
+      "next": "Overview dựa trên các \"main features\". Bài sau là danh sách 6 thứ giám khảo tìm, để bạn không bỏ sót điều quan trọng."
     },
     {
       "id": "main-features",
@@ -181,6 +281,12 @@
       "summary": "Những gì giám khảo tìm khi chấm Task Achievement.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "\"Main features\" nghe trừu tượng, nhưng thực ra chỉ có 6 loại. Trước khi viết, hãy nhìn biểu đồ và tick qua từng loại: loại nào nổi bật nhất sẽ vào overview, phần còn lại để dành cho thân bài."
+          ]
+        },
         {
           "kind": "checklist",
           "title": "Rà trước khi viết",
@@ -195,6 +301,12 @@
           ]
         },
         {
+          "kind": "teach",
+          "items": [
+            "Vì sao phải chọn? Vì Task Achievement band 7 đòi overview \"rõ về xu hướng, khác biệt hoặc giai đoạn chính\". Nêu tất cả là không chọn gì cả."
+          ]
+        },
+        {
           "kind": "list",
           "title": "Hệ quả về điểm",
           "items": [
@@ -202,8 +314,21 @@
             "Liệt kê máy móc từng số liệu, không gom nhóm: Task Achievement bị giới hạn khoảng band 5.",
             "Overview chỉ nêu đặc điểm tổng quát; số liệu cụ thể để dành cho thân bài."
           ]
+        },
+        {
+          "kind": "mcq",
+          "q": "Line graph: A tăng từ 10 lên 50, B giảm nhẹ từ 30 xuống 25, C dao động quanh 20. Overview tốt nhất là gì?",
+          "options": [
+            "A rose from 10 to 50, B fell from 30 to 25 and C fluctuated around 20.",
+            "Overall, A rose dramatically to become the highest, while B and C changed relatively little.",
+            "All three lines changed during the period."
+          ],
+          "answer": 1,
+          "explain": "B nêu xu hướng chung và điểm nổi bật nhất mà không cần số chi tiết. A là thân bài; C quá chung."
         }
-      ]
+      ],
+      "goal": "Rà nhanh 6 loại main features trước khi viết, và chọn đúng 2 điểm lớn nhất cho overview.",
+      "next": "Đã biết phải nói gì. Bài tiếp theo lo câu đầu tiên của bài viết: mở bài paraphrase đề sao cho đúng đơn vị và không chép nguyên."
     },
     {
       "id": "mo-bai",
@@ -212,6 +337,22 @@
       "summary": "Chọn cấu trúc theo đơn vị, 4 kỹ thuật paraphrase.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Mở bài chỉ có một câu, nhưng nó lộ ngay bạn có hiểu dữ liệu không. Lỗi hay gặp nhất là sai **đơn vị**: biểu đồ phần trăm mà viết *how much money*, như thể số tiền thật sự tăng."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "The chart shows ==how much money((1))== households spent on food in five countries.",
+          "good": "The chart compares ==the proportion of household income((1))== spent on food in five countries.",
+          "notes": [
+            "Biểu đồ đơn vị % cho biết **tỷ trọng**, không cho biết lượng tiền. Viết *how much money* là mô tả sai dữ liệu."
+          ],
+          "prompt": "Biểu đồ có trục tung là % thu nhập hộ gia đình.",
+          "title": "Sai đơn vị ngay câu đầu"
+        },
         {
           "kind": "table",
           "title": "Chọn cấu trúc theo đơn vị",
@@ -258,6 +399,12 @@
               "example": "The line graph illustrates the percentage of women in parliament in five European countries between 2000 and 2012.",
               "note": "Chỉ dùng *compares* khi biểu đồ thực sự so sánh các đối tượng với nhau."
             }
+          ]
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Paraphrase không phải là thay từ đồng nghĩa ở mọi chỗ. Bốn kỹ thuật dưới đây đổi **cấu trúc**, nên câu nghe tự nhiên hơn và ít rủi ro chọn sai từ."
           ]
         },
         {
@@ -313,7 +460,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Viết câu mở bài trong 1 phút: chọn đúng cấu trúc theo **đơn vị** dữ liệu và paraphrase không chép đề.",
+      "next": "Từ bài sau, ta đi vào từng nhóm dạng bài. Nhóm đầu tiên, phổ biến nhất: dữ liệu **thay đổi theo thời gian**."
     },
     {
       "id": "change-over-time",
@@ -323,12 +472,24 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "teach",
+          "items": [
+            "Khi dữ liệu có nhiều mốc thời gian, câu hỏi của người đọc là \"**cái gì đã thay đổi?**\". Vì vậy overview nói về xu hướng: so điểm đầu với điểm cuối, bỏ qua dao động nhỏ."
+          ]
+        },
+        {
           "kind": "list",
           "title": "Overview bắt buộc có",
           "core": true,
           "items": [
             "**Xu hướng chung**: so điểm đầu với điểm cuối, bỏ qua biến động nhỏ ở giữa.",
             "**Khác biệt chính**: đối tượng cao nhất, thấp nhất, hoặc thay đổi mạnh nhất."
+          ]
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Thân bài không chia theo năm, mà chia theo **nhóm đối tượng có xu hướng giống hoặc ngược nhau**. Gom như vậy thì mỗi câu đã là một phép so sánh, thay vì một dòng số liệu."
           ]
         },
         {
@@ -417,6 +578,56 @@
           ]
         },
         {
+          "kind": "teach",
+          "items": [
+            "Hãy nhìn bài mẫu qua phần giải phẫu dưới đây. Để ý overview không có con số nào, còn thân bài mở bằng đối tượng cao nhất năm đầu và đặt cạnh nó một đối tượng có xu hướng ngược lại."
+          ]
+        },
+        {
+          "kind": "anatomy",
+          "parts": [
+            {
+              "role": "Mở bài",
+              "text": "The line graph illustrates how many people visited four museums in a city between 2000 and 2020.",
+              "note": "*how many* vì đơn vị là số người, đếm được. Đủ ba yếu tố: đối tượng, nơi chốn, thời gian."
+            },
+            {
+              "role": "Overview",
+              "text": "Overall, visitor numbers rose at three of the four museums, with the Science Museum witnessing the most dramatic increase to become the most popular by the end of the period.",
+              "note": "Xu hướng chung (ba bảo tàng tăng) cộng điểm nổi bật nhất (Science Museum). Không số liệu.",
+              "br": true
+            },
+            {
+              "role": "Overview",
+              "text": "The Art Gallery was the only exception, attracting fewer visitors in 2020 than in 2000.",
+              "note": "Khác biệt chính: đối tượng đi ngược xu hướng."
+            },
+            {
+              "role": "Thân bài 1",
+              "text": "The number of visitors to the History Museum started at 5 million, after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million.",
+              "note": "Mở bằng đối tượng **cao nhất năm đầu**, tả điểm đầu, đỉnh, điểm cuối.",
+              "br": true
+            },
+            {
+              "role": "Đối chiếu",
+              "text": "By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million over the twenty years.",
+              "note": "*By contrast* đặt một xu hướng ngược lại ngay cạnh, nên đoạn văn là phép so sánh."
+            },
+            {
+              "role": "Thân bài 2",
+              "text": "Just 2 million people visited the Science Museum in 2000, with a subsequent sharp rise to 8 million in 2020, overtaking the History Museum in the final years.",
+              "note": "Nhóm còn lại: các bảo tàng tăng. Chi tiết *overtaking* là điểm đắt giá.",
+              "br": true
+            },
+            {
+              "role": "Gom nhóm",
+              "text": "Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which grew from 1.5 million to 4 million.",
+              "note": "*to a lesser extent* gom một đường cùng xu hướng vào một câu, không tả riêng từng năm."
+            }
+          ],
+          "title": "Giải phẫu bài mẫu"
+        },
+        {
           "kind": "essay",
           "title": "Bài mẫu",
           "prompt": "The line graph shows the number of visitors to four museums in a city between 2000 and 2020.",
@@ -497,7 +708,9 @@
           ],
           "note": "Body 1 mở bằng đối tượng cao nhất năm đầu (History) và đối tượng có xu hướng ngược lại (Art Gallery). Body 2 gom hai bảo tàng cùng xu hướng tăng."
         }
-      ]
+      ],
+      "goal": "Viết overview gồm **xu hướng chung + khác biệt chính**, và gom các đối tượng cùng xu hướng vào một đoạn.",
+      "next": "Một biến thể của change over time có thêm đường **Total**. Nó đổi cách viết overview, nên cần một bài riêng."
     },
     {
       "id": "total",
@@ -507,6 +720,12 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "teach",
+          "items": [
+            "Khi biểu đồ có đường Total, người đọc sẽ hỏi hai câu: tổng thay đổi thế nào, và vì sao. Câu \"vì sao\" ở đây không phải suy đoán bên ngoài: nó nằm ngay trong biểu đồ, ở các thành phần cộng lại thành tổng. Đây là ngoại lệ hợp lệ của luật \"không giải thích nguyên nhân\"."
+          ]
+        },
+        {
           "kind": "list",
           "title": "Quy tắc",
           "core": true,
@@ -515,6 +734,15 @@
             "Body 1 mở bằng đường Total, rồi đến thành phần lớn nhất.",
             "Bỏ sót Total là mất điểm Task Achievement."
           ]
+        },
+        {
+          "kind": "compare",
+          "bad": "Overall, the total amount of pollutants fell. Industry fell, households fell and transport rose.",
+          "good": "Overall, total emissions fell by around half, ==which was largely the result of a sharp decline from industry((1))==.",
+          "notes": [
+            "Nối tổng với thành phần đóng góp chính trong cùng một câu. Bản trái tả tổng và thành phần tách rời, nên người đọc phải tự suy ra mối quan hệ."
+          ],
+          "title": "Tổng và thành phần: tách rời hay nối lại"
         },
         {
           "kind": "frames",
@@ -620,7 +848,9 @@
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nêu tổng giảm một nửa **và lý do nằm ở thành phần nào**, đúng yêu cầu của dạng có Total. (2) Body 1 mở bằng đường Total rồi nối ngay sang thành phần đóng góp lớn nhất (*Industry was the main contributor to this fall*), nên Total không bị tả tách rời. (3) Số liệu được diễn giải thành tỷ lệ: *more than half of the total*, *by almost three quarters*, *nearly half of all emissions*. (4) Body 2 gom hai xu hướng ngược nhau (households giảm, transport tăng) bằng *By contrast*, rồi kết bằng hệ quả *As a result*. (5) Điểm vượt năm 2002 là chi tiết đắt giá, được nêu đúng mốc."
         }
-      ]
+      ],
+      "goal": "Viết overview cho biểu đồ có Total: tổng tăng hay giảm, và **thành phần nào gây ra** điều đó.",
+      "next": "Biến thể tiếp theo: biểu đồ có cả số liệu dự báo. Khung viết giữ nguyên, chỉ khác ở **thì** và ngôn ngữ dự báo."
     },
     {
       "id": "future",
@@ -631,7 +861,23 @@
       "blocks": [
         {
           "kind": "text",
-          "md": "Khóa học chỉ nhắc lướt dạng này. Chiến lược giữ nguyên khung change over time. Khác biệt chính là **thì**: quá khứ cho số liệu đã qua, ngôn ngữ dự báo cho số liệu tương lai, và không khẳng định chắc chắn."
+          "md": "Dạng này dùng nguyên khung change over time. Khác biệt chính là **thì**: quá khứ cho số liệu đã qua, ngôn ngữ dự báo cho số liệu tương lai, và không khẳng định chắc chắn."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Số liệu tương lai là **dự báo**, không phải sự thật. Vì vậy câu tả chúng nên mang sắc thái \"được dự kiến\", và đây cũng là cơ hội thể hiện ngữ pháp đa dạng."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "In 2040, the figure ==will be((1))== 30%. It ==will rise((1))== in country B too, and C ==will double((1))==.",
+          "good": "The figure ==is projected to reach((1))== 30% by 2040, while that for country B ==is expected to rise((2))== more slowly.",
+          "notes": [
+            "Lặp *will* cho mọi câu vừa đơn điệu, vừa nói dự báo như sự thật.",
+            "Luân phiên *is projected to, is expected to, is likely to*."
+          ],
+          "title": "Ngôn ngữ dự báo"
         },
         {
           "kind": "phrases",
@@ -764,7 +1010,9 @@
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nói cả quá khứ và dự báo, mỗi câu một ý lớn. (2) Thân bài chia theo **mốc thời gian**: Body 1 là số liệu đã qua (thì quá khứ), Body 2 là dự báo, nên không lẫn thì. (3) Ngôn ngữ dự báo luân phiên: *is projected to*, *is expected to*, *is forecast for*, *is set to*, *is likely to*. (4) Chi tiết được chọn lọc: điểm giao nhau năm 1990, mức tăng gấp đôi của C. (5) *The steepest relative increase* chính xác hơn *the fastest growth*: C tăng 100%, còn A chỉ tăng 25% dù cộng thêm nhiều điểm phần trăm hơn."
         }
-      ]
+      ],
+      "goal": "Tách rõ số liệu đã qua và số liệu dự báo, và dùng ngôn ngữ dự báo thay cho *will*.",
+      "next": "Nhóm dạng bài thứ hai ngược hẳn: dữ liệu **chỉ ở một thời điểm**. Không còn xu hướng để tả, nên cả overview lẫn từ vựng đều đổi."
     },
     {
       "id": "no-change",
@@ -773,6 +1021,22 @@
       "summary": "Bar chart, pie chart một thời điểm. Overview = khác biệt + tương đồng.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Khi chỉ có một thời điểm, không có gì \"tăng\" hay \"giảm\". Câu hỏi của người đọc lúc này là \"**cái gì lớn nhất, nhỏ nhất, và đâu là điểm giống nhau?**\". Nhiệm vụ chuyển từ kể chuyện thay đổi sang so sánh."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "The number of car users ==increased((1))== from City A to City B ==throughout the period((2))==.",
+          "good": "Car use was far higher in City A, at 45%, than in City B, at 20%.",
+          "notes": [
+            "*increase* gợi ý thay đổi theo thời gian, trong khi biểu đồ chỉ có một thời điểm.",
+            "*throughout the period* không có nghĩa khi không có khoảng thời gian."
+          ],
+          "title": "Ngôn ngữ xu hướng trên biểu đồ tĩnh"
+        },
         {
           "kind": "list",
           "title": "Đặc điểm",
@@ -799,6 +1063,12 @@
               "title": "Hạng mục Other",
               "md": "Báo cáo cuối cùng."
             }
+          ]
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Các khung câu dưới đây đều là phép so sánh. Để ý cách gom số liệu: *followed by*, *respectively*, *twice as much as*, giúp một câu chứa ba con số mà vẫn dễ đọc."
           ]
         },
         {
@@ -835,7 +1105,7 @@
         },
         {
           "kind": "phrases",
-          "title": "Pie chart (bổ sung ngoài khóa học)",
+          "title": "Ngôn ngữ cho pie chart",
           "source": "supplement",
           "items": [
             {
@@ -879,6 +1149,12 @@
               "right": "watching TV",
               "why": "Collocation cố định."
             }
+          ]
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Bài mẫu bar chart dưới đây làm đúng cả hai việc: overview nêu khác biệt (ô tô ở A, công cộng ở B) và tương đồng (xe đạp bằng nhau), thân bài mở bằng con số lớn nhất."
           ]
         },
         {
@@ -1001,8 +1277,21 @@
             }
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview không nêu số, chỉ nêu bức tranh lớn: X dựa vào nhiên liệu hóa thạch, Y cân bằng hơn. (2) Thân bài **gom nhóm** theo loại nguồn (hóa thạch, rồi ít carbon), không tả từng nước riêng, nên mỗi câu đều là một phép so sánh. (3) Cộng gộp từ chính số liệu (*70%*, *just over a quarter* = 28%) là phân tích hợp lệ, không thêm ý ngoài biểu đồ. (4) Xen kẽ phân số và phần trăm: *almost half*, *a further quarter*, *more than double*. (5) Nhắc cả điểm tương đồng (hydro) cho cân đối. Pie chart một thời điểm: không dùng *increase*, *decrease*."
+        },
+        {
+          "kind": "mcq",
+          "q": "Pie chart một năm: điện từ than 40%, khí 30%, gió 20%, khác 10%. Câu nào **sai** về văn phong dạng này?",
+          "options": [
+            "Coal accounted for the largest share, at 40%.",
+            "Wind power increased to 20% throughout the period.",
+            "Gas made up almost a third of the total."
+          ],
+          "answer": 1,
+          "explain": "Biểu đồ một thời điểm không có *increase* hay *throughout the period*."
         }
-      ]
+      ],
+      "goal": "Viết overview so sánh (**khác biệt + tương đồng**) cho dữ liệu một thời điểm, không dùng ngôn ngữ xu hướng.",
+      "next": "Biểu đồ tĩnh có một trường hợp khó: bảng số liệu dày đặc. Nguyên tắc so sánh giữ nguyên, nhưng phải gom nhóm mạnh tay hơn."
     },
     {
       "id": "table-heavy",
@@ -1012,6 +1301,12 @@
       "source": "course",
       "blocks": [
         {
+          "kind": "teach",
+          "items": [
+            "Bảng nhiều số là cái bẫy về thời gian: 20 phút không đủ để nhắc mọi ô, và nhắc mọi ô cũng là liệt kê máy móc. Mẹo là đọc bảng theo **cột**: mỗi hạng mục có một người dẫn đầu và một nhóm \"còn lại\"."
+          ]
+        },
+        {
           "kind": "list",
           "title": "Quy tắc",
           "core": true,
@@ -1020,6 +1315,16 @@
             "Chia đoạn theo **hạng mục** (cột), không theo từng quốc gia hay tổ chức.",
             "Lấy số cao nhất làm mốc, gom phần còn lại bằng số xấp xỉ (*around*, *about*) hoặc *the remaining [N]*."
           ]
+        },
+        {
+          "kind": "compare",
+          "bad": "Organisation A spent $5m on staff, $3m on buildings, $2m on marketing and $1m on research. Organisation B spent $2m on staff…",
+          "good": "Organisation A ==invested by far the most in all categories((1))==, with its spending on staff reaching $5m, ==compared to around $2m in the remaining four((2))==.",
+          "notes": [
+            "Nêu người dẫn đầu như một nhận định.",
+            "Gom các ô còn lại bằng số xấp xỉ thay vì đọc từng ô."
+          ],
+          "title": "Đọc từng dòng và gom theo hạng mục"
         },
         {
           "kind": "frames",
@@ -1116,7 +1421,9 @@
           ],
           "note": "Thân bài chia theo **hạng mục** (staff và buildings, rồi marketing và research), không theo tổ chức. Mỗi hạng mục chỉ nêu cao nhất, thấp nhất, phần giữa gom bằng *ranging from... to...* hoặc *$2 million or less*."
         }
-      ]
+      ],
+      "goal": "Không đi từng ô trong bảng: chia đoạn theo **hạng mục**, lấy số nổi bật làm mốc và gom phần còn lại.",
+      "next": "Ngược với bảng dày là biểu đồ quá ít số liệu. Nguy cơ lúc này là bài quá mỏng."
     },
     {
       "id": "few-data",
@@ -1127,7 +1434,13 @@
       "blocks": [
         {
           "kind": "text",
-          "md": "Phần này viết bổ sung vì buổi học tương ứng (file 7–9) không có trong notebook. Khi chỉ có 1–2 đối tượng và ít mốc, nguy cơ là **không đủ 150 từ** và overview quá mỏng."
+          "md": "Khi chỉ có 1–2 đối tượng và ít mốc, nguy cơ là **không đủ 150 từ** và overview quá mỏng."
+        },
+        {
+          "kind": "teach",
+          "items": [
+            "Ít số liệu không có nghĩa là ít điều để nói. Thay vì chỉ nói điểm đầu và cuối, hãy nhìn **hình dạng** của đường: đỉnh, đáy, tốc độ, và lúc hai đường cắt nhau. Chia thân bài theo **giai đoạn** để mỗi đoạn có chuyện để kể."
+          ]
         },
         {
           "kind": "list",
@@ -1155,8 +1468,21 @@
               "example": "Over the following decade, the figure for road freight continued to climb."
             }
           ]
+        },
+        {
+          "kind": "mcq",
+          "q": "Line graph chỉ có 2 đường, cắt nhau năm 2005. Cách chia thân bài nào hợp lý nhất?",
+          "options": [
+            "Body 1: đường A; Body 2: đường B",
+            "Body 1: trước 2005; Body 2: từ 2005 trở đi",
+            "Một thân bài duy nhất"
+          ],
+          "answer": 1,
+          "explain": "Khi ít đối tượng, chia theo giai đoạn quanh điểm giao nhau cho mỗi đoạn một phép so sánh rõ ràng."
         }
-      ]
+      ],
+      "goal": "Viết đủ 150 từ chất lượng khi biểu đồ chỉ có 1–2 đối tượng: tả kỹ giai đoạn, điểm giao nhau và tốc độ.",
+      "next": "Hết các biểu đồ số liệu. Nhóm cuối là các dạng đặc biệt, mỗi dạng có bố cục riêng, bắt đầu từ hai biểu đồ trong cùng một đề."
     },
     {
       "id": "mixed",
@@ -1165,6 +1491,12 @@
       "summary": "Một overview chung; mỗi đoạn thân bài một biểu đồ.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Hai biểu đồ thường bổ sung cho nhau, ví dụ một cái cho xu hướng, một cái cho cơ cấu. Nguyên tắc rất đơn giản: overview gom **điểm nổi bật nhất của cả hai** vào một đoạn, còn thân bài tách riêng để số liệu không lẫn."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -1278,7 +1610,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Xử lý đề có hai biểu đồ: một overview chung, mỗi thân bài một biểu đồ.",
+      "next": "Dạng đặc biệt tiếp theo không có con số nào: bản đồ. Ở đây \"dữ liệu\" là vị trí và sự thay đổi của các công trình."
     },
     {
       "id": "map",
@@ -1287,6 +1621,12 @@
       "summary": "Overview 2–3 thay đổi lớn nhất; thân bài đi theo vùng, mọi thay đổi gắn vị trí.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Với bản đồ, người đọc không nhìn thấy hình, nên câu của bạn phải giúp họ **vẽ lại** được bản đồ trong đầu. Đó là lý do mọi thay đổi phải có vị trí, và thân bài đi theo một đường cố định qua các vùng."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -1297,6 +1637,16 @@
             "**Mọi thay đổi phải gắn với vị trí.** Thiếu vị trí là mất điểm.",
             "Thì: quá khứ, hoặc hiện tại hoàn thành nếu mốc cuối là hiện tại."
           ]
+        },
+        {
+          "kind": "compare",
+          "bad": "==A school was built((1))==. The forest was removed and ==some houses appeared((2))==.",
+          "good": "In the north-west of the village, ==the forest was cleared to make way for a school((1))==, while ==a row of houses was built along the river((2))==.",
+          "notes": [
+            "Gắn vị trí và nối thay đổi với cái nó thay thế (*to make way for*).",
+            "*appeared* là động từ mơ hồ; dùng bị động chính xác (*was built*) kèm vị trí."
+          ],
+          "title": "Thay đổi không có vị trí và có vị trí"
         },
         {
           "kind": "phrases",
@@ -1584,7 +1934,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Tả thay đổi trên bản đồ: overview nêu 2–3 thay đổi lớn nhất, thân bài đi theo vùng và **gắn mọi thay đổi với vị trí**.",
+      "next": "Từ bản đồ chuyển sang quy trình. Dạng đầu tiên: quy trình sản xuất, nơi câu bị động là công cụ chính."
     },
     {
       "id": "manufacturing-process",
@@ -1593,6 +1945,12 @@
       "summary": "Bị động; overview = số bước + bước đầu + bước cuối.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Trong quy trình sản xuất, điều quan trọng là **cái gì được làm**, không phải ai làm. Vì vậy bị động là lựa chọn tự nhiên. Overview giống một bản tóm tắt cho người vội: bao nhiêu bước, bắt đầu và kết thúc ở đâu."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -1617,6 +1975,16 @@
               "example": "The process continues with the chopped fruit being packed into cans."
             }
           ]
+        },
+        {
+          "kind": "compare",
+          "bad": "First, leaves are picked. ==Then((1))== they are dried. ==Then((1))== they are rolled. ==Then((1))== they are packed.",
+          "good": "Once the leaves have been picked, they are dried, ==after which((1))== they are rolled ==before being packed((2))==.",
+          "notes": [
+            "Lặp *Then* biến đoạn văn thành danh sách.",
+            "Gộp bước bằng *after which, before being V-ed* tạo câu phức tự nhiên."
+          ],
+          "title": "Chuỗi \"Then\" và câu nối trình tự"
         },
         {
           "kind": "phrases",
@@ -1742,7 +2110,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Tả quy trình sản xuất bằng câu bị động, với overview gồm **số bước, bước đầu và bước cuối**.",
+      "next": "Quy trình tự nhiên trông giống quy trình sản xuất, nhưng có hai khác biệt quan trọng: nó không có điểm kết thúc, và dùng chủ động là chính."
     },
     {
       "id": "natural-process",
@@ -1751,6 +2121,12 @@
       "summary": "Chủ yếu chủ động; overview dạng from... to... to...; không có điểm kết thúc.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Vòng đời con bướm không có \"người làm\", nên câu bị động trở nên gượng. Và vì là vòng tròn, không có \"bước cuối\": thay vì *ending with*, ta nói chu trình **bắt đầu lại**."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -1856,7 +2232,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Tả vòng đời hoặc quy trình tự nhiên: chủ yếu chủ động, overview dạng *from… to… to…*, kết bằng vòng lặp.",
+      "next": "Dạng tiếp theo khó nhất vì không có khung cố định: tả cách một thiết bị hoạt động."
     },
     {
       "id": "mechanism",
@@ -1865,6 +2243,12 @@
       "summary": "Body 1 tả cấu tạo, Body 2 tả cách vận hành.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Người đọc cần biết thiết bị **gồm gì** trước khi hiểu nó **chạy thế nào**. Chia đúng hai lớp này thì dạng khó nhất cũng có khung rõ ràng."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -2053,7 +2437,9 @@
           ],
           "note": "**Vì sao đạt band cao.** (1) Overview nêu hai bộ phận chính và đặc điểm vận hành nổi bật nhất (nước tự tuần hoàn, không cần bơm). (2) Đúng bố cục của dạng: Body 1 tả **cấu tạo** theo vị trí (*fixed to a sloping roof*, *sits higher up*, *beneath which*), Body 2 tả **vận hành** theo trình tự. (3) Câu mở Body 2 dùng khung *Turning to how the heater works*. (4) Liên kết bằng quan hệ nhân quả thay vì từ nối máy móc: *which in turn heats*, *As the water warms up, it becomes lighter and rises*. (5) Chỉ tả những gì sơ đồ thể hiện; *lighter* và *sinks* là cách diễn đạt hình mũi tên trên sơ đồ, không thêm kiến thức ngoài."
         }
-      ]
+      ],
+      "goal": "Tả một thiết bị theo hai lớp: Body 1 là **cấu tạo**, Body 2 là **vận hành**.",
+      "next": "Dạng cuối cùng là các đề lạ: vật thể, tiến hóa. Tin tốt là bản chất của chúng vẫn là so sánh."
     },
     {
       "id": "unusual",
@@ -2062,6 +2448,12 @@
       "summary": "Bản chất là so sánh đặc điểm giữa các vật thể hoặc giai đoạn.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Đề lạ làm nhiều người hoảng vì không giống dạng nào đã luyện. Nhưng hãy áp câu hỏi đầu tiên của cả mục: dữ liệu có thay đổi theo thời gian không? Nếu có (tiến hóa), viết như change over time; nếu không (các góc nhìn), viết như so sánh."
+          ]
+        },
         {
           "kind": "list",
           "title": "Quy tắc",
@@ -2125,7 +2517,9 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Bình tĩnh trước đề lạ: nhận ra bản chất là **so sánh đặc điểm**, rồi dùng lại khung đã học.",
+      "next": "Bạn đã đi qua mọi dạng bài. Phần cuối là công cụ: ngân hàng ngôn ngữ, sổ lỗi và checklist."
     },
     {
       "id": "ngon-ngu",
@@ -2134,6 +2528,12 @@
       "summary": "Phần lõi đã tinh gọn: xu hướng, mức độ, so sánh, tỷ lệ, số gần đúng, thời gian.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Ngân hàng ngôn ngữ được sắp theo **chức năng**: tả xu hướng, nói mức độ, so sánh, nói tỷ lệ. Lexical Resource band 7 đòi dùng từ \"linh hoạt và chính xác\", nghĩa là mỗi từ phải khớp đúng độ lớn của số liệu."
+          ]
+        },
         {
           "kind": "phrases",
           "title": "Xu hướng",
@@ -2209,6 +2609,21 @@
           ]
         },
         {
+          "kind": "teach",
+          "items": [
+            "Thang mức độ là nơi chính xác quan trọng nhất. Tăng từ 10 lên 11 mà viết *dramatically* là mô tả sai dữ liệu, tức là lỗi Task Achievement chứ không chỉ là lỗi từ vựng."
+          ]
+        },
+        {
+          "kind": "compare",
+          "bad": "Sales ==rocketed((1))== from 100 to 104 units.",
+          "good": "Sales ==rose slightly((1))==, from 100 to 104 units.",
+          "notes": [
+            "Tăng 4% là thay đổi nhỏ. Từ mức độ phải khớp với con số."
+          ],
+          "title": "Từ mức độ phải khớp với số liệu"
+        },
+        {
           "kind": "scale",
           "title": "Thang mức độ",
           "core": true,
@@ -2242,7 +2657,7 @@
               ]
             }
           ],
-          "note": "Trục riêng cho tốc độ: *gradual / gradually*, *steady / steadily*. Tránh từ hình tượng như *soar, plunge, rocket*."
+          "note": "Trục riêng cho tốc độ: *gradual / gradually*, *steady / steadily*. Từ hình tượng như *soar, plunge, rocket* chỉ hợp khi thay đổi thật sự đột biến; mặc định dùng *rise sharply / fall dramatically*."
         },
         {
           "kind": "phrases",
@@ -2360,15 +2775,23 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Có đủ ngôn ngữ cho xu hướng, mức độ, so sánh, tỷ lệ và số gần đúng, dùng **chính xác** thay vì phô trương.",
+      "next": "Có ngôn ngữ rồi, bài sau là sổ lỗi: những lỗi nhỏ nhưng lặp lại nhiều nhất trong bài Task 1."
     },
     {
       "id": "khong-nen-dung",
       "group": "cong-cu",
       "title": "Không nên dùng",
-      "summary": "Error log của Task 1: lỗi từ khóa học và lỗi phát hiện khi rà soát.",
+      "summary": "Sổ lỗi Task 1: văn phong, ngữ pháp, từ vựng và collocation.",
       "source": "course",
       "blocks": [
+        {
+          "kind": "teach",
+          "items": [
+            "Lỗi Task 1 thường nhỏ nhưng lặp lại: *the figure of*, *was remained*, *with X saw*. Mỗi lỗi lặp lại trong bài làm giảm tỷ lệ câu không lỗi, thứ mà Grammar band 7 cần \"thường xuyên\". Bật **Tự kiểm tra** và tự sửa cột \"Sai\" trước khi xem đáp án."
+          ]
+        },
         {
           "kind": "pitfalls",
           "title": "Văn phong",
@@ -2505,18 +2928,26 @@
             }
           ]
         }
-      ]
+      ],
+      "goal": "Nhận ra và loại các lỗi văn phong, ngữ pháp, collocation hay gặp nhất của Task 1.",
+      "next": "Bài cuối gom mọi thứ thành checklist 3 phút để soát bài trước khi nộp."
     },
     {
       "id": "checklist",
       "group": "cong-cu",
       "title": "Checklist soát bài",
-      "summary": "3 phút cuối: 6 bước của giảng viên và 4 điểm soát bổ sung.",
+      "summary": "3 phút cuối: 6 bước soát bài và 4 điểm soát thêm.",
       "source": "course",
       "blocks": [
         {
+          "kind": "teach",
+          "items": [
+            "Ba phút cuối, hãy soát theo đúng thứ tự dưới đây. Các dòng đầu kiểm tra những thứ gây trần Task Achievement (overview, nhóm thông tin); các dòng sau mới là lỗi câu chữ."
+          ]
+        },
+        {
           "kind": "checklist",
-          "title": "6 bước của giảng viên",
+          "title": "6 bước soát bài",
           "core": true,
           "items": [
             "Mở bài đã paraphrase chưa?",
@@ -2529,7 +2960,7 @@
         },
         {
           "kind": "checklist",
-          "title": "4 điểm soát bổ sung",
+          "title": "4 điểm soát thêm",
           "core": true,
           "items": [
             "Đơn vị có khớp không: *number / amount / proportion*?",
@@ -2546,7 +2977,12 @@
             "Không có ý kiến cá nhân hay nguyên nhân ngoài dữ liệu?"
           ]
         }
-      ]
+      ],
+      "goal": "Soát bài Task 1 trong 3 phút theo thứ tự: overview và nhóm thông tin trước, lỗi nhỏ sau."
     }
+  ],
+  "teach": [
+    "Task 1 không hỏi ý kiến của bạn. Nó hỏi một kỹ năng duy nhất: **nhìn một biểu đồ và kể lại điều quan trọng nhất**, chính xác và có chọn lọc. Mọi bài trong mục này xoay quanh chữ \"chọn lọc\" đó.",
+    "Ý tưởng then chốt của cả mục: chia dạng bài theo **bản chất dữ liệu**, không theo hình thức biểu đồ. Một bar chart có nhiều năm viết giống line graph; một bar chart một năm viết giống pie chart. Khi bạn hỏi \"dữ liệu có thay đổi theo thời gian không?\", phần còn lại sẽ tự rõ."
   ]
 }

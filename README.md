@@ -1,6 +1,6 @@
 # Ôn Writing: IELTS Task 1, Task 2, GRE
 
-Web tra cứu tĩnh để ôn Writing. Chỉ để đọc và tự kiểm tra: không đăng nhập, không backend, không lưu tiến độ.
+Web học Writing dạng bài giảng: mỗi trang là một bài học có giáo viên dẫn dắt từng đoạn, ví dụ chưa tốt và bản sửa, phần giải phẫu bài mẫu đi qua từng câu, và câu hỏi tự kiểm tra. Không đăng nhập, không backend, không lưu tiến độ.
 
 Web: https://buiducthinh4869.github.io/writing-reference/
 
@@ -31,11 +31,15 @@ Page = {
   title, summary,
   source: "course" | "supplement",
   uses?: [sectionId],       // trang dùng chung, vd ["task2", "gre"] -> hiện "Dùng cho: Task 2, GRE"
+  goal?,                    // "Sau bài này, bạn sẽ…": hiện ngay dưới tiêu đề
+  next?,                    // lời giáo viên nối sang bài sau, hiện cuối trang kèm link
   blocks: [Block]
 }
 ```
 
-Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi, hiện khi bật "Trước khi viết"), `source: "supplement"` (hiện badge "bổ sung").
+Mỗi mục có thể có `teach: [md]` ở cấp file: lời giới thiệu của giáo viên trên trang mục lục (dạng lộ trình).
+
+Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi, hiện khi bật "Trước khi viết"), `source: "supplement"` (chỉ ghi chú nguồn trong dữ liệu, không hiển thị).
 
 | kind | Trường | Hiển thị |
 |---|---|---|
@@ -52,6 +56,15 @@ Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi
 | `checklist` | `items: [md]` | Ô tick (chỉ trong phiên, không lưu) |
 | `scale` | `levels: [{label, words}]`, `note?` | Thang ngang từ nhỏ đến lớn |
 | `links` | `items: [{label, section, page}]` | Liên kết sang trang khác |
+| `teach` | `items: [md]` hoặc `md` | Lời giảng của giáo viên (bong bóng thoại), các đoạn hiện dần khi cuộn tới |
+| `compare` | `bad`, `good` (chuỗi; `\n` tách đoạn), `notes?: [md]`, `prompt?`, `badLabel?`, `goodLabel?` | Ví dụ chưa tốt → bản sửa → ghi chú chẩn đoán |
+| `anatomy` | `parts: [{role, text, note, br?}]`, `intro?` | Giải phẫu bài: mỗi câu tô màu theo vai trò; nút "Giảng câu tiếp" đi qua từng câu và hiện lời giảng. `br: true` mở đoạn mới |
+| `chain` | `items: [{label, md?}]`, `note?` | Các bước nối bằng mũi tên, hiện lần lượt |
+| `mcq` | `q`, `options: [md]`, `answer` (chỉ số từ 0), `explain` | Câu hỏi "Thử ngay": bấm chọn để xem đúng sai và giải thích |
+
+Markdown bổ sung: `==chữ==` tô sáng (trong `compare`: gạch sóng đỏ ở bản chưa tốt, nền xanh ở bản tốt), `((1))` chèn số tròn để khớp với `notes`.
+
+Các khối bài giảng (`teach`, `compare`, `anatomy`, `chain`, `mcq`) không đánh `core`, nên tự ẩn khi bật **Trước khi viết**: chế độ này vẫn là bản ôn nhanh phần lõi. Chuyển động (hiện dần, biểu đồ tự vẽ, thanh tiến độ đọc) tắt khi hệ điều hành bật giảm chuyển động, và luôn hiện đầy đủ khi in.
 
 Các trường chữ hỗ trợ markdown tối giản: `**đậm**`, `*nghiêng*`. HTML trong dữ liệu được hiện nguyên dạng chữ (đã escape).
 
