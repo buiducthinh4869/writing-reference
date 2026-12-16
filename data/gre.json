@@ -16,7 +16,7 @@
     {
       "id": "luyen-tap",
       "title": "Luyện tập",
-      "intro": "Bài mẫu để đối chiếu và kế hoạch luyện 5 tuần."
+      "intro": "Sáu bài mẫu, mỗi bài một dạng instruction, và kế hoạch luyện 5 tuần."
     }
   ],
   "pages": [
@@ -1224,17 +1224,94 @@
     {
       "id": "bai-mau",
       "group": "luyen-tap",
-      "title": "Bài mẫu",
-      "summary": "Một bài Statement khoảng 480 từ, dùng ví dụ từ ngân hàng ví dụ.",
+      "title": "Bài mẫu 6 dạng",
+      "summary": "Sáu bài Issue, mỗi bài một dạng instruction, khoảng 450–500 từ, dùng ví dụ từ ngân hàng ví dụ và khung câu ở các bài trước.",
       "source": "supplement",
       "blocks": [
         {
           "kind": "teach",
           "items": [
-            "Trước khi đọc toàn bài, hãy đi qua **các câu then chốt** cùng giáo viên.",
-            "Mỗi màu là một \"động tác\" bạn đã học ở các bài trước: thesis có mức độ, lý do, ví dụ, câu phân tích, phản biện, nhượng bộ, giới hạn thesis, kết luận tinh hơn. Đi hết mười câu, bạn sẽ thấy cả quy trình gói trong một bài hoàn chỉnh.",
-            "Bấm \"Giảng câu tiếp\", hoặc bấm thẳng vào một câu."
+            "Trang này có **sáu bài mẫu**, mỗi bài một dạng instruction. Bài Statement đi trước; năm bài sau viết cho đúng năm đề ở trang *6 dạng instruction*, và thesis lấy nguyên từ phần *Thesis mẫu cho từng dạng*.",
+            "Mọi ví dụ đều lấy từ **ngân hàng ví dụ**, dùng đúng dòng *Chứng minh*. Để ý cùng một ví dụ (Semmelweis, Đổi Mới, Prohibition) được dùng cho hai đề khác nhau, theo hai hướng khác nhau. Các câu then chốt dùng khung câu ở trang Thesis và trang Thân bài.",
+            "Cách đọc: đọc đề và **gạch chân instruction** trước, tự hỏi dàn ý phải có gì, rồi mới đọc bài. Sau mỗi bài, bấm *Giảng câu tiếp* để đi qua các câu làm đúng instruction."
           ]
+        },
+        {
+          "kind": "table",
+          "title": "Sáu bài mẫu, sáu dạng",
+          "core": true,
+          "columns": [
+            "Dạng",
+            "Đề",
+            "Phần bắt buộc trong bài",
+            "Ví dụ dùng"
+          ],
+          "rows": [
+            [
+              "Statement",
+              "Tiến bộ khoa học dựa vào thách thức ý tưởng cũ",
+              "Đoạn chỉ ra khi nào nhận định không đúng",
+              "Penicillin, Semmelweis, Darwin"
+            ],
+            [
+              "Recommendation",
+              "Đại học bắt buộc học ngoại ngữ",
+              "Hoàn cảnh cụ thể có lợi và bất lợi",
+              "Đổi Mới, GI Bill"
+            ],
+            [
+              "Claim + phản biện",
+              "Lãnh đạo do hoàn cảnh hơn tài năng",
+              "Đoạn xử lý phản biện mạnh nhất",
+              "Churchill, Đổi Mới, Semmelweis"
+            ],
+            [
+              "Hai quan điểm",
+              "Kỹ năng thực hành hay kiến thức rộng",
+              "Mỗi quan điểm một đoạn, rồi lựa chọn có lý do",
+              "GI Bill, máy in"
+            ],
+            [
+              "Claim + reason",
+              "Bỏ chấm điểm vì điểm cản trở việc học",
+              "Đánh giá riêng reason và riêng claim",
+              "Prohibition, Singapore"
+            ],
+            [
+              "Policy",
+              "Cấm ô tô cá nhân ở trung tâm",
+              "Hệ quả khi thực thi và cách chúng định hình lập trường",
+              "Montreal Protocol, Prohibition, Singapore"
+            ]
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Dạng 1 · Statement: tiến bộ khoa học",
+          "prompt": "Scientific progress depends more on challenging established ideas than on building on them. Discuss the extent to which you agree or disagree with the statement, considering ways in which it might or might not hold true.",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "It is tempting to picture scientific progress as a series of bold rebellions against accepted wisdom. Such challenges do matter at certain moments, but I believe the statement overstates their role. Most progress depends on building patiently on existing knowledge, and even successful challenges tend to succeed only when they rest on that accumulated foundation."
+            },
+            {
+              "label": "Thân bài 1",
+              "en": "The clearest reason to doubt the statement is that most scientific advances extend earlier work rather than overturn it. Consider the history of penicillin. Alexander Fleming noticed in 1928 that a mould killed bacteria in his laboratory dish, yet his observation produced no usable medicine for more than a decade. Only when Howard Florey and Ernst Chain built on his findings around 1940 was penicillin purified and tested on patients, and industrial methods developed during the Second World War then made mass production possible. None of these steps overturned an established theory. What this case shows is that progress often comes from many people refining and applying an idea that already exists."
+            },
+            {
+              "label": "Thân bài 2",
+              "en": "Even when a scientist does challenge accepted views, the challenge rarely succeeds on its own. In the 1840s, Ignaz Semmelweis observed that deaths from fever in a Vienna maternity ward fell sharply after doctors washed their hands with a chlorine solution. His conclusion contradicted the medical thinking of his day, and many colleagues rejected it, partly because he could not explain why handwashing worked. His data were persuasive, but data alone could not displace a theory that most doctors still accepted. Only after germ theory was developed in the following decades did hospital hygiene become standard practice. A challenge, in other words, needs a framework that others can build on before it can change science."
+            },
+            {
+              "label": "Thân bài 3 (phản biện)",
+              "en": "A strong objection is that the greatest moments in science, such as Darwin's theory of evolution, did involve overturning established beliefs. This is true, and it is the main reason I do not reject the statement entirely. At such turning points, a willingness to question accepted ideas is indispensable. Yet Darwin himself drew heavily on earlier work, including geologists' evidence that the Earth was very old and decades of observations by other naturalists. He also spent around twenty years gathering evidence before publishing, precisely because he knew that a challenge without support would fail. His theory challenged a belief, but it was built from accumulated knowledge. This objection therefore does not overturn my position; it marks its limit."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, scientific progress depends on both challenging and building on established ideas, but not in equal measure. Bold challenges are decisive at rare turning points, yet they succeed only when they draw on, and are later extended by, the patient accumulation of knowledge that makes up most of science. Originality matters most when it is grounded in what others have already established."
+            }
+          ],
+          "note": "Thesis **theo mức độ**: đồng ý một phần, nói rõ phần nào. Thân bài 1 và 2 là hai lý do khác nhau, mỗi lý do một ví dụ thật có câu phân tích (*What this case shows*, *in other words*). Thân bài 3 nhượng bộ thật rồi biến phản biện thành giới hạn của thesis. Kết bài tinh hơn mở bài: thêm ý *rare turning points*."
         },
         {
           "kind": "anatomy",
@@ -1294,44 +1371,401 @@
               "br": true
             }
           ],
-          "title": "Đi qua bài mẫu cùng giáo viên"
+          "intro": "Mười câu then chốt của bài trên. Mỗi màu là một động tác đã học: thesis có mức độ, lý do, ví dụ, câu phân tích, phản biện, nhượng bộ, giới hạn thesis, kết luận tinh hơn."
         },
         {
           "kind": "essay",
-          "title": "Statement: tiến bộ khoa học",
-          "prompt": "Scientific progress depends more on challenging established ideas than on building on them. Discuss the extent to which you agree or disagree with the statement, considering ways in which it might or might not hold true.",
+          "title": "Dạng 2 · Recommendation: bắt buộc học ngoại ngữ",
+          "prompt": "Universities should require every student to study a foreign language. *Write a response in which you discuss the extent to which you agree or disagree with the recommendation and explain your reasoning for the position you take. In developing and supporting your position, describe specific circumstances in which adopting the recommendation would or would not be advantageous and explain how these examples shape your position.*",
           "paragraphs": [
             {
               "label": "Mở bài",
-              "en": "It is tempting to picture scientific progress as a series of bold rebellions against accepted wisdom. Such challenges do matter at certain moments, but I believe the statement overstates their role. Most progress depends on building patiently on existing knowledge, and even successful challenges tend to succeed only when they rest on that accumulated foundation."
+              "en": "Learning a foreign language is often presented as an unqualified good, and for some students it is close to one. The case for making it a requirement for every student, however, is weaker. This requirement makes sense for programmes with an international focus, but as a universal rule it would take time from skills many students need more. Whether the recommendation is advantageous depends on what a student's degree is meant to prepare them for."
             },
             {
-              "label": "Thân bài 1",
-              "en": "The clearest reason to doubt the statement is that most scientific advances extend earlier work rather than overturn it. Consider the history of penicillin. Alexander Fleming noticed in 1928 that a mould killed bacteria in his laboratory dish, yet his observation produced no usable medicine for more than a decade. Only when Howard Florey and Ernst Chain built on his findings around 1940 was penicillin purified and tested on patients, and industrial methods developed during the Second World War then made mass production possible. None of these steps overturned an established theory. What this case shows is that progress often comes from many people refining and applying an idea that already exists."
+              "label": "Thân bài 1 (hoàn cảnh có lợi)",
+              "en": "The clearest reason to adopt the requirement in some programmes is that their graduates will work across borders. Consider the case of Vietnam after the Doi Moi reforms of 1986, which opened the economy to markets and trade. Decades of rapid growth followed, and much of that growth depended on firms that bought from, sold to, or were owned by foreign partners. For a student of international business, trade or diplomacy in such an economy, a second language is not an extra; it is part of the job. A graduate who can read a contract or negotiate in a partner's language holds an advantage that no other course can supply. What this case shows is that the value of a language requirement rises with how much a student's future work crosses linguistic borders."
             },
             {
-              "label": "Thân bài 2",
-              "en": "Even when a scientist does challenge accepted views, the challenge rarely succeeds on its own. In the 1840s, Ignaz Semmelweis observed that deaths from fever in a Vienna maternity ward fell sharply after doctors washed their hands with a chlorine solution. His conclusion contradicted the medical thinking of his day, and many colleagues rejected it, partly because he could not explain why handwashing worked. His data were persuasive, but data alone could not displace a theory that most doctors still accepted. Only after germ theory was developed in the following decades did hospital hygiene become standard practice. A challenge, in other words, needs a framework that others can build on before it can change science."
+              "label": "Thân bài 2 (hoàn cảnh bất lợi)",
+              "en": "The same logic cuts the other way for students whose programmes are already crowded. An engineering or nursing degree must fit years of technical training into a fixed number of credits. Four semesters of a language would displace courses in statistics, laboratory methods or clinical practice, and two years of classroom study rarely produces working fluency. The GI Bill of 1944 offers a useful contrast. It paid for millions of American veterans to attend college or vocational training, and it widened access because it let people pursue the training that fit their goals. A universal rule moves in the opposite direction: it adds the same cost for every student, whether or not the benefit applies to them. This is particularly true of working adults and part-time students, for whom each extra course delays graduation."
             },
             {
               "label": "Thân bài 3 (phản biện)",
-              "en": "A strong objection is that the greatest moments in science, such as Darwin's theory of evolution, did involve overturning established beliefs. This is true, and it is the main reason I do not reject the statement entirely. At such turning points, a willingness to question accepted ideas is indispensable. Yet Darwin himself drew heavily on earlier work, including geologists' evidence that the Earth was very old and decades of observations by other naturalists. He also spent around twenty years gathering evidence before publishing, precisely because he knew that a challenge without support would fail. His theory challenged a belief, but it was built from accumulated knowledge. This objection therefore does not overturn my position; it marks its limit."
+              "en": "A strong objection is that learning a language brings benefits beyond employment, such as understanding another culture and seeing one's own language more clearly. Admittedly, these benefits are real, and they apply to every student. Even so, they do not require a full language requirement. A course on another society, or a short language module offered as an elective, could deliver much of this exposure at a fraction of the cost. The objection therefore supports encouraging language study, not mandating it for all."
             },
             {
               "label": "Kết bài",
-              "en": "In conclusion, scientific progress depends on both challenging and building on established ideas, but not in equal measure. Bold challenges are decisive at rare turning points, yet they succeed only when they draw on, and are later extended by, the patient accumulation of knowledge that makes up most of science. Originality matters most when it is grounded in what others have already established."
+              "en": "In conclusion, the recommendation is advantageous where graduates will work across languages, as many did in Vietnam after Doi Moi, and disadvantageous where it crowds out training that students need more. Universities should require a foreign language in programmes with an international focus and offer it to everyone else, provided that the choice remains with students whose degrees point elsewhere."
             }
           ],
-          "note": "Thesis **theo mức độ**: đồng ý một phần, nói rõ phần nào. Thân bài 1 và 2 là hai lý do khác nhau, mỗi lý do một ví dụ thật có câu phân tích (*What this case shows*, *in other words*). Thân bài 3 nhượng bộ thật rồi biến phản biện thành giới hạn của thesis. Kết bài tinh hơn mở bài: thêm ý *rare turning points*."
+          "note": "Instruction đòi **hoàn cảnh cụ thể cho cả hai phía**, nên thân bài 1 là hoàn cảnh có lợi (ngành quốc tế, ví dụ Đổi Mới) và thân bài 2 là hoàn cảnh bất lợi (ngành kín tín chỉ, đối chiếu GI Bill). Câu cuối thân bài 1 (*rises with how much…*) biến ví dụ thành **tiêu chí** để phân loại sinh viên, đúng phép thử của thesis có điều kiện. Kết bài dùng khung *provided that*."
+        },
+        {
+          "kind": "anatomy",
+          "intro": "Dạng Recommendation chấm ở chỗ bài có nêu **hoàn cảnh cụ thể** không. Đi qua sáu câu dưới đây để thấy mỗi hoàn cảnh được gắn với một ví dụ và một câu phân tích.",
+          "parts": [
+            {
+              "role": "Thesis",
+              "text": "This requirement makes sense for programmes with an international focus, but as a universal rule it would take time from skills many students need more.",
+              "note": "Thesis **theo nhóm** (đúng với ai): ngành có tính quốc tế thì có lợi, áp dụng cho mọi người thì không. Lấy nguyên từ trang *6 dạng instruction*."
+            },
+            {
+              "role": "Hoàn cảnh có lợi",
+              "text": "Consider the case of Vietnam after the Doi Moi reforms of 1986, which opened the economy to markets and trade.",
+              "note": "Khung *Consider the case of…* đưa vào ví dụ Đổi Mới trong ngân hàng ví dụ. Chỉ dùng chi tiết chắc chắn: năm 1986, mở cửa thị trường và thương mại.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "What this case shows is that the value of a language requirement rises with how much a student's future work crosses linguistic borders.",
+              "note": "Câu phân tích không dừng ở *ngoại ngữ có ích*, mà nêu **tiêu chí**: lợi ích tăng theo mức công việc vượt biên giới ngôn ngữ."
+            },
+            {
+              "role": "Hoàn cảnh bất lợi",
+              "text": "An engineering or nursing degree must fit years of technical training into a fixed number of credits.",
+              "note": "Instruction đòi cả phía *would not be advantageous*. Hoàn cảnh ở đây cụ thể (ngành kỹ thuật, điều dưỡng, tín chỉ cố định), không chung chung kiểu *some students*.",
+              "br": true
+            },
+            {
+              "role": "Ví dụ đối chiếu",
+              "text": "The GI Bill of 1944 offers a useful contrast.",
+              "note": "GI Bill dùng theo hướng **ngược**: chính sách mở rộng cơ hội vì cho người học chọn khóa phù hợp. Một ví dụ có thể phục vụ nhiều luận điểm."
+            },
+            {
+              "role": "Phản biện",
+              "text": "A strong objection is that learning a language brings benefits beyond employment, such as understanding another culture and seeing one's own language more clearly.",
+              "note": "Phản biện mạnh nhất: lợi ích văn hóa áp dụng cho **mọi** sinh viên, tức là đánh thẳng vào giới hạn theo nhóm của thesis.",
+              "br": true
+            },
+            {
+              "role": "Nhượng bộ",
+              "text": "Admittedly, these benefits are real, and they apply to every student.",
+              "note": "Khung *Admittedly… Even so…*: nhượng bộ thật, rồi chỉ ra lợi ích đó đạt được bằng cách rẻ hơn."
+            },
+            {
+              "role": "Kết luận",
+              "text": "Universities should require a foreign language in programmes with an international focus and offer it to everyone else, provided that the choice remains with students whose degrees point elsewhere.",
+              "note": "Kết bài biến thesis thành **khuyến nghị cụ thể** với khung *provided that*: bắt buộc ở đâu, tự chọn ở đâu.",
+              "br": true
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Dạng 3 · Claim + phản biện: lãnh đạo và hoàn cảnh",
+          "prompt": "Great leaders are shaped by circumstances rather than by talent. *Write a response in which you discuss the extent to which you agree or disagree with the claim. In developing and supporting your position, be sure to address the most compelling reasons and/or examples that could be used to challenge your position.*",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "History often remembers leaders together with the crises they faced, and this makes it tempting to conclude that the crisis, not the person, produced the greatness. I agree that circumstances matter, but the claim goes too far. Circumstances create the opportunity for leadership, but talent decides who can seize it; the strongest objection, that talent without opportunity goes unnoticed, limits this view rather than overturning it."
+            },
+            {
+              "label": "Thân bài 1",
+              "en": "Admittedly, circumstances decide when a leader is needed. Consider the case of Winston Churchill, in which timing was everything. During the 1930s he spent years outside government, and his warnings about German rearmament were widely ignored. Only after war broke out did those warnings appear justified, and in May 1940 he became Prime Minister. Even so, the same crisis that raised Churchill ended the premiership of Neville Chamberlain, whose policy of appeasement had failed. Both men faced the same war. What this case shows is that circumstances open a door, but they do not determine who walks through it well."
+            },
+            {
+              "label": "Thân bài 2",
+              "en": "The clearest reason to doubt the claim is that a crisis creates pressure for change without dictating its direction. In the mid-1980s, Vietnam faced severe economic difficulties, including very high inflation. Governments under similar pressure have often tightened control instead of loosening it. Vietnam's leaders chose a different path: the Doi Moi reforms of 1986 opened the economy to markets and trade, and decades of rapid growth and a steep fall in poverty followed. The crisis made reform possible, but the judgement of the people in charge made it happen. Leadership, in other words, lies in reading a situation correctly and acting on it, and that capacity is a form of talent."
+            },
+            {
+              "label": "Thân bài 3 (phản biện)",
+              "en": "A compelling case can be made that talent without opportunity goes unnoticed, so circumstances must be the deciding factor. The case of Ignaz Semmelweis supports this. In the 1840s he showed that handwashing reduced deaths in a Vienna maternity ward, yet many doctors rejected his findings, partly because he could not explain why it worked. His insight was correct, but it won acceptance only after germ theory supplied the explanation decades later. This is true, and it shows that talent alone is not sufficient. It does not show, however, that circumstances alone are sufficient; germ theory did not turn anyone into a great physician by itself. This objection does not overturn my position; it marks its limit."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, great leaders are shaped by both circumstances and talent, but the two play different roles. Circumstances decide when leadership is possible and whether talent is noticed; talent decides what is done with the opportunity. A crisis places many people in positions of power, but only a few of them are remembered as great."
+            }
+          ],
+          "note": "Instruction bắt buộc xử lý **phản biện mạnh nhất**, nên thesis đã nêu trước phản biện đó và thân bài 3 dành trọn cho nó (khung *A compelling case can be made that…*). Thân bài 1 nhượng bộ ngay từ đầu (Churchill) nhưng dùng Chamberlain để lật lại: cùng một cuộc chiến, hai kết cục. Thân bài 2 dùng Đổi Mới để chỉ ra khủng hoảng không quyết định hướng đi. Semmelweis được dùng **từ góc khác** so với Dạng 1: lần này là bằng chứng cho phía phản biện."
+        },
+        {
+          "kind": "anatomy",
+          "intro": "Dạng này chấm ở đoạn phản biện. Để ý phản biện được báo trước ngay trong thesis, rồi được xử lý thật ở thân bài 3.",
+          "parts": [
+            {
+              "role": "Thesis",
+              "text": "Circumstances create the opportunity for leadership, but talent decides who can seize it; the strongest objection, that talent without opportunity goes unnoticed, limits this view rather than overturning it.",
+              "note": "Thesis **chia vai**: hoàn cảnh tạo cơ hội, tài năng quyết định ai nắm được. Vế sau báo trước phản biện mạnh nhất, cho người chấm thấy ngay bài làm đúng instruction."
+            },
+            {
+              "role": "Nhượng bộ sớm",
+              "text": "Admittedly, circumstances decide when a leader is needed.",
+              "note": "Thân bài 1 mở bằng *Admittedly*: thừa nhận phần đúng của nhận định trước, để lập trường không bị coi là phản đối cực đoan.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "What this case shows is that circumstances open a door, but they do not determine who walks through it well.",
+              "note": "Chi tiết Chamberlain (cùng cuộc chiến, kết cục khác) là thứ biến câu chuyện Churchill thành bằng chứng **cho thesis**, không phải cho nhận định."
+            },
+            {
+              "role": "Lý do",
+              "text": "The clearest reason to doubt the claim is that a crisis creates pressure for change without dictating its direction.",
+              "note": "Khung *The clearest reason to…* nêu lý do chính. Lý do này khác thân bài 1: không bàn thời điểm, mà bàn **hướng đi** của phản ứng.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "Leadership, in other words, lies in reading a situation correctly and acting on it, and that capacity is a form of talent.",
+              "note": "*in other words* khái quát ví dụ Đổi Mới thành định nghĩa: năng lực đọc tình huống là một dạng tài năng. Câu này nối thẳng về vế *talent decides* của thesis."
+            },
+            {
+              "role": "Phản biện mạnh nhất",
+              "text": "A compelling case can be made that talent without opportunity goes unnoticed, so circumstances must be the deciding factor.",
+              "note": "Khung *A compelling case can be made that…* trên trang Thesis. Phản biện được nêu ở dạng mạnh nhất, có kèm hệ quả (*so circumstances must be…*).",
+              "br": true
+            },
+            {
+              "role": "Giới hạn",
+              "text": "This objection does not overturn my position; it marks its limit.",
+              "note": "Phản biện chỉ ra tài năng **không đủ**, nhưng không chứng minh hoàn cảnh **đủ**. Vì vậy nó giới hạn thesis chứ không lật đổ."
+            },
+            {
+              "role": "Kết luận",
+              "text": "A crisis places many people in positions of power, but only a few of them are remembered as great.",
+              "note": "Câu kết gọn lại toàn bài trong một quan sát: hoàn cảnh nhiều người cùng có, sự vĩ đại thì ít người có.",
+              "br": true
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Dạng 4 · Hai quan điểm: kỹ năng thực hành hay kiến thức rộng",
+          "prompt": "Some people believe that schools should focus on teaching practical skills that prepare students for work. Others believe that schools should focus on giving students broad knowledge across many subjects. *Write a response in which you discuss which view more closely aligns with your own position and explain your reasoning for the position you take. In developing and supporting your position, you should address both of the views presented.*",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "The debate between practical skills and broad knowledge is partly a debate about time: a school has only so many hours, and each hour spent on one goal is lost to the other. The second view is closer to my own, although the first identifies a real gap that schools should close in the final years of study."
+            },
+            {
+              "label": "Thân bài 1 (quan điểm 1)",
+              "en": "Those who favour practical skills make a strong point. Many students leave school and go straight to work, and for them knowledge that cannot be applied has little immediate value. Consider the GI Bill of 1944, which paid for millions of American veterans to attend not only college but also vocational training. A returning soldier might need a trade more than a degree, and the programme widened opportunity for a generation partly because it funded both. What this case shows is that practical training can open doors as reliably as academic study, especially for people who need to earn a living soon. A school that ignores this need leaves some students unprepared for their first job."
+            },
+            {
+              "label": "Thân bài 2 (quan điểm 2)",
+              "en": "Even so, the clearest reason to favour broad knowledge is that specific skills age quickly, while the ability to learn does not. The printing press illustrates this. After the 1450s, books became far cheaper and literacy spread across Europe. What printing rewarded was not one trade but a general capacity: people who could read could learn any trade, follow new ideas and take part in religious and political debate. Today's equivalent is a student who is taught to use one software package rather than how to reason with data; when the package changes, the skill is lost, but the reasoning remains. Broad knowledge, in other words, is what allows students to acquire practical skills throughout their lives."
+            },
+            {
+              "label": "Thân bài 3 (cân nhắc)",
+              "en": "The two views are therefore less opposed than they appear. Broad knowledge should form the core of schooling in most cases, but not when students are about to leave for work without any way to apply what they know. The final one or two years of school are the natural place for practical training: a course on personal finance, a work placement, or a project that uses mathematics to solve a real problem. Such courses close the gap that the first view identifies without giving up the foundation that the second view defends."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, schools should give priority to broad knowledge, because it is the basis on which practical skills are built and rebuilt over a working life. The first view is right that school leavers need some skills they can use immediately, and the last years of school should provide them. The best preparation for work is broad knowledge, provided that students also learn how to put it to use."
+            }
+          ],
+          "note": "Instruction đòi **bàn cả hai quan điểm**, nên mỗi quan điểm có một đoạn riêng, và quan điểm mình không chọn được trình bày **công bằng** (GI Bill). Thân bài 2 dùng máy in để chứng minh quan điểm được chọn, kèm một tình huống giả định hiện đại (phần mềm lỗi thời). Thân bài 3 dùng khung *in most cases, but not when* để chỉ ra chỗ hai quan điểm gặp nhau."
+        },
+        {
+          "kind": "anatomy",
+          "intro": "Dạng hai quan điểm giống Discussion của Task 2, nhưng GRE chấm nặng phần lập luận vì sao chọn một bên. Đi qua các câu nối giữa hai bên.",
+          "parts": [
+            {
+              "role": "Thesis",
+              "text": "The second view is closer to my own, although the first identifies a real gap that schools should close in the final years of study.",
+              "note": "Thesis trả lời đúng câu hỏi *which view more closely aligns*: chọn quan điểm 2, nhưng nhận phần đúng của quan điểm 1 và nói rõ phần đó nằm ở đâu (*final years*)."
+            },
+            {
+              "role": "Quan điểm 1",
+              "text": "Those who favour practical skills make a strong point.",
+              "note": "Mở đoạn bằng cách **thừa nhận sức nặng** của quan điểm mình không chọn. Bài trình bày phía kia yếu ớt sẽ bị coi là không bàn đủ cả hai.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "What this case shows is that practical training can open doors as reliably as academic study, especially for people who need to earn a living soon.",
+              "note": "Câu phân tích có **phạm vi** (*especially for people who…*), chuẩn bị sẵn cho vị trí của quan điểm 1 ở thân bài 3."
+            },
+            {
+              "role": "Lý do chọn",
+              "text": "Even so, the clearest reason to favour broad knowledge is that specific skills age quickly, while the ability to learn does not.",
+              "note": "*Even so* chuyển từ quan điểm 1 sang lý do chọn quan điểm 2. Lý do có **cơ chế**: kỹ năng cụ thể lỗi thời, năng lực học thì không.",
+              "br": true
+            },
+            {
+              "role": "Ví dụ",
+              "text": "What printing rewarded was not one trade but a general capacity: people who could read could learn any trade, follow new ideas and take part in religious and political debate.",
+              "note": "Ví dụ máy in được dùng đúng dòng *Chứng minh* trong ngân hàng: công nghệ thông tin mở rộng tri thức. Ở đây nó chứng minh giá trị của năng lực chung."
+            },
+            {
+              "role": "Cân nhắc",
+              "text": "Broad knowledge should form the core of schooling in most cases, but not when students are about to leave for work without any way to apply what they know.",
+              "note": "Khung *in most cases, but not when* trên trang Thesis. Điều kiện cụ thể, người đọc tự phân loại được một trường hợp mới.",
+              "br": true
+            },
+            {
+              "role": "Kết luận",
+              "text": "The best preparation for work is broad knowledge, provided that students also learn how to put it to use.",
+              "note": "Kết bài gộp hai quan điểm vào một câu bằng *provided that*: lập trường giữ nguyên, phạm vi rõ hơn mở bài.",
+              "br": true
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Dạng 5 · Claim + reason: bỏ chấm điểm",
+          "prompt": "Schools should abolish grades, because grades discourage learning. *Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based.*",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "Few students enjoy being graded, and the idea that grades harm learning will sound familiar to many of them. The claim and its reason, however, need to be judged separately. Grades can discourage curiosity, so the reason is partly true, but the claim does not follow: reforming how grades are used would keep the feedback they provide."
+            },
+            {
+              "label": "Thân bài 1 (đánh giá reason)",
+              "en": "The reason holds true only insofar as grades become the main goal of study. A student who cares mostly about her average may avoid a difficult elective she would enjoy, or memorise material for a test and forget it a week later. In such cases, grades do discourage learning, because they reward the score rather than the understanding. Yet the same grades also tell students where they stand. A student who receives a low mark on an essay learns that her argument was weak, and many students work harder because a grade makes progress visible. The reason is therefore true of a particular use of grades, not of grades as such."
+            },
+            {
+              "label": "Thân bài 2 (đánh giá claim)",
+              "en": "Even if the reason were fully true, abolition would not follow, because the need that grades serve would remain. Universities and employers still have to compare students. Prohibition in the United States shows what happens when a ban ignores a demand that persists: it did not end drinking, but moved the alcohol trade into the hands of criminal gangs, and the ban was repealed in 1933. Without grades, selection would not disappear; it would move to entrance tests, interviews and personal connections, which are often less transparent and favour students from well-connected families. What this case shows is that a ban can make a problem harder to see without making it smaller."
+            },
+            {
+              "label": "Thân bài 3 (phản biện)",
+              "en": "A strong objection is that reform leaves the pressure of grades in place, so only abolition can protect curiosity. This is partly true, and in the first years of primary school, where comparison serves little purpose, removing grades is reasonable. Elsewhere, a better model is Singapore, which since 1975 has charged drivers to enter its city centre rather than banning cars. Schools can similarly adjust the weight of grades instead of removing them: grade fewer assignments, give written comments on the rest, and let students take some courses on a pass/fail basis. This objection does not overturn my position; it marks its limit."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, the reason behind the claim is partly true: grades discourage learning when they become the only measure of a student's worth. The claim, however, does not follow from it. Abolition would move selection to less visible places, while reform can reduce the harm and keep the feedback that grades provide."
+            }
+          ],
+          "note": "Instruction đòi đánh giá **riêng claim và riêng reason**, nên thân bài 1 chỉ bàn reason (đúng một phần, khung *holds true only insofar as*), thân bài 2 chỉ bàn claim (không suy ra được từ reason). Đây đúng là bản sửa trong ví dụ *Làm lệch instruction*. Prohibition và Singapore vốn là ví dụ về chính sách, ở đây được dùng làm **phép tương tự**: cấm thất bại khi nhu cầu còn, điều chỉnh tốt hơn cấm."
+        },
+        {
+          "kind": "anatomy",
+          "intro": "Lỗi phổ biến nhất ở dạng này là chỉ bàn claim. Để ý bài tách reason và claim thành hai đoạn, và đồng ý reason một phần nhưng bác claim.",
+          "parts": [
+            {
+              "role": "Thesis",
+              "text": "Grades can discourage curiosity, so the reason is partly true, but the claim does not follow: reforming how grades are used would keep the feedback they provide.",
+              "note": "Thesis trả lời **hai câu hỏi riêng**: reason đúng đến đâu, claim có suy ra được không. Vế sau dấu hai chấm đưa ra giải pháp thay thế."
+            },
+            {
+              "role": "Reason",
+              "text": "The reason holds true only insofar as grades become the main goal of study.",
+              "note": "Khung *holds true only insofar as* đặt điều kiện cho reason: nó đúng khi điểm số thành mục tiêu chính.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "The reason is therefore true of a particular use of grades, not of grades as such.",
+              "note": "Câu chốt đoạn tách **cách dùng điểm** khỏi **bản thân điểm số**. Chính sự phân biệt này mở đường cho giải pháp cải cách."
+            },
+            {
+              "role": "Claim",
+              "text": "Even if the reason were fully true, abolition would not follow, because the need that grades serve would remain.",
+              "note": "Đoạn này bàn claim bằng một bước lập luận mạnh: **giả sử** reason đúng hoàn toàn, claim vẫn không đứng được.",
+              "br": true
+            },
+            {
+              "role": "Phép tương tự",
+              "text": "Prohibition in the United States shows what happens when a ban ignores a demand that persists: it did not end drinking, but moved the alcohol trade into the hands of criminal gangs, and the ban was repealed in 1933.",
+              "note": "Ví dụ Prohibition dùng đúng dòng *Chứng minh*: lệnh cấm phản tác dụng khi nhu cầu vẫn còn. Nhu cầu ở đây là nhu cầu so sánh học sinh."
+            },
+            {
+              "role": "Phân tích",
+              "text": "What this case shows is that a ban can make a problem harder to see without making it smaller.",
+              "note": "Câu phân tích nối phép tương tự về giáo dục: bỏ điểm không xóa việc tuyển chọn, chỉ đẩy nó vào chỗ khó thấy hơn."
+            },
+            {
+              "role": "Phản biện",
+              "text": "A strong objection is that reform leaves the pressure of grades in place, so only abolition can protect curiosity.",
+              "note": "Phản biện đánh vào **giải pháp** của thesis. Bài nhượng bộ thật ở một phạm vi hẹp (những năm đầu tiểu học).",
+              "br": true
+            },
+            {
+              "role": "Kết luận",
+              "text": "The claim, however, does not follow from it.",
+              "note": "Kết bài lặp lại cấu trúc hai phần của instruction: reason đúng một phần, claim không suy ra được.",
+              "br": true
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Dạng 6 · Policy: cấm ô tô cá nhân ở trung tâm",
+          "prompt": "Cities should ban private cars from their centres. *Write a response in which you discuss your views on the policy and explain your reasoning for the position you take. In developing and supporting your position, you should consider the possible consequences of implementing the policy and explain how these consequences shape your position.*",
+          "paragraphs": [
+            {
+              "label": "Mở bài",
+              "en": "Traffic, noise and polluted air have led many people to argue that the simplest solution is to keep private cars out of city centres altogether. Whether such a ban helps depends on what happens to the people who currently drive. A ban would benefit dense cities with strong public transport, but where buses and trains are weak, its costs would fall mainly on workers and small businesses."
+            },
+            {
+              "label": "Thân bài 1 (hệ quả có lợi)",
+              "en": "The clearest reason to support a ban in some cities is that bans work when people have a good alternative. Consider the Montreal Protocol of 1987, in which countries agreed to phase out ozone-depleting chemicals. The agreement succeeded in part because substitutes for those chemicals were available, so industries could comply without stopping production, and the ozone layer is now on a path to recovery. A car ban follows the same logic. In a dense city with a frequent metro, most drivers can switch to trains, buses or bicycles. The likely consequences are cleaner air, safer streets and more space for pedestrians and shops. What this case shows is that a ban succeeds when it removes a harmful option while a workable substitute exists."
+            },
+            {
+              "label": "Thân bài 2 (hệ quả bất lợi)",
+              "en": "Where no such substitute exists, the consequences change. Prohibition in the United States did not end drinking; it moved the alcohol trade into the hands of criminal gangs, and the ban was repealed in 1933. A ban backfires when demand remains and no alternative meets it. In a city where buses are infrequent and trains do not exist, people still need to reach the centre. A cleaner who starts work before dawn, or a shop owner who depends on deliveries, cannot simply stop travelling. They would face longer journeys, higher costs or lost customers, while wealthier residents could afford taxis or move their businesses elsewhere. The burden of the policy would fall on those least able to bear it."
+            },
+            {
+              "label": "Thân bài 3 (phản biện)",
+              "en": "A strong objection is that air pollution damages health now, so cities cannot wait years for better public transport. Admittedly, the harm is immediate and real. Even so, a ban is not the only tool. Singapore began charging drivers to enter its city centre in 1975, and since 1998 its electronic system has varied charges by time and location. Pricing reduces traffic without banning cars, still allows essential trips, and raises revenue that can pay for buses and trains. A city with weak transport can therefore act on pollution now and introduce a ban later, once alternatives exist."
+            },
+            {
+              "label": "Kết bài",
+              "en": "In conclusion, the consequences of banning private cars depend on whether people can travel without them. In dense cities with strong public transport, a ban is likely to improve health and street life at a modest cost. Elsewhere, the same policy would shift costs onto workers and small businesses, and pricing is the better first step. A ban works best as the last stage of a transport policy, not the first."
+            }
+          ],
+          "note": "Instruction đòi **hệ quả khi thực thi** và cách hệ quả định hình lập trường. Thân bài 1 và 2 là hai nhóm hệ quả, mỗi nhóm một ví dụ trong ngân hàng: Montreal Protocol (cấm thành công vì có chất thay thế) và Prohibition (cấm thất bại vì không có thay thế). Hai ví dụ cùng một trục, nên điều kiện của thesis (có hay không có giao thông công cộng) hiện ra rõ. Thân bài 3 dùng Singapore làm lối đi giữa."
+        },
+        {
+          "kind": "anatomy",
+          "intro": "Dạng Policy chấm ở chỗ hệ quả có **dẫn đến** lập trường không. Để ý hai ví dụ đối xứng nhau, và mỗi hệ quả gắn với một nhóm người cụ thể.",
+          "parts": [
+            {
+              "role": "Thesis",
+              "text": "A ban would benefit dense cities with strong public transport, but where buses and trains are weak, its costs would fall mainly on workers and small businesses.",
+              "note": "Thesis **theo hoàn cảnh**, và nói rõ hệ quả rơi vào ai. Lấy nguyên từ trang *6 dạng instruction*."
+            },
+            {
+              "role": "Hệ quả có lợi",
+              "text": "Consider the Montreal Protocol of 1987, in which countries agreed to phase out ozone-depleting chemicals.",
+              "note": "Montreal Protocol được chọn vì dòng *Chứng minh* có vế *nhất là khi có chất thay thế*. Chi tiết đó chính là điều kiện của thesis.",
+              "br": true
+            },
+            {
+              "role": "Phân tích",
+              "text": "What this case shows is that a ban succeeds when it removes a harmful option while a workable substitute exists.",
+              "note": "Câu phân tích rút ra **điều kiện chung** từ ví dụ, rồi điều kiện đó áp được cho giao thông đô thị."
+            },
+            {
+              "role": "Hệ quả bất lợi",
+              "text": "A ban backfires when demand remains and no alternative meets it.",
+              "note": "Prohibition là mặt trái của Montreal Protocol: cấm khi không có thay thế. Hai ví dụ đối xứng làm lập luận chặt hơn hai ví dụ rời rạc.",
+              "br": true
+            },
+            {
+              "role": "Nhóm chịu hệ quả",
+              "text": "The burden of the policy would fall on those least able to bear it.",
+              "note": "Hệ quả gắn với **nhóm người cụ thể** (người lao động ca sớm, chủ cửa hàng), không dừng ở *some people*."
+            },
+            {
+              "role": "Phản biện",
+              "text": "A strong objection is that air pollution damages health now, so cities cannot wait years for better public transport.",
+              "note": "Phản biện mạnh nhất đánh vào điểm yếu của thesis: đợi giao thông công cộng thì mất thời gian.",
+              "br": true
+            },
+            {
+              "role": "Phản hồi",
+              "text": "Pricing reduces traffic without banning cars, still allows essential trips, and raises revenue that can pay for buses and trains.",
+              "note": "Singapore trả lời phản biện bằng một **công cụ thay thế**, đúng dòng *Chứng minh*: dùng giá để điều chỉnh hành vi thay vì cấm."
+            },
+            {
+              "role": "Kết luận",
+              "text": "A ban works best as the last stage of a transport policy, not the first.",
+              "note": "Kết bài tinh hơn mở bài: thêm ý **thứ tự** chính sách (định giá trước, cấm sau).",
+              "br": true
+            }
+          ]
         }
       ],
-      "goal": "Thấy cả quy trình trong một bài hoàn chỉnh: thesis theo mức độ, hai lý do có ví dụ phân tích, phản biện giới hạn thesis.",
+      "goal": "Thấy mỗi dạng instruction biến thành dàn ý thế nào, và cùng một ngân hàng ví dụ phục vụ sáu đề khác nhau ra sao.",
       "next": "Bài cuối là kế hoạch luyện: luyện GRE song song với Task 2 để không tốn thêm nhiều thời gian.",
       "remember": [
-        "Thesis **theo mức độ**: đồng ý một phần, nói rõ phần nào.",
-        "Hai lý do **khác nhau**, mỗi lý do một ví dụ có **câu phân tích**.",
-        "Phản biện mạnh nhất được dùng để **giới hạn** thesis.",
-        "Kết bài **tinh hơn** mở bài."
+        "Instruction quyết định **phần bắt buộc** của dàn ý: hoàn cảnh, phản biện, hai quan điểm, reason, hay hệ quả.",
+        "Thesis **có điều kiện**, nói rõ đúng khi nào hoặc đúng với ai.",
+        "Mỗi ví dụ đi kèm **câu phân tích**; một ví dụ có thể dùng cho nhiều đề, theo nhiều hướng.",
+        "Phản biện mạnh nhất được dùng để **giới hạn** thesis, kết bài **tinh hơn** mở bài."
       ]
     },
     {
