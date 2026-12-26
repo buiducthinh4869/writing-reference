@@ -69,6 +69,8 @@ Khối `essay` không có `paragraphs` (mảng rỗng) chỉ hiện đề bài v
 
 Bài mẫu IELTS luôn đi theo bộ ba khối liền nhau: `essay` band 7 → `essay` band 8 → `table` *Vì sao hai bản khác band*. Hai bài giữ cùng bố cục và ý; chỗ khác nhau viết `**in đậm**((n))`, với `n` khớp số trong bảng. Đề và hình chỉ đặt ở bài band 7. `anatomy` (nếu có) giảng bản band 8.
 
+Phần **Mẫu câu** của mỗi trang dạng đề mở bằng khối `frames` *Khung cả bài* (`core: true`): mỗi thẻ là một đoạn, `note` ghi đoạn đó làm việc gì. Các câu lẻ đặt sau, trong *Khung câu* và *Mẫu câu bổ sung*.
+
 Trang dạng đề đi theo một mạch cố định bằng các khối `part`: **Đề mẫu → Hướng tư duy → từng dạng con → Dàn ý và bài mẫu → Mẫu câu → Lỗi thường gặp và tự kiểm tra**.
 
 Markdown bổ sung: `==chữ==` tô sáng (trong `compare`: gạch sóng đỏ ở bản chưa tốt, nền xanh ở bản tốt), `((1))` chèn số tròn để khớp với `notes`.

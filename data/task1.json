@@ -852,7 +852,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [line graph] illustrates how many [N] [V-ed] in [nơi] between [năm] and [năm].",
+              "example": "The line graph illustrates how many people visited four museums in a city between 2000 and 2020."
+            },
+            {
+              "note": "**Overview**: xu hướng chung + ngoại lệ",
+              "frame": "Overall, [N] rose in [số] of the [tổng số] [nhóm], with [X] recording by far the largest increase. [Y] was the only exception.",
+              "example": "Overall, visitor numbers rose at three of the four museums, with the Science Museum recording by far the largest increase. The Art Gallery was the only exception."
+            },
+            {
+              "note": "**Body 1**: đối tượng cao nhất năm đầu",
+              "frame": "The figure for [X] started at [A], the highest of the [N], before [V-ing] to [B] in [năm].",
+              "example": "The figure for the History Museum started at 5 million, the highest of the four, before climbing to 7 million in 2010."
+            },
+            {
+              "note": "**Body 2**: nhóm còn lại",
+              "frame": "Just [A] [N] [V-ed] [Y] in [năm], but this figure [doubled / quadrupled] to [B] by [năm].",
+              "example": "Just 2 million people visited the Science Museum in 2000, but this figure quadrupled to 8 million by 2020."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -1217,7 +1248,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [line graph] illustrates the amount of [N] from [số] sources, together with the total, between [năm] and [năm].",
+              "example": "The line graph illustrates the amount of air pollutants emitted from three sources, together with the total, between 1990 and 2005."
+            },
+            {
+              "note": "**Overview**: Total + thành phần gây ra",
+              "frame": "Overall, total [N] fell by [half] over the period, which was mainly the result of decreases in [A] and [B]. [C] was the only source to see an increase.",
+              "example": "Overall, total emissions fell by half over the period, which was mainly the result of decreases in pollution from industry and households. Transport was the only source to see an increase."
+            },
+            {
+              "note": "**Body 1**: Total, rồi thành phần chính",
+              "frame": "[A] was the main contributor to this [fall]. Its [N] stood at [x] in [năm], but then dropped by [tỷ lệ] to [y].",
+              "example": "Industry was the main contributor to this fall. Its emissions stood at 4.5 million tonnes in 1990, but then dropped by almost three quarters to 1.2 million tonnes."
+            },
+            {
+              "note": "**Body 2**: thành phần còn lại",
+              "frame": "[B] followed a similar trend, falling from [x] to [y]. By contrast, [C] rose from [x] to [y].",
+              "example": "Household emissions followed a similar trend, falling from 2.5 to 0.9 million tonnes. By contrast, pollution from transport rose from 1 million to 1.9 million tonnes."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -1235,6 +1297,22 @@
             {
               "frame": "[Z] saw an increase, surpassing [Y] to become [the largest source] from [năm] onwards.",
               "example": "Emissions from transport saw an increase, surpassing those from industry to become the largest source from 2002 onwards."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Tỷ trọng trong tổng",
+              "frame": "[X] accounted for [more than half] of the total in [năm].",
+              "example": "Industry accounted for more than half of the total in 1990."
+            },
+            {
+              "note": "Đổi cơ cấu",
+              "frame": "By [năm], [X]'s share of the total had risen from [x] to [y].",
+              "example": "By 2005, transport's share of the total had risen from around 13% to 48%."
             }
           ]
         }
@@ -1497,7 +1575,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [line graph] illustrates [N] from [năm] to [năm], along with projections up to [năm].",
+              "example": "The line graph illustrates the proportion of people aged 65 and over in three countries from 1980 to 2020, along with projections up to 2040."
+            },
+            {
+              "note": "**Overview**: quá khứ + dự báo",
+              "frame": "Overall, [N] increased in [phạm vi] and is expected to continue rising. [X] is predicted to remain [the highest] throughout the forecast period.",
+              "example": "Overall, the share of older people increased in all three countries and is expected to continue rising. Country A is predicted to remain the oldest society throughout the forecast period."
+            },
+            {
+              "note": "**Body 1**: số liệu đã qua, thì quá khứ",
+              "frame": "In [năm], [X] had the highest [N], at [x]. Over the following [N] decades, [Y] rose sharply, reaching [y] by [năm].",
+              "example": "In 1980, Country B had the highest proportion of elderly residents, at 11%. Over the following four decades, Country A's figure rose sharply, reaching 28% by 2020."
+            },
+            {
+              "note": "**Body 2**: dự báo",
+              "frame": "This [upward] trend is projected to continue. By [năm], the figure for [X] is expected to reach [x], while that for [Y] is set to [double] to [y].",
+              "example": "This upward trend is projected to continue. By 2040, the figure for Country A is expected to reach 35%, while that for Country C is set to double to 18%."
+            }
+          ]
         },
         {
           "kind": "phrases",
@@ -1533,6 +1642,27 @@
             {
               "frame": "Overall, [X] increased between [năm] and [năm] and is projected to continue rising until [năm].",
               "example": "Overall, the use of renewable energy increased between 2000 and 2020 and is projected to continue rising until 2040."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Dự báo tăng gấp đôi",
+              "frame": "The figure for [X] is set to double from [x] to [y] by [năm].",
+              "example": "The figure for Country C is set to double from 9% to 18% by 2040."
+            },
+            {
+              "note": "Đổi chiều so với quá khứ",
+              "frame": "Having [V-ed] steadily until [năm], [X] is forecast to [level off / fall] thereafter.",
+              "example": "Having risen steadily until 2020, car ownership is forecast to level off thereafter."
+            },
+            {
+              "note": "Khoảng cách trong tương lai",
+              "frame": "The gap between [X] and [Y] is likely to [narrow / widen] to [x] by [năm].",
+              "example": "The gap between Country A and Country B is likely to narrow to 11 percentage points by 2040."
             }
           ]
         },
@@ -1991,7 +2121,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Mọi khung câu ở dạng này đều là phép so sánh."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [bar chart] compares the proportion of [N] in [A] and [B] who [V].",
+              "example": "The bar chart compares the proportion of employees in two cities who travel to work by different means of transport."
+            },
+            {
+              "note": "**Overview**: khác biệt + tương đồng",
+              "frame": "Overall, [X] was by far the most common [N] in [A], whereas [Y] dominated in [B]. [Z] was equally popular in both.",
+              "example": "Overall, the car was by far the most common means of transport in City A, whereas public transport dominated in City B. Cycling was equally popular in both."
+            },
+            {
+              "note": "**Body 1**: con số lớn nhất trước",
+              "frame": "Almost half of [N] in [A] ([x]%) [V-ed], more than double the proportion in [B] ([y]%).",
+              "example": "Almost half of commuters in City A (45%) drove to work, more than double the proportion in City B (20%)."
+            },
+            {
+              "note": "**Body 2**: phần còn lại",
+              "frame": "[X] was three times as common in [A] as in [B], at [x]% and [y]% respectively. The remaining [z]% [V-ed] ...",
+              "example": "Walking was three times as common in City A as in City B, at 15% and 5% respectively. The remaining 5% of employees in each city used other means of transport."
+            }
+          ]
         },
         {
           "kind": "teach",
@@ -2372,6 +2533,63 @@
               "**Task Achievement và Grammar.** So với tổng bốn tổ chức còn lại (11,5 triệu), kèm mệnh đề *of which*."
             ]
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The table compares how much [số] [N] spent on [A], [B] and [C] in [năm].",
+              "example": "The table compares how much five organisations spent on staff, buildings, marketing and research in 2010."
+            },
+            {
+              "note": "**Overview**: hạng mục lớn nhất + đối tượng nổi bật",
+              "frame": "Overall, [A] made up the largest share of spending at every [N], while [B] generally received the least.",
+              "example": "Overall, staff costs made up the largest share of spending at every organisation, while marketing and research generally received the least."
+            },
+            {
+              "note": "**Body 1**: hạng mục lớn",
+              "frame": "[X] and [Y] spent by far the most on [A], at [x] and [y] respectively, whereas none of the others spent more than [z].",
+              "example": "The hospital and the university spent by far the most on staff, at $40 million and $35 million respectively, whereas none of the others spent more than $12 million."
+            },
+            {
+              "note": "**Body 2**: hạng mục nhỏ",
+              "frame": "Spending on [B] was relatively even, between [x] and [y]. [C], by contrast, varied enormously.",
+              "example": "Spending on marketing was relatively even, between $2 million and $6 million. Research spending, by contrast, varied enormously."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Gom đối tượng còn lại",
+              "frame": "The remaining [N] [V-ed] [x] or less.",
+              "example": "The remaining organisations spent $2 million or less."
+            },
+            {
+              "note": "Gom khoảng giữa",
+              "frame": "Spending on [A] ranged from [x] at [X] to [y] at [Y].",
+              "example": "Spending on buildings ranged from $20 million at the university to $3 million at the charity."
+            },
+            {
+              "note": "Cộng gộp",
+              "frame": "Between them, [X] and [Y] accounted for about [x]% of [tổng].",
+              "example": "Between them, the university and the hospital accounted for about 70% of all the money spent."
+            }
+          ]
         }
       ],
       "goal": "Không đi từng ô trong bảng: chia đoạn theo **hạng mục**, lấy số nổi bật làm mốc và gom phần còn lại.",
@@ -2696,7 +2914,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu và tự kiểm tra",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [line graph] compares [N] of [X] and [Y] in [nơi] over a [số]-year period from [năm] to [năm].",
+              "example": "The line graph compares sales of cars and bicycles in a city over a twenty-year period from 2000 to 2020."
+            },
+            {
+              "note": "**Overview**: hai hình dạng + đổi ngôi",
+              "frame": "Overall, the two followed very different paths: [X] rose throughout the period, whereas [Y] grew at first but ended below its initial level.",
+              "example": "Overall, the two markets followed very different paths: bicycle sales rose throughout the period, whereas car sales grew at first but ended below their initial level."
+            },
+            {
+              "note": "**Body 1**: giai đoạn 1",
+              "frame": "In [năm], [X] stood at [x], [số lần] times the figure for [Y]. [X] then climbed to a peak of [z] in [năm].",
+              "example": "In 2000, car sales stood at 20,000, two and a half times the figure for bicycles. Car sales then climbed to a peak of 30,000 in 2008."
+            },
+            {
+              "note": "**Body 2**: giai đoạn 2",
+              "frame": "The gap closed rapidly after [năm], and the two lines crossed in [năm], when both stood at [x].",
+              "example": "The gap closed rapidly after 2008, and the two lines crossed in 2012, when both stood at 24,000."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -2712,6 +2961,32 @@
             {
               "frame": "Over the following decade, [X] ...",
               "example": "Over the following decade, the figure for road freight continued to climb."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Khoảng cách",
+              "frame": "The gap between the two widened / narrowed from [x] to [y].",
+              "example": "The gap between the two widened from 12,000 to 16,000 units."
+            },
+            {
+              "note": "Tốc độ",
+              "frame": "[X] rose by a further [x] by [năm], before growing more slowly to [y].",
+              "example": "Bicycle sales rose by a further 10,000 by 2016, before growing more slowly to 40,000."
+            },
+            {
+              "note": "So với chính nó",
+              "frame": "[X] ended the period at [x], less than half its peak.",
+              "example": "Car sales ended the period at 14,000, less than half their peak."
+            },
+            {
+              "note": "Đề chỉ có một đối tượng",
+              "frame": "The price of [X] [doubled] from [x] to [y], with most of this increase occurring after [năm].",
+              "example": "The price of a cup of coffee doubled from $1.50 to $3, with most of this increase occurring after 2010."
             }
           ]
         },
@@ -3009,7 +3284,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Khung câu mở bài giới thiệu cả hai biểu đồ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The [line graph] illustrates [A], while the [bar chart] shows [B].",
+              "example": "The line graph illustrates the number of students at a university between 2010 and 2020, while the bar chart shows where its international students came from in 2020."
+            },
+            {
+              "note": "**Overview**: mỗi biểu đồ một ý",
+              "frame": "Overall, [A] more than [tripled] over the period, whereas [B] changed little. In [năm], [X] was by far the largest [N].",
+              "example": "Overall, international enrolment more than tripled over the period, whereas domestic numbers changed little. In 2020, China was by far the largest source of international students."
+            },
+            {
+              "note": "**Body 1**: biểu đồ thứ nhất",
+              "frame": "[A] started at [x] in [năm], after which it rose steadily to reach [y] by the final year.",
+              "example": "International enrolment started at around 2,000 in 2010, after which it rose steadily to reach 6,500 by the final year."
+            },
+            {
+              "note": "**Body 2**: biểu đồ thứ hai",
+              "frame": "[X] alone accounted for about [a third] of [tổng] in [năm], followed by [Y] with [y].",
+              "example": "China alone accounted for about a third of the international student body in 2020, followed by India with 1,500 students."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -3018,6 +3324,27 @@
             {
               "frame": "The [line graph] illustrates [A], while the [bar chart] gives information about [B].",
               "example": "The line graph illustrates the number of UK residents travelling abroad between 1979 and 1999, while the bar chart gives information about their five most popular destinations in 1999."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Chuyển sang biểu đồ hai",
+              "frame": "Turning to the [bar chart], [X] was ..., at [x].",
+              "example": "Turning to the bar chart, China was the largest source of international students, at 2,200."
+            },
+            {
+              "note": "Nối hai biểu đồ (khi số liệu khớp nhau)",
+              "frame": "Of the [tổng ở biểu đồ 1] [N] in [năm], [x] came from [X].",
+              "example": "Of the 6,500 international students in 2020, 2,200 came from China."
+            },
+            {
+              "note": "Overview khi hai biểu đồ cùng kể một chuyện",
+              "frame": "Overall, [xu hướng ở biểu đồ 1], with [X] and [Y] making up more than half of [N].",
+              "example": "Overall, international enrolment rose sharply, with China and India making up more than half of these students by 2020."
             }
           ]
         }
@@ -3506,7 +3833,38 @@
         {
           "kind": "part",
           "title": "Ngôn ngữ và mẫu câu",
-          "md": "Hai nhóm từ cần nhất: từ chỉ vị trí và động từ chỉ thay đổi (phần lớn ở bị động)."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The maps illustrate how [địa điểm] has changed since [năm].",
+              "example": "The maps illustrate how the village of Ashford has changed since 2000."
+            },
+            {
+              "note": "**Overview**: cái đổi + cái giữ nguyên",
+              "frame": "Overall, the [N] has become considerably more [developed], with [A] lost to [B]. [Vùng], by contrast, has kept its basic layout.",
+              "example": "Overall, the village has become considerably more developed, with green space lost to housing and commercial facilities. The centre, by contrast, has kept its basic layout."
+            },
+            {
+              "note": "**Body 1**: một nửa bản đồ",
+              "frame": "In the [vùng], [A] was cleared to make way for [B], while [C] to the [hướng] was replaced by [D].",
+              "example": "In the north-west, the small woodland was cleared to make way for a housing estate, while the farmland to the north-east was replaced by a supermarket."
+            },
+            {
+              "note": "**Body 2**: nửa còn lại",
+              "frame": "To the [hướng], [A] was extended, and [B] next to it was converted into [C].",
+              "example": "To the south, the school was extended, and the playing field next to it was converted into a sports centre."
+            }
+          ]
         },
         {
           "kind": "phrases",
@@ -3842,7 +4200,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu và ngôn ngữ",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The diagram illustrates the process of producing [sản phẩm].",
+              "example": "The diagram illustrates the process of producing black tea."
+            },
+            {
+              "note": "**Overview**: số bước + bản chất",
+              "frame": "Overall, the process comprises [số] main stages, beginning with [A] and ending with [B]. It combines [C] with [D].",
+              "example": "Overall, the process comprises seven main stages, beginning with picking and ending with packing and shipping. It combines manual work with mechanical processing."
+            },
+            {
+              "note": "**Body 1**: nửa đầu",
+              "frame": "At the beginning of the process, [N] are [V-ed], after which they are [V-ed] and left to [V] for [thời gian].",
+              "example": "At the beginning of the process, fresh leaves are picked by hand, after which they are spread on racks and left to wither for around 12 hours."
+            },
+            {
+              "note": "**Body 2**: nửa sau",
+              "frame": "The [N] then passes through [thiết bị], which [V] it. Finally, it is [V-ed] before being [V-ed] to [nơi].",
+              "example": "The dried tea then passes through a series of sieves, which sort it into grades. Finally, it is packed into bags before being shipped to retailers."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -3921,6 +4310,32 @@
               "en": "in order to / so that",
               "vi": "để",
               "example": "Chemicals are added in order to purify the water."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Rút gọn mệnh đề",
+              "frame": "Once [V-ed], the [N] is [V-ed] ...",
+              "example": "Once softened, the leaves are rolled by machine."
+            },
+            {
+              "note": "Mục đích của bước",
+              "frame": "..., a step that [V] ...",
+              "example": "The leaves are rolled by machine, a step that releases their natural juices."
+            },
+            {
+              "note": "Bước tách nhánh",
+              "frame": "At this point, the [N] is divided into [A], which is ..., and [B], which is ...",
+              "example": "At this point, the milk is divided into cream, which is made into butter, and skimmed milk, which is bottled."
+            },
+            {
+              "note": "Quay lại bước trước",
+              "frame": "Any [N] that fails to [V] is returned to [bước] and [V-ed] again.",
+              "example": "Any glass that fails to meet the standard is returned to the furnace and melted again."
             }
           ]
         }
@@ -4118,7 +4533,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu và ngôn ngữ",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The diagram illustrates the life cycle of [X].",
+              "example": "The diagram illustrates the life cycle of a butterfly."
+            },
+            {
+              "note": "**Overview**: số giai đoạn + tổng thời gian",
+              "frame": "Overall, there are [số] main stages in the life cycle of [X]: [A], [B], [C] and [D]. It takes around [thời gian] for [A] to develop into [D].",
+              "example": "Overall, there are four main stages in the life cycle of a butterfly: egg, caterpillar, pupa and adult. It takes around five to six weeks for an egg to develop into a butterfly."
+            },
+            {
+              "note": "**Body 1**: giai đoạn đầu",
+              "frame": "At the beginning of the cycle, an adult female lays her eggs [vị trí]. Over the next [thời gian], the young [N] [V] and grow rapidly.",
+              "example": "At the beginning of the cycle, an adult female lays her eggs on the underside of a leaf. Over the next two to three weeks, the young caterpillars feed on the leaves and grow rapidly."
+            },
+            {
+              "note": "**Body 2**: trưởng thành và khép vòng",
+              "frame": "Once fully grown, each [N] [V]. After the adults mate, the female lays new eggs, and so the cycle begins again.",
+              "example": "Once fully grown, each caterpillar forms a hard pupa. After the adults mate, the female lays new eggs, and so the cycle begins again."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -4161,6 +4607,27 @@
             {
               "en": "at which point",
               "vi": "lúc đó thì"
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Khoảng thời gian",
+              "frame": "Over the next [thời gian], the [N] [V], [V-ing] ... in the process.",
+              "example": "Over the next two to three weeks, the caterpillars grow rapidly, shedding their skin several times in the process."
+            },
+            {
+              "note": "Thời lượng một giai đoạn",
+              "frame": "This stage lasts for around [thời gian], during which [S + V].",
+              "example": "This stage lasts for around two weeks, during which the insect's body is gradually transformed."
+            },
+            {
+              "note": "Chu trình không phải sinh vật",
+              "frame": "As the [N] [V], it [V] and [V], forming [N].",
+              "example": "As the water vapour rises, it cools and condenses, forming clouds."
             }
           ]
         }
@@ -4579,7 +5046,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The diagram illustrates the structure of [thiết bị] and how it [V].",
+              "example": "The diagram illustrates the structure of a solar water heater and how it uses sunlight to heat water for a home."
+            },
+            {
+              "note": "**Overview**: bộ phận chính + cách chạy",
+              "frame": "Overall, the system consists of [số] main components, [A] and [B], and it [V] without the need for [N].",
+              "example": "Overall, the system consists of two main components, a solar panel and a storage tank, and it circulates water without the need for a pump."
+            },
+            {
+              "note": "**Body 1**: cấu tạo theo vị trí",
+              "frame": "[A] is fixed to [vị trí]. It is covered with [N], beneath which there is [B] containing [C].",
+              "example": "The solar panel is fixed to a sloping roof. It is covered with glass, beneath which there is a black metal plate containing a series of copper tubes."
+            },
+            {
+              "note": "**Body 2**: vận hành theo trình tự",
+              "frame": "Turning to how the [thiết bị] works, [N] first enters [A]. As it [V], it [V] and [V] into [B].",
+              "example": "Turning to how the heater works, cold water first enters the tank. As it warms up, it becomes lighter and rises into the tank."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -4599,6 +5097,27 @@
             {
               "frame": "Turning to how the [device] works, ...",
               "example": "Turning to how the booth works, users must first close the curtain."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Nhân quả nối tiếp",
+              "frame": "[A] heats / turns [B], which in turn [V] [C].",
+              "example": "Sunlight warms the black plate, which in turn heats the water inside the tubes."
+            },
+            {
+              "note": "Hai bộ phận nối nhau",
+              "frame": "[A] is connected to [B] by [N].",
+              "example": "The storage tank is connected to the panel by two pipes."
+            },
+            {
+              "note": "Điều kiện vận hành",
+              "frame": "This cycle continues for as long as [S + V].",
+              "example": "This cycle continues for as long as the sun is shining."
             }
           ]
         }
@@ -4624,19 +5143,354 @@
           "md": "Đề lạ: hình vật thể từ nhiều góc nhìn, hoặc các giai đoạn tiến hóa."
         },
         {
+          "kind": "essay",
+          "title": "Đề mẫu",
+          "prompt": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
+          "figure": {
+            "type": "map",
+            "compass": false,
+            "title": "A traditional and a modern fishing boat",
+            "panels": [
+              {
+                "title": "Traditional boat: side view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 56,
+                    "w": 4,
+                    "h": 110
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M154,60 L192,148 L154,148 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "farm",
+                    "d": "M102,160 Q110,197 130,197 H172 Q190,197 198,160 Q150,174 102,160 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M126,160 L129,162 L99,207 L93,205 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 212,
+                    "y": 100,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Sail"
+                  },
+                  {
+                    "t": "text",
+                    "x": 128,
+                    "y": 100,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Mast"
+                  },
+                  {
+                    "t": "text",
+                    "x": 78,
+                    "y": 190,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Oars"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 184,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Wooden hull"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M102,214 H198"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "8 m"
+                  }
+                ]
+              },
+              {
+                "title": "Modern boat: side view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 194,
+                    "y": 58,
+                    "w": 4,
+                    "h": 34
+                  },
+                  {
+                    "t": "tank",
+                    "x": 182,
+                    "y": 52,
+                    "w": 28,
+                    "h": 6
+                  },
+                  {
+                    "t": "civic",
+                    "x": 166,
+                    "y": 90,
+                    "w": 62,
+                    "h": 46,
+                    "label": "Cabin"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "panel",
+                    "d": "M56,138 L56,84 L22,96 L22,92 L60,78 L60,138 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "civic",
+                    "d": "M30,138 L272,130 L246,198 L42,198 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "panel",
+                    "d": "M34,190 L40,196 L40,208 L34,202 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 228,
+                    "y": 50,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Radar"
+                  },
+                  {
+                    "t": "text",
+                    "x": 84,
+                    "y": 86,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Crane"
+                  },
+                  {
+                    "t": "text",
+                    "x": 146,
+                    "y": 160,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Steel hull"
+                  },
+                  {
+                    "t": "text",
+                    "x": 74,
+                    "y": 204,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Propeller"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M30,214 H272"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "20 m"
+                  }
+                ]
+              },
+              {
+                "title": "Traditional boat: front view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 56,
+                    "w": 4,
+                    "h": 96
+                  },
+                  {
+                    "t": "path",
+                    "cls": "farm",
+                    "d": "M126,150 L174,150 Q172,190 150,199 Q128,190 126,150 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M128,156 L126,160 L90,192 L86,189 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M172,156 L174,160 L210,192 L214,189 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 128,
+                    "y": 90,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Mast"
+                  },
+                  {
+                    "t": "text",
+                    "x": 232,
+                    "y": 176,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Oars"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M126,214 H174"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "2 m"
+                  }
+                ]
+              },
+              {
+                "title": "Modern boat: front view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 54,
+                    "w": 4,
+                    "h": 28
+                  },
+                  {
+                    "t": "tank",
+                    "x": 136,
+                    "y": 48,
+                    "w": 28,
+                    "h": 6
+                  },
+                  {
+                    "t": "civic",
+                    "x": 108,
+                    "y": 80,
+                    "w": 84,
+                    "h": 54
+                  },
+                  {
+                    "t": "water",
+                    "x": 116,
+                    "y": 88,
+                    "w": 30,
+                    "h": 22
+                  },
+                  {
+                    "t": "water",
+                    "x": 154,
+                    "y": 88,
+                    "w": 30,
+                    "h": 22
+                  },
+                  {
+                    "t": "path",
+                    "cls": "civic",
+                    "d": "M78,133 L222,133 L206,198 L94,198 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 184,
+                    "y": 46,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Radar"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 118,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Cabin"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 160,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Steel hull"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M78,214 H222"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "6 m"
+                  }
+                ]
+              }
+            ]
+          },
+          "data": "Truyền thống: vỏ gỗ, dài 8 m, rộng 2 m, một cột buồm, buồm tam giác, hai mái chèo, không có buồng lái. Hiện đại: vỏ thép, dài 20 m, rộng 6 m, chân vịt, buồng lái, radar, cần cẩu ở đuôi tàu.",
+          "paragraphs": []
+        },
+        {
           "kind": "prompts",
           "items": [
             {
               "type": "Tiến hóa",
               "q": "The diagrams show how the horse has evolved over 50 million years.",
               "note": "Có thay đổi theo thời gian: viết như change over time."
-            },
-            {
-              "type": "Vật thể",
-              "q": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
-              "note": "Không có thời gian: viết như so sánh."
             }
-          ]
+          ],
+          "title": "Dạng khác cũng hay gặp"
         },
         {
           "kind": "part",
@@ -4661,8 +5515,479 @@
         },
         {
           "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho đề thuyền đánh cá ở Bước 1. Để ý thân bài chia theo **góc nhìn**: nhìn ngang trước, nhìn thẳng sau."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 7",
+          "prompt": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
+          "figure": {
+            "type": "map",
+            "compass": false,
+            "title": "A traditional and a modern fishing boat",
+            "panels": [
+              {
+                "title": "Traditional boat: side view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 56,
+                    "w": 4,
+                    "h": 110
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M154,60 L192,148 L154,148 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "farm",
+                    "d": "M102,160 Q110,197 130,197 H172 Q190,197 198,160 Q150,174 102,160 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M126,160 L129,162 L99,207 L93,205 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 212,
+                    "y": 100,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Sail"
+                  },
+                  {
+                    "t": "text",
+                    "x": 128,
+                    "y": 100,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Mast"
+                  },
+                  {
+                    "t": "text",
+                    "x": 78,
+                    "y": 190,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Oars"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 184,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Wooden hull"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M102,214 H198"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "8 m"
+                  }
+                ]
+              },
+              {
+                "title": "Modern boat: side view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 194,
+                    "y": 58,
+                    "w": 4,
+                    "h": 34
+                  },
+                  {
+                    "t": "tank",
+                    "x": 182,
+                    "y": 52,
+                    "w": 28,
+                    "h": 6
+                  },
+                  {
+                    "t": "civic",
+                    "x": 166,
+                    "y": 90,
+                    "w": 62,
+                    "h": 46,
+                    "label": "Cabin"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "panel",
+                    "d": "M56,138 L56,84 L22,96 L22,92 L60,78 L60,138 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "civic",
+                    "d": "M30,138 L272,130 L246,198 L42,198 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "panel",
+                    "d": "M34,190 L40,196 L40,208 L34,202 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 228,
+                    "y": 50,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Radar"
+                  },
+                  {
+                    "t": "text",
+                    "x": 84,
+                    "y": 86,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Crane"
+                  },
+                  {
+                    "t": "text",
+                    "x": 146,
+                    "y": 160,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Steel hull"
+                  },
+                  {
+                    "t": "text",
+                    "x": 74,
+                    "y": 204,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Propeller"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M30,214 H272"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "20 m"
+                  }
+                ]
+              },
+              {
+                "title": "Traditional boat: front view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 56,
+                    "w": 4,
+                    "h": 96
+                  },
+                  {
+                    "t": "path",
+                    "cls": "farm",
+                    "d": "M126,150 L174,150 Q172,190 150,199 Q128,190 126,150 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M128,156 L126,160 L90,192 L86,189 Z"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "roof",
+                    "d": "M172,156 L174,160 L210,192 L214,189 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 128,
+                    "y": 90,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Mast"
+                  },
+                  {
+                    "t": "text",
+                    "x": 232,
+                    "y": 176,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Oars"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M126,214 H174"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "2 m"
+                  }
+                ]
+              },
+              {
+                "title": "Modern boat: front view",
+                "items": [
+                  {
+                    "t": "water",
+                    "x": 0,
+                    "y": 182,
+                    "w": 300,
+                    "h": 58
+                  },
+                  {
+                    "t": "road",
+                    "x": 148,
+                    "y": 54,
+                    "w": 4,
+                    "h": 28
+                  },
+                  {
+                    "t": "tank",
+                    "x": 136,
+                    "y": 48,
+                    "w": 28,
+                    "h": 6
+                  },
+                  {
+                    "t": "civic",
+                    "x": 108,
+                    "y": 80,
+                    "w": 84,
+                    "h": 54
+                  },
+                  {
+                    "t": "water",
+                    "x": 116,
+                    "y": 88,
+                    "w": 30,
+                    "h": 22
+                  },
+                  {
+                    "t": "water",
+                    "x": 154,
+                    "y": 88,
+                    "w": 30,
+                    "h": 22
+                  },
+                  {
+                    "t": "path",
+                    "cls": "civic",
+                    "d": "M78,133 L222,133 L206,198 L94,198 Z"
+                  },
+                  {
+                    "t": "text",
+                    "x": 184,
+                    "y": 46,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Radar"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 118,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Cabin"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 160,
+                    "w": 0,
+                    "h": 0,
+                    "label": "Steel hull"
+                  },
+                  {
+                    "t": "path",
+                    "cls": "path",
+                    "d": "M78,214 H222"
+                  },
+                  {
+                    "t": "text",
+                    "x": 150,
+                    "y": 222,
+                    "w": 0,
+                    "h": 0,
+                    "label": "6 m"
+                  }
+                ]
+              }
+            ]
+          },
+          "data": "Truyền thống: vỏ gỗ, dài 8 m, rộng 2 m, một cột buồm, buồm tam giác, hai mái chèo, không có buồng lái. Hiện đại: vỏ thép, dài 20 m, rộng 6 m, chân vịt, buồng lái, radar, cần cẩu ở đuôi tàu.",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagrams compare a traditional fishing boat with a modern one, showing each from the side and from the front."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the modern boat is considerably larger and more sophisticated than its traditional counterpart. **The traditional boat is made of wood and has a sail, while the modern boat is made of steel and has a cabin**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "**The side view shows the length and the main parts of the two boats**((2)). The traditional boat is only 8 metres long, whereas the modern one measures 20 metres. The older design has a curved hull **and there is a mast in the middle. It also has a triangular sail and two oars**((4)). By contrast, the modern boat has a straight-sided hull **and there is a propeller at the back**((5)). It also has an enclosed cabin towards the bow, with a radar on its roof, and a crane at the back."
+            },
+            {
+              "label": "Body 2",
+              "en": "From the front, the traditional boat is narrow, at just 2 metres across, and its hull tapers to a rounded base. The modern boat is **wider, at 6 metres, and its bottom is flatter**((6)). Its cabin, which has two large windows, **is in the middle of the deck, whereas the traditional boat does not have a cabin**((7))."
+            }
+          ],
+          "note": "**Vì sao band 7.** Đủ bộ phận và số đo, so sánh đúng. Dừng ở 7 vì chủ yếu liệt kê từng bộ phận, ít nói chức năng và mức chênh lệch."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagrams compare a traditional fishing boat with a modern one, showing each from the side and from the front."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the modern boat is considerably larger and more sophisticated than its traditional counterpart. **While the latter is a simple wooden vessel that depends on wind and human effort, the former is built of steel and carries mechanical and electronic equipment**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "**The side view reveals a clear difference in size**((2)). The traditional boat is only 8 metres long, whereas the modern one measures 20 metres, **two and a half times that length**((3)). The older design has a curved hull **with a single mast in the middle, to which a triangular sail is attached, and a pair of oars**((4)). By contrast, the modern boat has a straight-sided hull **and is driven by a propeller at the stern**((5)). It also has an enclosed cabin towards the bow, with a radar on its roof, and a crane at the back."
+            },
+            {
+              "label": "Body 2",
+              "en": "From the front, the traditional boat is narrow, at just 2 metres across, and its hull tapers to a rounded base. The modern boat is **three times as wide, at 6 metres, with a much flatter bottom**((6)). Its cabin, which has two large windows, **takes up more than half of the width of the deck, whereas the traditional boat is completely open and offers the crew no shelter**((7))."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) Overview khái quát **hai loại khác biệt** (kích thước và công nghệ), không liệt kê bộ phận. (2) Thân bài chia theo **góc nhìn** đúng như đề, và mỗi đoạn luôn so sánh hai con thuyền. (3) Kích thước được đổi thành số lần: *two and a half times that length* (20/8), *three times as wide* (6/2). (4) Vị trí bộ phận rõ: *in the middle*, *at the stern*, *towards the bow*, *on its roof*. (5) Đề không có thời gian nên dùng hiện tại đơn, không dùng *increase*."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) The traditional boat is made of wood and has a sail, while the modern boat is made of steel and has a cabin",
+              "((1)) While the latter is a simple wooden vessel that depends on wind … of steel and carries mechanical and electronic equipment",
+              "**Task Achievement.** Bản 8 khái quát thành nguồn lực vận hành (sức gió và sức người, máy móc); bản 7 mới kể bộ phận."
+            ],
+            [
+              "((2)) The side view shows the length and the main parts of the two boats",
+              "((2)) The side view reveals a clear difference in size",
+              "**Coherence.** Câu chủ đề bản 8 nêu luôn nhận xét, không chỉ báo nội dung đoạn."
+            ],
+            [
+              "((3)) *không có*",
+              "((3)) two and a half times that length",
+              "**Lexical.** Đổi hai con số thành một phép so sánh."
+            ],
+            [
+              "((4)) and there is a mast in the middle. It also has a triangular sail and two oars",
+              "((4)) with a single mast in the middle, to which a triangular sail is attached, and a pair of oars",
+              "**Grammar.** *To which… is attached* gắn buồm với cột trong một câu."
+            ],
+            [
+              "((5)) and there is a propeller at the back",
+              "((5)) and is driven by a propeller at the stern",
+              "**Lexical.** *Is driven by* nói chức năng; *stern* là từ đúng chủ đề."
+            ],
+            [
+              "((6)) wider, at 6 metres, and its bottom is flatter",
+              "((6)) three times as wide, at 6 metres, with a much flatter bottom",
+              "**Task Achievement.** Nói rộng hơn **bao nhiêu lần**, không chỉ *wider*."
+            ],
+            [
+              "((7)) is in the middle of the deck, whereas the traditional boat does not have a cabin",
+              "((7)) takes up more than half of the width of the deck, whereas the traditional boat is completely open and offers the crew no shelter",
+              "**Task Achievement.** Bản 8 ước lượng tỷ lệ từ hình và nêu ý nghĩa của việc không có buồng lái."
+            ]
+          ]
+        },
+        {
+          "kind": "part",
           "title": "Ngôn ngữ và mẫu câu",
-          "md": "Các khung câu và cụm từ dưới đây đi theo đúng thứ tự một bài: overview trước, rồi các câu thân bài. Bật **Tự kiểm tra** để luyện nhớ."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**",
+              "frame": "The diagrams compare [A] with [B], showing each from [góc nhìn 1] and from [góc nhìn 2].",
+              "example": "The diagrams compare a traditional fishing boat with a modern one, showing each from the side and from the front."
+            },
+            {
+              "note": "**Overview**, đề vật thể",
+              "frame": "Overall, [B] is considerably larger and more sophisticated than its [traditional] counterpart.",
+              "example": "Overall, the modern boat is considerably larger and more sophisticated than its traditional counterpart."
+            },
+            {
+              "note": "**Overview**, đề tiến hóa",
+              "frame": "Overall, [X] became [adj-er] over [thời gian], and its [bộ phận] changed from [A] to [B].",
+              "example": "Overall, the horse became much larger over 50 million years, and its feet changed from several toes to a single hoof."
+            },
+            {
+              "note": "**Body 1**: góc nhìn hoặc giai đoạn thứ nhất",
+              "frame": "The [side] view reveals a clear difference in [size]. [A] is only [x] long, whereas [B] measures [y].",
+              "example": "The side view reveals a clear difference in size. The traditional boat is only 8 metres long, whereas the modern one measures 20 metres."
+            },
+            {
+              "note": "**Body 2**: góc nhìn hoặc giai đoạn thứ hai",
+              "frame": "From the [front], [A] is narrow, at just [x] across. [B] is [three times] as wide, at [y].",
+              "example": "From the front, the traditional boat is narrow, at just 2 metres across. The modern boat is three times as wide, at 6 metres."
+            }
+          ]
         },
         {
           "kind": "phrases",
@@ -4714,6 +6039,27 @@
             {
               "frame": "The [front / side] view reveals that ...",
               "example": "The side view reveals that both tools were equally thick."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Chất liệu và bộ phận",
+              "frame": "Whereas [A] is made of [x], [B] is built of [y] and is equipped with [N].",
+              "example": "Whereas the traditional boat is made of wood, the modern one is built of steel and is equipped with a radar."
+            },
+            {
+              "note": "Bộ phận gắn với nhau",
+              "frame": "..., with [N] in the middle, to which [N] is attached.",
+              "example": "The older design has a curved hull, with a single mast in the middle, to which a sail is attached."
+            },
+            {
+              "note": "Giai đoạn tiến hóa",
+              "frame": "By [mốc thời gian], [X] had grown to [x] and developed [đặc điểm].",
+              "example": "By the final stage, the animal had grown to 1.6 metres and developed a mane."
             }
           ]
         }

@@ -1522,7 +1522,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu dưới đây đi theo đúng các bước vừa học: nêu lợi ích cho hai nhóm (Should), phản đối *only*, so sánh với phương án khác (Best). Dùng chúng như bước lập luận, đổi cách diễn đạt mỗi bài."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**: paraphrase + lập trường + lý do",
+              "frame": "[Chủ đề] remains a persistent concern, and [X] is often proposed as the answer. While [X] may help [nhóm], I disagree that this is [the best / the only] approach, since [lý do].",
+              "example": "Youth unemployment remains a persistent concern, and expanding universities is often proposed as the answer. While this may help some young people, I disagree that this is the best approach, since it does little to give graduates the skills employers need."
+            },
+            {
+              "note": "**Thân bài 1**: nhượng bộ rồi bẻ lại",
+              "frame": "It is true that [X] can [lợi ích]. This argument, however, assumes that [giả định].",
+              "example": "It is true that a degree can improve job prospects. This argument, however, assumes that suitable jobs exist."
+            },
+            {
+              "note": "**Thân bài 2**: phương án tốt hơn",
+              "frame": "A more effective strategy would be to [Y]. Take for example [N] in which [chi tiết].",
+              "example": "A more effective strategy would be to strengthen vocational training. Take for example a programme in which logistics firms help to write the curriculum."
+            },
+            {
+              "note": "**Kết bài**",
+              "frame": "In conclusion, [X] is not [the best way] to [mục tiêu], because [lý do]. [Y] offers a more reliable route.",
+              "example": "In conclusion, increasing university places is not the best way to tackle youth unemployment, because it does not guarantee relevant skills. Vocational training offers a more reliable route."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -1979,7 +2010,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Các khung câu dưới đây theo đúng thứ tự một bài Discussion: trình bày quan điểm phía kia một cách công bằng, so sánh trên một tiêu chí, nêu lập trường không loại trừ hoặc chia theo nhóm."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**: hai quan điểm + tiêu chí",
+              "frame": "Some argue that [quan điểm 1], whereas others favour [quan điểm 2]. In my view, the better choice depends largely on [tiêu chí].",
+              "example": "Some argue that students should start university immediately, whereas others favour a gap year. In my view, the better choice depends largely on how clear a student's goals are."
+            },
+            {
+              "note": "**Thân bài 1**: quan điểm 1 gắn với nhóm 1",
+              "frame": "Those who support [X] have good reasons. [Nhóm 1] benefit from [N], since [lý do].",
+              "example": "Those who support starting immediately have good reasons. Students with clear goals benefit from continuing directly, since their study habits are still fresh."
+            },
+            {
+              "note": "**Thân bài 2**: quan điểm 2 gắn với nhóm 2",
+              "frame": "On the other hand, [Y] makes considerable sense for [nhóm 2], who [đặc điểm].",
+              "example": "On the other hand, a gap year makes considerable sense for undecided students, who may otherwise choose the wrong degree."
+            },
+            {
+              "note": "**Kết bài**: trở lại đúng tiêu chí",
+              "frame": "In conclusion, [nhóm 1] should [X], while [nhóm 2] are likely to benefit from [Y].",
+              "example": "In conclusion, students who know what they want to study should go straight to university, while those who are unsure are likely to benefit from a year of work."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -2409,7 +2471,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Khung câu dưới đây tương ứng với ba động tác của dạng này: thừa nhận nhược điểm, cân hai vế, và kết luận có điều kiện."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**: xu hướng + phán đoán",
+              "frame": "[Xu hướng], a change accelerated by [N]. Although this shift creates real difficulties for [nhóm], I believe that its advantages outweigh its disadvantages.",
+              "example": "Digital payments are replacing cash, a change accelerated by the spread of smartphones. Although this shift creates real difficulties for some groups, I believe that its advantages outweigh its disadvantages."
+            },
+            {
+              "note": "**Thân bài 1**: vế yếu, cân ngay trong đoạn",
+              "frame": "The main drawback is that [vấn đề]. This problem is serious, but it is largely manageable, since [cách xử lý].",
+              "example": "The main drawback is that some people lack the necessary devices. This problem is serious, but it is largely manageable, since shops can continue to accept cash."
+            },
+            {
+              "note": "**Thân bài 2**: vế mạnh, theo từng nhóm hưởng lợi",
+              "frame": "The benefits, by contrast, are broad and lasting. For [nhóm 1], [lợi ích]. For [nhóm 2], [lợi ích].",
+              "example": "The benefits, by contrast, are broad and lasting. For consumers, paying by phone is faster than using cash. For small businesses, it reduces the time spent counting money."
+            },
+            {
+              "note": "**Kết bài**: phán đoán có điều kiện",
+              "frame": "In conclusion, [X] brings considerable benefits to [nhóm]. These outweigh the drawbacks, provided that [điều kiện].",
+              "example": "In conclusion, digital payment brings considerable benefits to consumers and businesses. These outweigh the drawbacks, provided that cash remains available to those who depend on it."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -2800,7 +2893,38 @@
         {
           "kind": "part",
           "title": "Mẫu câu",
-          "md": "Khung câu đi theo thứ tự bài: nêu nguyên nhân, nêu giải pháp kèm ví dụ, nêu điều kiện, và thừa nhận độ khó."
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**: gọi tên nguyên nhân",
+              "frame": "This trend stems largely from [nguyên nhân 1] and [nguyên nhân 2], and both can be addressed through [hướng giải pháp].",
+              "example": "This trend stems largely from online shopping and rising rents, and both can be addressed through targeted local policies."
+            },
+            {
+              "note": "**Thân bài 1**: hai nguyên nhân",
+              "frame": "The first cause is [A]. ... The second cause is [B]. As [điều kiện], [hệ quả].",
+              "example": "The first cause is competition from online retailers. The second cause is the cost of commercial property. As city centres attract more investors, small shops are priced out."
+            },
+            {
+              "note": "**Thân bài 2**: giải pháp ghép 1–1",
+              "frame": "To address the first problem, [chủ thể] could [giải pháp 1]. The second problem calls for action on [B]: [chủ thể] could [giải pháp 2].",
+              "example": "To address the first problem, local authorities could help small shops sell online. The second problem calls for action on rents: councils could reserve some units for small businesses."
+            },
+            {
+              "note": "**Kết bài**",
+              "frame": "In conclusion, [vấn đề] mainly because of [A] and [B]. [Giải pháp 1] and [giải pháp 2] would [kết quả].",
+              "example": "In conclusion, independent shops are closing mainly because of online competition and high rents. Moving online and controlling rents would give them a realistic chance of survival."
+            }
+          ]
         },
         {
           "kind": "frames",
@@ -3167,6 +3291,73 @@
               "((7)) Provided that they continue to save, this trend is largely positive, as it broadens their outlook and develops useful skills",
               "**Coherence.** Điều kiện ở kết bài nhắc lại đúng ý đã bàn ở thân bài 2."
             ]
+          ]
+        },
+        {
+          "kind": "part",
+          "title": "Mẫu câu",
+          "md": "Khung cả bài trước, rồi các câu lẻ cho từng việc cụ thể. Bật **Tự kiểm tra** để luyện nhớ."
+        },
+        {
+          "kind": "text",
+          "md": "Khung này cho thấy **mỗi đoạn làm việc gì**, theo đúng thứ tự viết. Điền số liệu của đề vào ngoặc vuông, rồi đổi từ cho hợp ngữ cảnh. Đừng chép nguyên khung cho mọi đề: giám khảo nhận ra câu học thuộc, và câu học thuộc không được tính điểm từ vựng."
+        },
+        {
+          "kind": "frames",
+          "title": "Khung cả bài",
+          "core": true,
+          "items": [
+            {
+              "note": "**Mở bài**: trả lời trước cả hai câu hỏi",
+              "frame": "A growing number of [nhóm] now [xu hướng]. The causes of this trend are easy to understand, and I believe it is a largely [positive] development.",
+              "example": "A growing number of young people now spend much of their income on travel. The causes of this trend are easy to understand, and I believe it is a largely positive development."
+            },
+            {
+              "note": "**Thân bài 1**: câu hỏi 1 (Why)",
+              "frame": "There are two main reasons for this trend. The first is that [lý do 1]. The second is [lý do 2].",
+              "example": "There are two main reasons for this trend. The first is that travel has become far cheaper. The second is the influence of social media."
+            },
+            {
+              "note": "**Thân bài 2**: câu hỏi 2 (Positive or negative)",
+              "frame": "This development is broadly [beneficial]. It [lợi ích 1]. The main concern is that [rủi ro], but [cách xử lý].",
+              "example": "This development is broadly beneficial. It exposes young people to different cultures. The main concern is that some are left without savings, but this is a matter of balance."
+            },
+            {
+              "note": "**Kết bài**: gộp hai câu trả lời",
+              "frame": "In conclusion, [xu hướng] because [lý do 1] and [lý do 2]. Provided that [điều kiện], this trend is largely [positive].",
+              "example": "In conclusion, young people travel more because it has become cheaper and more visible. Provided that they continue to save, this trend is largely positive."
+            }
+          ]
+        },
+        {
+          "kind": "frames",
+          "title": "Mẫu câu bổ sung",
+          "items": [
+            {
+              "note": "Why: nguyên nhân chính",
+              "frame": "The most obvious explanation is that [S + V].",
+              "example": "The most obvious explanation is that phones now compete with books for people's free time."
+            },
+            {
+              "note": "Why: nguyên nhân sâu hơn",
+              "frame": "A less visible but equally strong factor is [N].",
+              "example": "A less visible but equally strong factor is the lack of quiet public places to read."
+            },
+            {
+              "note": "Chuyển sang câu hỏi 2",
+              "frame": "As for whether this is a positive development, I would argue that ...",
+              "example": "As for whether this is a positive development, I would argue that the benefits are greater than the risks."
+            },
+            {
+              "note": "What can be done",
+              "frame": "The most practical response would be for [chủ thể] to [V], so that ...",
+              "example": "The most practical response would be for schools to set aside reading time, so that pupils form the habit early."
+            },
+            {
+              "note": "Do you think: dự đoán có mức độ",
+              "frame": "I do not expect [X] to disappear entirely, although it is likely to [V].",
+              "example": "I do not expect high-street shops to disappear entirely, although they are likely to become fewer and more specialised."
+            }
           ]
         },
         {
