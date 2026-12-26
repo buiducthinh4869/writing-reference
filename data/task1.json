@@ -651,7 +651,7 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
         },
         {
           "kind": "teach",
@@ -671,7 +671,7 @@
             },
             {
               "role": "Overview",
-              "text": "Overall, visitor numbers rose at three of the four museums, with the Science Museum witnessing the most dramatic increase to become the most popular by the end of the period.",
+              "text": "Overall, visitor numbers rose at three of the four museums, with the Science Museum recording by far the largest increase and replacing the History Museum as the most visited by 2020.",
               "note": "Xu hướng chung (ba bảo tàng tăng) cộng điểm nổi bật nhất (Science Museum). Không số liệu.",
               "br": true
             },
@@ -682,32 +682,36 @@
             },
             {
               "role": "Thân bài 1",
-              "text": "The number of visitors to the History Museum started at 5 million, after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million.",
-              "note": "Thân bài 1 mở bằng đối tượng **cao nhất năm đầu**. Thay vì đọc từng năm, câu chỉ tả ba điểm có ý nghĩa: điểm đầu, đỉnh, điểm cuối. Cấu trúc *started at…, after which… before ending…* gói cả ba vào một câu.",
+              "text": "The number of visitors to the History Museum started at 5 million, the highest of the four, after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million.",
+              "note": "Thân bài 1 mở bằng đối tượng **cao nhất năm đầu**. Thay vì đọc từng năm, câu chỉ tả ba điểm có ý nghĩa: điểm đầu, đỉnh, điểm cuối. Cấu trúc *started at…, after which… before ending…* gói cả ba vào một câu. *the highest of the four* thêm thứ hạng ngay cạnh con số.",
               "br": true
             },
             {
               "role": "Đối chiếu",
-              "text": "By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million over the twenty years.",
-              "note": "*By contrast* đặt một xu hướng ngược lại ngay cạnh, nên đoạn văn là phép so sánh."
+              "text": "By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million over the twenty years, making it the least visited of the four.",
+              "note": "*By contrast* đặt một xu hướng ngược lại ngay cạnh, nên đoạn văn là phép so sánh. Vế cuối nêu hệ quả: tụt xuống vị trí thấp nhất."
             },
             {
               "role": "Thân bài 2",
-              "text": "Just 2 million people visited the Science Museum in 2000, with a subsequent sharp rise to 8 million in 2020, overtaking the History Museum in the final years.",
-              "note": "Nhóm còn lại: các bảo tàng tăng. Chi tiết *overtaking* là điểm đắt giá.",
+              "text": "Just 2 million people visited the Science Museum in 2000, but this figure quadrupled to 8 million by 2020, overtaking that of the History Museum after 2015.",
+              "note": "Nhóm còn lại: các bảo tàng tăng. *Quadrupled* (2 → 8) nói độ lớn chỉ bằng một động từ, và *overtaking that of…* là chi tiết đắt giá: số so với số, có mốc thời gian.",
               "br": true
             },
             {
               "role": "Gom nhóm",
-              "text": "Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which grew from 1.5 million to 4 million.",
+              "text": "Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which more than doubled from 1.5 million to 4 million.",
               "note": "*to a lesser extent* gom một đường cùng xu hướng vào một câu, không tả riêng từng năm."
             }
           ],
-          "title": "Giải phẫu bài mẫu"
+          "title": "Giải phẫu bài mẫu band 8"
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The line graph shows the number of visitors to four museums in a city between 2000 and 2020.",
           "figure": {
             "type": "line",
@@ -773,18 +777,77 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, visitor numbers rose at three of the four museums, with the Science Museum witnessing the most dramatic increase to become the most popular by the end of the period. The Art Gallery was the only exception, attracting fewer visitors in 2020 than in 2000."
+              "en": "Overall, visitor numbers rose at three of the four museums, with the Science Museum **witnessing the most dramatic increase to become the most popular by the end of the period**((1)). The Art Gallery was the only exception, attracting fewer visitors in 2020 than in 2000."
             },
             {
               "label": "Body 1",
-              "en": "The number of visitors to the History Museum started at 5 million, after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million. By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million over the twenty years."
+              "en": "The number of visitors to the History Museum **started at 5 million,**((2)) after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million. By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million **over the twenty years**((3))."
             },
             {
               "label": "Body 2",
-              "en": "Just 2 million people visited the Science Museum in 2000, with a subsequent sharp rise to 8 million in 2020, overtaking the History Museum in the final years. Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, which grew from 1.5 million to 4 million."
+              "en": "Just 2 million people visited the Science Museum in 2000, **with a subsequent sharp rise to 8 million in 2020, overtaking the History Museum in the final years**((4)). Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, **which grew from 1.5**((5)) million to 4 million."
+            }
+          ],
+          "note": "**Vì sao band 7.** Đúng và đủ ý, bố cục rõ. Dừng ở 7 vì số liệu chủ yếu được đọc lại, ít khi được diễn giải thành thứ hạng hoặc số lần."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph illustrates how many people visited four museums in a city between 2000 and 2020."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, visitor numbers rose at three of the four museums, with the Science Museum **recording by far the largest increase and replacing the History Museum as the most visited by 2020**((1)). The Art Gallery was the only exception, attracting fewer visitors in 2020 than in 2000."
+            },
+            {
+              "label": "Body 1",
+              "en": "The number of visitors to the History Museum **started at 5 million, the highest of the four,**((2)) after which it saw a steady rise to a peak of 7 million in 2010 before ending the period at 6 million. By contrast, the figure for the Art Gallery fell gradually from 4 million to 2.5 million **over the twenty years, making it the least visited of the four**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "Just 2 million people visited the Science Museum in 2000, **but this figure quadrupled to 8 million by 2020, overtaking that of the History Museum after 2015**((4)). Similar changes, but to a lesser extent, can be seen in the figures for the Natural History Museum, **which more than doubled from 1.5**((5)) million to 4 million."
             }
           ],
           "note": "Body 1 mở bằng đối tượng cao nhất năm đầu (History) và đối tượng có xu hướng ngược lại (Art Gallery). Body 2 gom hai bảo tàng cùng xu hướng tăng."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) witnessing the most dramatic increase to become the most popular by the end of the period",
+              "((1)) recording by far the largest increase and replacing the History Museum as the most visited by 2020",
+              "**Task Achievement.** Bản 8 nói rõ *vượt ai*, nên overview có cả xu hướng lẫn sự đổi ngôi."
+            ],
+            [
+              "((2)) started at 5 million",
+              "((2)) started at 5 million, the highest of the four",
+              "**Task Achievement.** Thêm thứ hạng: con số có ý nghĩa khi biết nó đứng đâu so với các đối tượng khác."
+            ],
+            [
+              "((3)) over the twenty years",
+              "((3)) over the twenty years, making it the least visited of the four",
+              "**Task Achievement.** Nêu hệ quả của xu hướng giảm (tụt xuống cuối), không dừng ở điểm đầu và điểm cuối."
+            ],
+            [
+              "((4)) with a subsequent sharp rise to 8 million in 2020, overtaking the History Museum in the final years",
+              "((4)) but this figure quadrupled to 8 million by 2020, overtaking that of the History Museum after 2015",
+              "**Lexical.** *Quadrupled* chính xác hơn *sharp rise*; *after 2015* cụ thể hơn *in the final years*; *that of* so sánh đúng số với số."
+            ],
+            [
+              "((5)) which grew from 1.5",
+              "((5)) which more than doubled from 1.5",
+              "**Lexical.** Một động từ gói luôn độ lớn của thay đổi."
+            ]
+          ]
         },
         {
           "kind": "part",
@@ -996,11 +1059,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The line graph shows the amount of air pollutants emitted in a country from three sources, and in total, between 1990 and 2005.",
           "figure": {
             "type": "line",
@@ -1070,18 +1137,82 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, total emissions fell by half over the period, which was mainly the result of sharp decreases in pollution from industry and households. Transport was the only source to see an increase, and it had become the largest polluter by the end of the period."
+              "en": "Overall, total emissions fell **considerably over the period, and emissions from industry and households also decreased**((1)). Transport was the only source to see an increase."
             },
             {
               "label": "Body 1",
-              "en": "In total, 8 million tonnes of pollutants were emitted in 1990, with a steady decline to 4 million tonnes by 2005. Industry was the main contributor to this fall. Its emissions stood at 4.5 million tonnes at the start of the period, more than half of the total, but then dropped by almost three quarters to just 1.2 million tonnes."
+              "en": "In total, 8 million tonnes of pollutants were emitted in 1990, with a steady decline to 4 million tonnes by 2005. **Industry also saw a decrease during this time**((3)). Its emissions stood at 4.5 million tonnes at the start of the period, **which was the highest figure of the three sources, and then dropped to**((4)) 1.2 million tonnes."
             },
             {
               "label": "Body 2",
-              "en": "Household emissions followed a similar downward trend, falling from 2.5 to 0.9 million tonnes. By contrast, pollution from transport rose gradually from 1 million to 1.9 million tonnes, almost doubling. As a result, transport surpassed industry to become the largest source from 2002 onwards, accounting for nearly half of all emissions in 2005."
+              "en": "Household emissions followed a similar downward trend, falling from 2.5 to 0.9 million tonnes. By contrast, pollution from transport rose gradually from 1 million to 1.9 million tonnes. As a result, transport **became the largest source of pollution at the end of the period**((6))."
             }
           ],
-          "note": "**Vì sao đạt band cao.** (1) Overview nêu tổng giảm một nửa **và lý do nằm ở thành phần nào**, đúng yêu cầu của dạng có Total. (2) Body 1 mở bằng đường Total rồi nối ngay sang thành phần đóng góp lớn nhất (*Industry was the main contributor to this fall*), nên Total không bị tả tách rời. (3) Số liệu được diễn giải thành tỷ lệ: *more than half of the total*, *by almost three quarters*, *nearly half of all emissions*. (4) Body 2 gom hai xu hướng ngược nhau (households giảm, transport tăng) bằng *By contrast*, rồi kết bằng hệ quả *As a result*. (5) Điểm vượt năm 2002 là chi tiết đắt giá, được nêu đúng mốc."
+          "note": "**Vì sao band 7.** Đủ ý và đúng số liệu. Dừng ở 7 vì Total và các thành phần được tả cạnh nhau mà chưa nối thành quan hệ."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph illustrates the amount of air pollutants emitted in a country from three sources, together with the total, between 1990 and 2005."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, total emissions fell **by half over the period, which was mainly the result of sharp decreases in pollution from industry and households**((1)). Transport was the only source to see an increase, **and it had become the largest polluter by the end of the period**((2))."
+            },
+            {
+              "label": "Body 1",
+              "en": "In total, 8 million tonnes of pollutants were emitted in 1990, with a steady decline to 4 million tonnes by 2005. **Industry was the main contributor to this fall**((3)). Its emissions stood at 4.5 million tonnes at the start of the period, **more than half of the total, but then dropped by almost three quarters to just**((4)) 1.2 million tonnes."
+            },
+            {
+              "label": "Body 2",
+              "en": "Household emissions followed a similar downward trend, falling from 2.5 to 0.9 million tonnes. By contrast, pollution from transport rose gradually from 1 million to 1.9 million tonnes, **almost doubling**((5)). As a result, transport **surpassed industry to become the largest source from 2002 onwards, accounting for nearly half of all emissions in 2005**((6))."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) Overview nêu tổng giảm một nửa **và lý do nằm ở thành phần nào**, đúng yêu cầu của dạng có Total. (2) Body 1 mở bằng đường Total rồi nối ngay sang thành phần đóng góp lớn nhất (*Industry was the main contributor to this fall*), nên Total không bị tả tách rời. (3) Số liệu được diễn giải thành tỷ lệ: *more than half of the total*, *by almost three quarters*, *nearly half of all emissions*. (4) Body 2 gom hai xu hướng ngược nhau (households giảm, transport tăng) bằng *By contrast*, rồi kết bằng hệ quả *As a result*. (5) Điểm vượt năm 2002 là chi tiết đắt giá, được nêu đúng mốc."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) considerably over the period, and emissions from industry and households also decreased",
+              "((1)) by half over the period, which was mainly the result of sharp decreases in pollution from industry and households",
+              "**Task Achievement.** Bản 8 nói mức giảm và **thành phần nào gây ra**; bản 7 chỉ đặt hai xu hướng cạnh nhau."
+            ],
+            [
+              "((2)) *không có*",
+              "((2)) and it had become the largest polluter by the end of the period",
+              "**Task Achievement.** Sự đổi ngôi là main feature, cần có trong overview."
+            ],
+            [
+              "((3)) Industry also saw a decrease during this time",
+              "((3)) Industry was the main contributor to this fall",
+              "**Coherence.** Bản 8 nối thành phần với Total ngay ở câu chủ đề."
+            ],
+            [
+              "((4)) which was the highest figure of the three sources, and then dropped to",
+              "((4)) more than half of the total, but then dropped by almost three quarters to just",
+              "**Lexical.** Hai con số được diễn giải thành tỷ lệ: 4,5/8 và mức giảm 73%."
+            ],
+            [
+              "((5)) *không có*",
+              "((5)) almost doubling",
+              "**Lexical.** Hai từ cho biết ngay độ lớn của mức tăng."
+            ],
+            [
+              "((6)) became the largest source of pollution at the end of the period",
+              "((6)) surpassed industry to become the largest source from 2002 onwards, accounting for nearly half of all emissions in 2005",
+              "**Task Achievement.** Bản 8 nêu mốc vượt (2002) và tỷ trọng cuối kỳ (1,9/4)."
+            ]
+          ]
         },
         {
           "kind": "part",
@@ -1219,11 +1350,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Để ý thân bài chia theo mốc thời gian: Body 1 là quá khứ, Body 2 là dự báo."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu. Để ý thân bài chia theo mốc thời gian: Body 1 là quá khứ, Body 2 là dự báo."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The line graph shows the percentage of the population aged 65 and over in three countries between 1980 and 2020, with projections to 2040.",
           "figure": {
             "type": "line",
@@ -1287,18 +1422,77 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, the share of older people increased in all three countries and is expected to continue rising. Country A aged by far the most rapidly up to 2020 and is predicted to remain the oldest society throughout the forecast period."
+              "en": "Overall, the share of older people increased in all three countries and is expected to continue rising. Country A **had the highest figure in 2020 and is expected to have the highest figure in 2040 as well**((1))."
             },
             {
               "label": "Body 1",
-              "en": "In 1980, Country B had the highest proportion of elderly residents, at 11%, slightly above Country A (9%), while the figure for Country C was only 5%. Over the following four decades, Country A's figure rose sharply, drawing level with Country B in 1990 and reaching 28% by 2020. By contrast, the increases in Countries B and C were modest, to 16% and 9% respectively."
+              "en": "In 1980, Country B had the highest proportion of elderly residents, at 11%, slightly above Country A (9%), while the figure for Country C was only 5%. Over the following four decades, Country A's figure **rose sharply and reached**((2)) 28% by 2020. By contrast, the increases in Countries B and C were modest, to 16% and 9% respectively."
             },
             {
               "label": "Body 2",
-              "en": "This upward trend is projected to continue. By 2040, the figure for Country A is expected to reach 35%, meaning that more than a third of its population will be aged 65 or over. The steepest relative increase, however, is forecast for Country C, where the proportion is set to double from 9% to 18%. Country B is likely to see a smaller but still marked rise, to almost a quarter (24%)."
+              "en": "This upward trend is projected to continue. By 2040, the figure for Country A is expected to reach 35%. **The figure for Country C is also expected to increase, from 9% in 2020 to 18% in 2040**((4)). Country B **is expected to see an increase as well, to 24%**((5))."
             }
           ],
-          "note": "**Vì sao đạt band cao.** (1) Overview nói cả quá khứ và dự báo, mỗi câu một ý lớn. (2) Thân bài chia theo **mốc thời gian**: Body 1 là số liệu đã qua (thì quá khứ), Body 2 là dự báo, nên không lẫn thì. (3) Ngôn ngữ dự báo luân phiên: *is projected to*, *is expected to*, *is forecast for*, *is set to*, *is likely to*. (4) Chi tiết được chọn lọc: điểm giao nhau năm 1990, mức tăng gấp đôi của C. (5) *The steepest relative increase* chính xác hơn *the fastest growth*: C tăng 100%, còn A chỉ tăng 25% dù cộng thêm nhiều điểm phần trăm hơn."
+          "note": "**Vì sao band 7.** Chia quá khứ và dự báo đúng, thì đúng. Dừng ở 7 vì ngôn ngữ dự báo lặp lại và thiếu điểm giao nhau."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph illustrates the proportion of people aged 65 and over in three countries from 1980 to 2020, along with projections up to 2040."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the share of older people increased in all three countries and is expected to continue rising. Country A **aged by far the most rapidly up to 2020 and is predicted to remain the oldest society throughout the forecast period**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "In 1980, Country B had the highest proportion of elderly residents, at 11%, slightly above Country A (9%), while the figure for Country C was only 5%. Over the following four decades, Country A's figure **rose sharply, drawing level with Country B in 1990 and reaching**((2)) 28% by 2020. By contrast, the increases in Countries B and C were modest, to 16% and 9% respectively."
+            },
+            {
+              "label": "Body 2",
+              "en": "This upward trend is projected to continue. By 2040, the figure for Country A is expected to reach 35%, **meaning that more than a third of its population will be aged 65 or over**((3)). **The steepest relative increase, however, is forecast for Country C, where the proportion is set to double from 9% to 18%**((4)). Country B **is likely to see a smaller but still marked rise, to almost a quarter (24%)**((5))."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) Overview nói cả quá khứ và dự báo, mỗi câu một ý lớn. (2) Thân bài chia theo **mốc thời gian**: Body 1 là số liệu đã qua (thì quá khứ), Body 2 là dự báo, nên không lẫn thì. (3) Ngôn ngữ dự báo luân phiên: *is projected to*, *is expected to*, *is forecast for*, *is set to*, *is likely to*. (4) Chi tiết được chọn lọc: điểm giao nhau năm 1990, mức tăng gấp đôi của C. (5) *The steepest relative increase* chính xác hơn *the fastest growth*: C tăng 100%, còn A chỉ tăng 25% dù cộng thêm nhiều điểm phần trăm hơn."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) had the highest figure in 2020 and is expected to have the highest figure in 2040 as well",
+              "((1)) aged by far the most rapidly up to 2020 and is predicted to remain the oldest society throughout the forecast period",
+              "**Task Achievement.** Bản 8 nêu cả **tốc độ** lẫn thứ hạng; bản 7 chỉ có thứ hạng."
+            ],
+            [
+              "((2)) rose sharply and reached",
+              "((2)) rose sharply, drawing level with Country B in 1990 and reaching",
+              "**Task Achievement.** Điểm giao nhau năm 1990 là chi tiết nổi bật của hình."
+            ],
+            [
+              "((3)) *không có*",
+              "((3)) meaning that more than a third of its population will be aged 65 or over",
+              "**Lexical.** Diễn giải 35% thành ý nghĩa thực: hơn một phần ba dân số."
+            ],
+            [
+              "((4)) The figure for Country C is also expected to increase, from 9% in 2020 to 18% in 2040",
+              "((4)) The steepest relative increase, however, is forecast for Country C, where the proportion is set to double from 9% to 18%",
+              "**Lexical.** *Set to double*, *steepest relative increase* chỉ rõ độ lớn; bản 7 lặp *is expected to*."
+            ],
+            [
+              "((5)) is expected to see an increase as well, to 24%",
+              "((5)) is likely to see a smaller but still marked rise, to almost a quarter (24%)",
+              "**Lexical.** Đổi cách nói dự báo và phân cấp mức tăng."
+            ]
+          ]
         },
         {
           "kind": "part",
@@ -1527,7 +1721,7 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Hai bài mẫu viết cho hai đề ở Bước 1. Bài pie chart cho thấy cách gom nhóm theo loại nguồn điện thay vì tả từng nước."
+          "md": "Mỗi đề ở Bước 1 có hai bản: band 7 và band 8. Bài pie chart cho thấy cách gom nhóm theo loại nguồn điện thay vì tả từng nước."
         },
         {
           "kind": "teach",
@@ -1537,8 +1731,12 @@
           ]
         },
         {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
+        },
+        {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The bar chart shows the percentage of employees in two cities who use different means of transport to travel to work.",
           "figure": {
             "type": "hbar",
@@ -1587,22 +1785,86 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, cars were by far the most common way of commuting in City A, whereas public transport dominated in City B. It is also clear that cycling was equally popular in both cities."
+              "en": "Overall, cars were by far the most common way of commuting in City A, whereas **public transport dominated in City B**((1)). It is also clear that cycling was equally popular in both cities."
             },
             {
               "label": "Body 1",
-              "en": "Almost half of commuters in City A (45%) drove to work, compared to only 20% of their counterparts in City B. By contrast, public transport was far more widely used in City B, where buses and the metro accounted for 35% and 25% of journeys respectively. The figures for City A were much lower, at 20% and just 5%."
+              "en": "Almost half of commuters in City A (45%) drove to work, **compared to only 20% of their counterparts in City B**((2)). By contrast, public transport was far more widely used in City B, **where buses and the metro accounted for 35% and 25% of journeys respectively. The figures for City A were much lower, at 20% and just 5%**((3))."
             },
             {
               "label": "Body 2",
-              "en": "Cycling was the only mode with identical figures, at 10% in both cities. Walking was three times as common in City A as in City B, with respective figures being 15% and 5%. Finally, other means of transport made up 5% of commutes in each city."
+              "en": "Cycling was **the only mode**((4)) with identical figures, at 10% in both cities. Walking was three times as common in City A as in City B, **with respective figures being 15% and 5%**((5)). **Finally, other means of transport made up 5% of commutes in each city**((6))."
+            }
+          ],
+          "note": "**Vì sao band 7.** So sánh đúng và có overview. Dừng ở 7 vì vài chỗ dùng từ chưa khớp số liệu và nhiều con số chỉ được liệt kê."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The bar chart compares the proportion of employees in two cities who travel to work by different means of transport."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, cars were by far the most common way of commuting in City A, whereas **most employees in City B relied on public transport**((1)). It is also clear that cycling was equally popular in both cities."
+            },
+            {
+              "label": "Body 1",
+              "en": "Almost half of commuters in City A (45%) drove to work, **more than double the proportion in City B (20%)**((2)). By contrast, public transport was far more widely used in City B, **where 35% of employees took the bus and 25% the metro, a combined share of 60%. The equivalent total for City A was only 25%, with the metro used by just 5%**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "Cycling was **the only individual mode**((4)) with identical figures, at 10% in both cities. Walking was three times as common in City A as in City B, **at 15% and 5% respectively**((5)). **The remaining 5% of employees in each city used other means of transport**((6))."
             }
           ],
           "note": "Toàn bài dùng một thì quá khứ. Body 1 bắt đầu bằng con số lớn nhất (car, City A). Hạng mục Other ở cuối."
         },
         {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band (bar chart)",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) public transport dominated in City B",
+              "((1)) most employees in City B relied on public transport",
+              "**Task Achievement.** *Most* nói đúng độ lớn (35% + 25% = 60%), cụ thể hơn *dominated*."
+            ],
+            [
+              "((2)) compared to only 20% of their counterparts in City B",
+              "((2)) more than double the proportion in City B (20%)",
+              "**Task Achievement.** Đổi hai con số đặt cạnh nhau thành một phép so sánh."
+            ],
+            [
+              "((3)) where buses and the metro accounted for 35% and 25% of journeys … were much lower, at 20% and just 5%",
+              "((3)) where 35% of employees took the bus and 25% the metro, a … 25%, with the metro used by just 5%",
+              "**Task Achievement và Lexical.** Số liệu là % **nhân viên**, không phải % *journeys*. Bản 8 sửa đơn vị và cộng gộp thành nhóm phương tiện công cộng."
+            ],
+            [
+              "((4)) the only mode",
+              "((4)) the only individual mode",
+              "**Độ chính xác.** Hạng mục Other cũng bằng nhau (5%), nên *the only mode* chưa đúng hẳn."
+            ],
+            [
+              "((5)) with respective figures being 15% and 5%",
+              "((5)) at 15% and 5% respectively",
+              "**Grammar.** Cùng ý, gọn và tự nhiên hơn."
+            ],
+            [
+              "((6)) Finally, other means of transport made up 5% of commutes in each city",
+              "((6)) The remaining 5% of employees in each city used other means of transport",
+              "**Coherence.** *The remaining* tự nối ý, không cần *Finally* đặt đầu câu."
+            ]
+          ]
+        },
+        {
           "kind": "essay",
-          "title": "Bài mẫu 2: Pie chart",
+          "title": "Bài mẫu band 7 (đề 2): Pie chart",
           "prompt": "The pie charts show the main sources of electricity in two countries, X and Y, in 2020.",
           "figure": {
             "type": "pie",
@@ -1644,18 +1906,87 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, Country X relied heavily on fossil fuels, whereas Country Y had a more balanced energy mix dominated by low-carbon sources. Nuclear power and renewables played a far larger role in Country Y."
+              "en": "Overall, **coal was the main source of electricity in Country X, whereas nuclear power was the main source in Country Y**((1)). Nuclear power and renewables played a far larger role in Country Y."
             },
             {
               "label": "Body 1",
-              "en": "Coal was by far the leading source in Country X, accounting for almost half (45%) of its electricity, while natural gas contributed a further quarter. Fossil fuels therefore supplied 70% of the total. In Country Y, by contrast, coal generated only 8% of electricity and gas 20%, so fossil fuels made up just over a quarter of the country's supply."
+              "en": "Coal was by far the leading source in Country X, accounting for **45%**((2)) of its electricity, while natural gas **was the second largest source, at 25%**((3)). In Country Y, by contrast, coal generated only 8% of electricity and gas 20%."
             },
             {
               "label": "Body 2",
-              "en": "Nuclear power was the largest single source in Country Y, at 32%, more than double the figure for Country X (15%). The contrast was even sharper for wind and solar energy, which produced 28% of Country Y's electricity but only 5% of Country X's. Hydroelectric power was the one source used to a similar extent in both countries, at 10% and 12% respectively."
+              "en": "Nuclear power was the largest single source in Country Y, at 32%, **while the figure for the same source in Country X was only 15%**((5)). **Wind and solar energy**((6)) produced 28% of Country Y's electricity but only 5% of Country X's. Hydroelectric power **accounted for 10% of the electricity in Country X and 12% of the electricity in Country Y**((7))."
             }
           ],
-          "note": "**Vì sao đạt band cao.** (1) Overview không nêu số, chỉ nêu bức tranh lớn: X dựa vào nhiên liệu hóa thạch, Y cân bằng hơn. (2) Thân bài **gom nhóm** theo loại nguồn (hóa thạch, rồi ít carbon), không tả từng nước riêng, nên mỗi câu đều là một phép so sánh. (3) Cộng gộp từ chính số liệu (*70%*, *just over a quarter* = 28%) là phân tích hợp lệ, không thêm ý ngoài biểu đồ. (4) Xen kẽ phân số và phần trăm: *almost half*, *a further quarter*, *more than double*. (5) Nhắc cả điểm tương đồng (hydro) cho cân đối. Pie chart một thời điểm: không dùng *increase*, *decrease*."
+          "note": "**Vì sao band 7.** Số liệu đúng, có so sánh. Dừng ở 7 vì đọc từng nguồn một, chưa gom nhóm."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8 (đề 2): Pie chart",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The pie charts compare the proportions of electricity generated from five different sources in Country X and Country Y in 2020."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, **Country X relied heavily on fossil fuels, whereas Country Y had a more balanced energy mix dominated by low-carbon sources**((1)). Nuclear power and renewables played a far larger role in Country Y."
+            },
+            {
+              "label": "Body 1",
+              "en": "Coal was by far the leading source in Country X, accounting for **almost half (45%)**((2)) of its electricity, while natural gas **contributed a further quarter. Fossil fuels therefore supplied 70% of the total**((3)). In Country Y, by contrast, coal generated only 8% of electricity and gas 20%, **so fossil fuels made up just over a quarter of the country's supply**((4))."
+            },
+            {
+              "label": "Body 2",
+              "en": "Nuclear power was the largest single source in Country Y, at 32%, **more than double the figure for Country X (15%)**((5)). **The contrast was even sharper for wind and solar energy, which**((6)) produced 28% of Country Y's electricity but only 5% of Country X's. Hydroelectric power **was the one source used to a similar extent in both countries, at 10% and 12% respectively**((7))."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) Overview không nêu số, chỉ nêu bức tranh lớn: X dựa vào nhiên liệu hóa thạch, Y cân bằng hơn. (2) Thân bài **gom nhóm** theo loại nguồn (hóa thạch, rồi ít carbon), không tả từng nước riêng, nên mỗi câu đều là một phép so sánh. (3) Cộng gộp từ chính số liệu (*70%*, *just over a quarter* = 28%) là phân tích hợp lệ, không thêm ý ngoài biểu đồ. (4) Xen kẽ phân số và phần trăm: *almost half*, *a further quarter*, *more than double*. (5) Nhắc cả điểm tương đồng (hydro) cho cân đối. Pie chart một thời điểm: không dùng *increase*, *decrease*."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band (pie chart)",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) coal was the main source of electricity in Country X, whereas nuclear power was the main source in Country Y",
+              "((1)) Country X relied heavily on fossil fuels, whereas Country Y had a more balanced energy mix dominated by low-carbon sources",
+              "**Task Achievement.** Bản 8 khái quát theo **nhóm** (hóa thạch, ít carbon); bản 7 chỉ nêu lát lớn nhất."
+            ],
+            [
+              "((2)) 45%",
+              "((2)) almost half (45%)",
+              "**Lexical.** Xen phân số để số liệu dễ hình dung."
+            ],
+            [
+              "((3)) was the second largest source, at 25%",
+              "((3)) contributed a further quarter. Fossil fuels therefore supplied 70% of the total",
+              "**Task Achievement.** Cộng gộp 45% + 25% là phân tích từ số liệu, chứng minh cho overview."
+            ],
+            [
+              "((4)) *không có*",
+              "((4)) so fossil fuels made up just over a quarter of the country's supply",
+              "**Coherence.** Khép lại phép so sánh nhóm hóa thạch giữa hai nước."
+            ],
+            [
+              "((5)) while the figure for the same source in Country X was only 15%",
+              "((5)) more than double the figure for Country X (15%)",
+              "**Lexical.** Phép so sánh thay cho hai con số cạnh nhau."
+            ],
+            [
+              "((6)) Wind and solar energy",
+              "((6)) The contrast was even sharper for wind and solar energy, which",
+              "**Coherence.** Câu bám vào câu trước (*even sharper*) thay vì bắt đầu lại từ đầu."
+            ],
+            [
+              "((7)) accounted for 10% of the electricity in Country X and 12% of the electricity in Country Y",
+              "((7)) was the one source used to a similar extent in both countries, at 10% and 12% respectively",
+              "**Task Achievement.** Bản 8 nói rõ đây là điểm **tương đồng** duy nhất."
+            ]
+          ]
         },
         {
           "kind": "part",
@@ -1905,11 +2236,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Thân bài chia theo hạng mục, không theo tổ chức."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu. Thân bài chia theo hạng mục, không theo tổ chức."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The table shows how much money five organisations spent on four areas in 2010.",
           "figure": {
             "type": "table",
@@ -1970,14 +2305,73 @@
             },
             {
               "label": "Body 1",
-              "en": "Staff was the largest item of expenditure across the board. The hospital and the university spent the most on staff, at $40 million and $35 million respectively, whereas the figures for the charity and the museum were far lower, at $12 million and $10 million. The sports club spent just $7 million. Spending on buildings followed a similar pattern, ranging from $20 million at the university to only $3 million at the charity."
+              "en": "**Staff was the largest item of expenditure across the board. The hospital and the university spent the most on staff**((1)), at $40 million and $35 million respectively, **whereas the figures for the charity and the museum were far lower, at $12 million and $10 million. The sports club spent just $7 million**((2)). **Spending on buildings followed a similar pattern, ranging from $20 million at the university to only $3 million at the charity**((3))."
             },
             {
               "label": "Body 2",
-              "en": "Marketing budgets were modest and relatively even, between $2 million and $6 million, with the sports club spending the most. Research spending, by contrast, varied enormously. The university allocated $25 million to research, roughly three times the hospital's $8 million, while the other three organisations spent $2 million or less."
+              "en": "Marketing budgets were modest and relatively even, between $2 million and $6 million, **with the sports club spending the most**((4)). Research spending, by contrast, varied enormously. The university allocated $25 million to research, **roughly three times the hospital's $8 million, while the other three organisations spent $2 million or less**((5))."
+            }
+          ],
+          "note": "**Vì sao band 7.** Chọn lọc tốt, chia theo hạng mục. Dừng ở 7 vì còn liệt kê từng tổ chức và ít dùng số tính được từ bảng."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The table compares how much five organisations spent on staff, buildings, marketing and research in 2010."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, staff costs made up the largest share of spending at every organisation, while marketing and research generally received the least. The university spent the most in total and was the only organisation to invest heavily in research."
+            },
+            {
+              "label": "Body 1",
+              "en": "**The hospital and the university spent by far the most on staff**((1)), at $40 million and $35 million respectively, **whereas none of the other three spent more than $12 million. Staff costs alone took up over 60% of the hospital's total budget**((2)). **The same two organisations also led spending on buildings, at $20 million for the university and $15 million for the hospital, compared with just $3 million at the charity**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "Marketing budgets were modest and relatively even, between $2 million and $6 million, **with the sports club spending the most despite having the smallest total budget**((4)). Research spending, by contrast, varied enormously. The university allocated $25 million to research, **more than double the combined total of the other four, of which only the hospital ($8 million) spent over $2 million**((5))."
             }
           ],
           "note": "Thân bài chia theo **hạng mục** (staff và buildings, rồi marketing và research), không theo tổ chức. Mỗi hạng mục chỉ nêu cao nhất, thấp nhất, phần giữa gom bằng *ranging from... to...* hoặc *$2 million or less*."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) Staff was the largest item of expenditure across the board. The hospital and the university spent the most on staff",
+              "((1)) The hospital and the university spent by far the most on staff",
+              "**Coherence.** Bỏ câu lặp lại overview, vào thẳng số liệu."
+            ],
+            [
+              "((2)) whereas the figures for the charity and the museum were far lower, … million. The sports club spent just $7 million",
+              "((2)) whereas none of the other three spent more than $12 million. Staff costs alone took up over 60% of the hospital's total budget",
+              "**Task Achievement.** Gom ba tổ chức vào một mệnh đề, dành chỗ cho một tỷ lệ tính từ bảng (40/65 ≈ 62%)."
+            ],
+            [
+              "((3)) Spending on buildings followed a similar pattern, ranging from $20 million at the university to only $3 million at the charity",
+              "((3)) The same two organisations also led spending on buildings, at $20 million … compared with just $3 million at the charity",
+              "**Coherence.** *The same two organisations* nối với câu trước và nói rõ *similar pattern* là gì."
+            ],
+            [
+              "((4)) with the sports club spending the most",
+              "((4)) with the sports club spending the most despite having the smallest total budget",
+              "**Task Achievement.** Nêu điều đáng chú ý trong bảng: tổng nhỏ nhất (18,5 triệu) nhưng marketing cao nhất."
+            ],
+            [
+              "((5)) roughly three times the hospital's $8 million, while the other three organisations spent $2 million or less",
+              "((5)) more than double the combined total of the other four, of which only the hospital ($8 million) spent over $2 million",
+              "**Task Achievement và Grammar.** So với tổng bốn tổ chức còn lại (11,5 triệu), kèm mệnh đề *of which*."
+            ]
+          ]
         }
       ],
       "goal": "Không đi từng ô trong bảng: chia đoạn theo **hạng mục**, lấy số nổi bật làm mốc và gom phần còn lại.",
@@ -2086,11 +2480,11 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu band 8 dưới đây viết cho chính đề ở Bước 1. Đi qua từng câu trước, rồi đọc liền cả bài và đối chiếu từng số liệu với hình. Để ý mỗi thân bài là một **giai đoạn**: ô tô dẫn trước (đến 2008), rồi xe đạp đuổi kịp và vượt lên (sau 2008)."
+          "md": "Bài mẫu viết cho chính đề ở Bước 1. Đi qua từng câu của bản band 8 trước, rồi đọc hai bản band 7 và band 8 và đối chiếu từng số liệu với hình. Để ý mỗi thân bài là một **giai đoạn**: ô tô dẫn trước (đến 2008), rồi xe đạp đuổi kịp và vượt lên (sau 2008)."
         },
         {
           "kind": "anatomy",
-          "title": "Giải phẫu bài mẫu",
+          "title": "Giải phẫu bài mẫu band 8",
           "parts": [
             {
               "role": "Mở bài",
@@ -2153,8 +2547,12 @@
           ]
         },
         {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
+        },
+        {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The line graph shows the number of cars and bicycles sold in a city between 2000 and 2020.",
           "figure": {
             "type": "line",
@@ -2203,18 +2601,97 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, the two markets followed very different paths: bicycle sales rose throughout the period, whereas car sales grew at first but ended below their initial level. As a result, bicycles replaced cars as the more popular purchase in the second half of the period."
+              "en": "Overall, **sales of bicycles increased throughout the period, whereas sales of cars increased at first and then decreased**((1)). **By 2020, more bicycles than cars were sold in the city**((2))."
             },
             {
               "label": "Body 1",
-              "en": "In 2000, 20,000 cars were sold in the city, two and a half times the figure for bicycles (8,000). Car sales then climbed to a peak of 30,000 in 2008. Although bicycle sales also grew over these eight years, they did so more slowly, reaching only 14,000. Car sales therefore remained the higher of the two, and the gap widened from 12,000 to 16,000 units."
+              "en": "In 2000, 20,000 cars were sold in the city, **while the figure for bicycles was only 8,000**((3)). Car sales then climbed to a peak of 30,000 in 2008. **Bicycle sales also increased during this time and reached 14,000 in the same year**((4)). Car sales therefore remained the higher of the two **during these years**((5))."
             },
             {
               "label": "Body 2",
-              "en": "The gap closed rapidly after 2008. Over the following four years, car sales fell to 24,000 while bicycle sales jumped by 10,000, and the two lines crossed in 2012, when both stood at 24,000. Bicycle sales rose by a further 10,000 by 2016, before growing more slowly to 40,000 in 2020. Car sales, by contrast, continued to decline and ended the period at just 14,000, less than half their peak and roughly a third of the figure for bicycles."
+              "en": "**After 2008, however, the situation changed**((6)). Over the following four years, car sales fell to 24,000 **while bicycle sales rose to the same level, so the two figures were equal in 2012**((7)). Bicycle sales **then increased to 34,000 in 2016 and 40,000 in 2020**((8)). Car sales, by contrast, continued to decline and ended the period at just 14,000."
+            }
+          ],
+          "note": "**Vì sao band 7.** Đủ các mốc chính, chia theo giai đoạn. Dừng ở 7 vì chủ yếu đọc số, ít nói về khoảng cách và tốc độ."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph compares sales of cars and bicycles in a city over a twenty-year period from 2000 to 2020."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, **the two markets followed very different paths: bicycle sales rose throughout the period, whereas car sales grew at first but ended below their initial level**((1)). **As a result, bicycles replaced cars as the more popular purchase in the second half of the period**((2))."
+            },
+            {
+              "label": "Body 1",
+              "en": "In 2000, 20,000 cars were sold in the city, **two and a half times the figure for bicycles (8,000)**((3)). Car sales then climbed to a peak of 30,000 in 2008. **Although bicycle sales also grew over these eight years, they did so more slowly, reaching only 14,000**((4)). Car sales therefore remained the higher of the two, **and the gap widened from 12,000 to 16,000 units**((5))."
+            },
+            {
+              "label": "Body 2",
+              "en": "**The gap closed rapidly after 2008**((6)). Over the following four years, car sales fell to 24,000 **while bicycle sales jumped by 10,000, and the two lines crossed in 2012, when both stood at 24,000**((7)). Bicycle sales **rose by a further 10,000 by 2016, before growing more slowly to 40,000 in 2020**((8)). Car sales, by contrast, continued to decline and ended the period at just 14,000, **less than half their peak and roughly a third of the figure for bicycles**((9))."
             }
           ],
           "note": "**Vì sao nhắm band 8.** (1) **Task Achievement**: overview nêu cả xu hướng lẫn sự đổi ngôi, không có số; thân bài có đủ điểm đầu, đỉnh, điểm giao nhau và điểm cuối. (2) **Coherence**: hai thân bài chia **theo giai đoạn**: khoảng cách nới rộng (đến 2008), rồi xe đạp đuổi kịp và vượt (sau 2008), nên đoạn nào cũng so sánh cả hai đối tượng. (3) **Lexical**: đa dạng cách nói mà vẫn khớp độ lớn: *two and a half times*, *the gap widened*, *a further 10,000*, *less than half their peak*. (4) **Grammar**: xen câu ngắn với *whereas*, *although*, *when both stood at*, *before growing*. **Bài đủ dài nhờ đâu?** Chỉ có 12 số liệu, phần còn lại là ba thứ tính từ chính chúng: **khoảng cách**, **tốc độ** và **số lần**. Bài không đoán vì sao người dân chuyển sang xe đạp, vì biểu đồ không nói."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) sales of bicycles increased throughout the period, whereas sales of cars increased at first and then decreased",
+              "((1)) the two markets followed very different paths: bicycle sales rose throughout the … at first but ended below their initial level",
+              "**Task Achievement.** Bản 8 mở bằng nhận xét chung và nêu ô tô kết thúc **thấp hơn điểm đầu**."
+            ],
+            [
+              "((2)) By 2020, more bicycles than cars were sold in the city",
+              "((2)) As a result, bicycles replaced cars as the more popular purchase in the second half of the period",
+              "**Task Achievement.** Bản 8 diễn đạt rõ sự đổi ngôi và thời điểm."
+            ],
+            [
+              "((3)) while the figure for bicycles was only 8,000",
+              "((3)) two and a half times the figure for bicycles (8,000)",
+              "**Lexical.** Phép so sánh thay cho hai con số cạnh nhau."
+            ],
+            [
+              "((4)) Bicycle sales also increased during this time and reached 14,000 in the same year",
+              "((4)) Although bicycle sales also grew over these eight years, they did so more slowly, reaching only 14,000",
+              "**Grammar.** Câu nhượng bộ so sánh được **tốc độ** của hai đường."
+            ],
+            [
+              "((5)) during these years",
+              "((5)) and the gap widened from 12,000 to 16,000 units",
+              "**Task Achievement.** Khoảng cách là số tính được từ hình, giúp bài ít số liệu không bị mỏng."
+            ],
+            [
+              "((6)) After 2008, however, the situation changed",
+              "((6)) The gap closed rapidly after 2008",
+              "**Coherence.** *The gap* bám vào cuối Body 1; *the situation changed* chưa nói đổi thế nào."
+            ],
+            [
+              "((7)) while bicycle sales rose to the same level, so the two figures were equal in 2012",
+              "((7)) while bicycle sales jumped by 10,000, and the two lines crossed in 2012, when both stood at 24,000",
+              "**Lexical.** Gọi đúng tên hiện tượng: *the two lines crossed*."
+            ],
+            [
+              "((8)) then increased to 34,000 in 2016 and 40,000 in 2020",
+              "((8)) rose by a further 10,000 by 2016, before growing more slowly to 40,000 in 2020",
+              "**Task Achievement.** Bản 8 tả tốc độ (đều rồi chậm lại), không chỉ đọc hai mốc."
+            ],
+            [
+              "((9)) *không có*",
+              "((9)) less than half their peak and roughly a third of the figure for bicycles",
+              "**Lexical.** Một con số được so với đỉnh của chính nó và với đối tượng kia."
+            ]
+          ]
         },
         {
           "kind": "part",
@@ -2372,11 +2849,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The line graph shows the number of domestic and international students at a university between 2010 and 2020. The bar chart shows the home countries of its international students in 2020.",
           "figure": {
             "type": "multi",
@@ -2454,16 +2935,75 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, international enrolment more than tripled over the period, whereas domestic numbers changed little. In 2020, China was by far the largest source of international students."
+              "en": "Overall, international enrolment more than tripled over the period, whereas domestic numbers changed little. **In 2020, China was by far the largest source of international students**((1))."
             },
             {
               "label": "Body 1",
-              "en": "International student numbers started at around 2,000 in 2010, after which they rose steadily to reach 6,500 by the final year. The figure for domestic students, by contrast, increased only slightly, from 15,000 to 16,000, and remained far higher throughout the period, although the gap narrowed considerably."
+              "en": "International student numbers started at around 2,000 in 2010, after which they rose steadily to reach 6,500 by the final year. The figure for domestic students, by contrast, increased only slightly, from 15,000 to 16,000, and remained far higher **throughout the period, although the gap narrowed considerably**((2))."
             },
             {
               "label": "Body 2",
-              "en": "Students from China numbered approximately 2,200 in 2020, followed by those from India at 1,500. The figures for Vietnam and Indonesia were lower, at 900 and 600 respectively, while the remaining 1,300 came from a range of other countries. Together, China and India accounted for more than half of all international students."
+              "en": "**Students from China numbered approximately 2,200 in 2020, followed by those from India at 1,500**((3)). The figures for Vietnam and Indonesia were lower, at 900 and 600 respectively, while **the remaining 1,300 came**((4)) from a range of other countries. **Together, China and India accounted for more than half of all international students**((5))."
             }
+          ],
+          "note": "**Vì sao band 7.** Đủ hai biểu đồ, số liệu đúng. Dừng ở 7 vì hai biểu đồ còn được tả khá tách rời."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph illustrates the number of domestic and international students at a university between 2010 and 2020, while the bar chart shows where its international students came from in 2020."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, international enrolment more than tripled over the period, whereas domestic numbers changed little. **More than half of these international students came from just two countries, China and India, in 2020**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "International student numbers started at around 2,000 in 2010, after which they rose steadily to reach 6,500 by the final year. The figure for domestic students, by contrast, increased only slightly, from 15,000 to 16,000, and remained far higher **throughout the period, although the gap narrowed from 13,000 to 9,500. As a result, there were fewer than three domestic students for every international student in 2020, compared with more than seven in 2010**((2))."
+            },
+            {
+              "label": "Body 2",
+              "en": "**China alone accounted for about a third of the international student body in 2020, with 2,200 students, followed by India with 1,500**((3)). The figures for Vietnam and Indonesia were lower, at 900 and 600 respectively, while **the remaining 1,300, or one in five, came**((4)) from a range of other countries."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) In 2020, China was by far the largest source of international students",
+              "((1)) More than half of these international students came from just two countries, China and India, in 2020",
+              "**Task Achievement.** *These* nối biểu đồ thứ hai với biểu đồ thứ nhất, và overview nêu một nhóm thay vì một nước."
+            ],
+            [
+              "((2)) throughout the period, although the gap narrowed considerably",
+              "((2)) throughout the period, although the gap narrowed from 13,000 to 9,500. As … 2020, compared with more than seven in 2010",
+              "**Task Achievement.** Thay *considerably* bằng số liệu, rồi diễn giải thành tỷ lệ (7,5 lần còn khoảng 2,5 lần)."
+            ],
+            [
+              "((3)) Students from China numbered approximately 2,200 in 2020, followed by those from India at 1,500",
+              "((3)) China alone accounted for about a third of the international student body in 2020, with 2,200 students, followed by India with 1,500",
+              "**Lexical.** Đổi số tuyệt đối thành phần của tổng: 2.200/6.500 ≈ 34%."
+            ],
+            [
+              "((4)) the remaining 1,300 came",
+              "((4)) the remaining 1,300, or one in five, came",
+              "**Lexical.** Thêm một cách nói tỷ lệ khác (1.300/6.500 = 20%)."
+            ],
+            [
+              "((5)) Together, China and India accounted for more than half of all international students",
+              "((5)) *không có*",
+              "**Coherence.** Ý này là bức tranh lớn, nên bản 8 đưa lên overview thay vì để cuối bài."
+            ]
           ]
         },
         {
@@ -2710,11 +3250,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu. Để ý mỗi thay đổi đều gắn với một vị trí."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu. Để ý mỗi thay đổi đều gắn với một vị trí."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The maps show the village of Ashford in 2000 and today.",
           "figure": {
             "type": "map",
@@ -2884,20 +3428,79 @@
           "paragraphs": [
             {
               "label": "Introduction",
-              "en": "The maps illustrate how the village of Ashford has changed between 2000 and the present day."
+              "en": "The maps illustrate how the village of Ashford has changed **between 2000 and the present day**((1))."
             },
             {
               "label": "Overview",
-              "en": "Overall, the village has become considerably more developed, the most significant changes being the spread of housing and the conversion of farmland and riverside shops into commercial and leisure facilities."
+              "en": "Overall, the village has become considerably more developed, **the most significant changes being the spread of housing and the conversion of farmland and riverside shops into commercial and leisure facilities**((2))."
             },
             {
               "label": "Body 1",
-              "en": "In the north-west, the small woodland was cleared to make way for a housing estate, while the farmland to the north-east was replaced by a supermarket and a car park. The main road running through the centre was widened, but the post office beside it remained. A new bus stop was also added opposite the post office."
+              "en": "In the north-west, the small woodland was cleared to make way for a housing estate, while the farmland to the north-east was replaced by a supermarket and a car park. The main road running through the centre was widened, but the post office beside it **remained. A new bus stop was also added opposite the post office**((3))."
             },
             {
               "label": "Body 2",
-              "en": "To the south, the school was extended, and the playing field next to it was converted into a sports centre. There used to be a row of shops along the river in the south-east, but they were later redeveloped into a café and a small marina, which was accompanied by a footpath being built along the riverbank."
+              "en": "To the south, the school was extended, and the playing field next to it **was converted into a sports centre**((4)). **There used to be a row of shops along the river in the south-east, but they were later redeveloped into a café and a small marina, which was accompanied by a footpath being built along the riverbank**((5))."
             }
+          ],
+          "note": "**Vì sao band 7.** Tả đủ thay đổi, có vị trí rõ ràng. Dừng ở 7 vì overview chỉ nêu cái thay đổi, và câu cuối còn nặng."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The maps illustrate how the village of Ashford has changed **since 2000**((1))."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the village has become considerably more developed, **with green space lost to housing and commercial facilities and the riverside turned over to leisure. The centre, by contrast, has kept its basic layout**((2))."
+            },
+            {
+              "label": "Body 1",
+              "en": "In the north-west, the small woodland was cleared to make way for a housing estate, while the farmland to the north-east was replaced by a supermarket and a car park. The main road running through the centre was widened, but the post office beside it **remained, and a bus stop was added opposite it**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "To the south, the school was extended, and the playing field next to it **was converted into a sports centre, so the area has kept its educational and recreational use**((4)). **In the south-east, the row of shops that once lined the river has given way to a café and a small marina, and a new footpath now runs along the bank**((5))."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) between 2000 and the present day",
+              "((1)) since 2000",
+              "**Grammar.** Hiện tại hoàn thành đi với *since* gọn và chuẩn hơn."
+            ],
+            [
+              "((2)) the most significant changes being the spread of housing and the conversion of farmland and riverside shops into commercial and leisure facilities",
+              "((2)) with green space lost to housing and commercial facilities and the riverside … centre, by contrast, has kept its basic layout",
+              "**Task Achievement.** Overview nêu cả cái thay đổi lẫn cái **giữ nguyên**."
+            ],
+            [
+              "((3)) remained. A new bus stop was also added opposite the post office",
+              "((3)) remained, and a bus stop was added opposite it",
+              "**Coherence.** Gộp hai câu ngắn; *it* thay cho *the post office* lặp lại."
+            ],
+            [
+              "((4)) was converted into a sports centre",
+              "((4)) was converted into a sports centre, so the area has kept its educational and recreational use",
+              "**Task Achievement.** Rút ra nhận xét từ hai thay đổi, vẫn chỉ dựa trên bản đồ."
+            ],
+            [
+              "((5)) There used to be a row of shops along the river in … by a footpath being built along the riverbank",
+              "((5)) In the south-east, the row of shops that once lined the river … a new footpath now runs along the bank",
+              "**Lexical và Grammar.** *Once lined the river*, *given way to* tự nhiên hơn; bỏ cụm *which was accompanied by… being built* nặng nề."
+            ]
           ]
         },
         {
@@ -3113,11 +3716,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The diagram shows how black tea is produced.",
           "figure": {
             "type": "process",
@@ -3161,16 +3768,75 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, the process comprises seven main stages, beginning with tea leaves being picked by hand and ending with the finished tea being packed and shipped."
+              "en": "Overall, the process comprises seven main stages, beginning with tea leaves being picked by hand and ending with the finished tea being **packed and shipped**((1))."
             },
             {
               "label": "Body 1",
-              "en": "At the beginning of the process, fresh leaves are picked by hand, usually early in the morning, after which they are spread on racks and left to wither for around 12 hours. Once they have softened, the leaves are rolled by machine in order to break their surface and release their natural juices. They are then left to ferment, during which time they turn dark brown."
+              "en": "At the beginning of the process, fresh leaves are picked by hand, usually early in the morning, after which they are spread on racks and left to wither for around 12 hours. **Once they have softened, the leaves are rolled by machine in order to break their surface and release their natural juices. They are then left to ferment, during which time they turn dark brown**((2))."
             },
             {
               "label": "Body 2",
-              "en": "The process continues with the fermented leaves being dried in large ovens at high temperatures to stop the fermentation. Subsequently, the dried tea is passed through a series of sieves, where it is sorted and graded according to leaf size. Finally, it is packed into bags or boxes before being shipped to retailers and supermarkets."
+              "en": "**The process continues with the fermented leaves being dried in large ovens at high temperatures to stop the fermentation**((3)). **Subsequently, the dried tea is passed through a series of sieves, where it is sorted and graded**((4)) according to leaf size. Finally, it is packed into bags or boxes before being shipped **to retailers and supermarkets**((5))."
             }
+          ],
+          "note": "**Vì sao band 7.** Đủ bảy bước, đúng thứ tự. Dừng ở 7 vì liên kết dựa nhiều vào từ chỉ trình tự đặt đầu câu."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagram illustrates the process of producing black tea."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the process comprises seven main stages, beginning with tea leaves being picked by hand and ending with the finished tea being **packed and shipped. It combines manual work with natural changes in the leaves and mechanical processing**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "At the beginning of the process, fresh leaves are picked by hand, usually early in the morning, after which they are spread on racks and left to wither for around 12 hours. **Once softened, they are rolled by machine, a step that breaks their surface and releases their natural juices, and are then left to ferment until they turn dark brown**((2))."
+            },
+            {
+              "label": "Body 2",
+              "en": "**This fermentation is halted by drying the leaves in large ovens at high temperatures**((3)). **The dried tea then passes through a series of sieves, which sort it into grades**((4)) according to leaf size. Finally, it is packed into bags or boxes before being shipped **to supermarkets and other retailers**((5))."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) packed and shipped",
+              "((1)) packed and shipped. It combines manual work with natural changes in the leaves and mechanical processing",
+              "**Task Achievement.** Overview thêm **bản chất** của quy trình, không chỉ số bước và điểm đầu, điểm cuối."
+            ],
+            [
+              "((2)) Once they have softened, the leaves are rolled by machine in order … ferment, during which time they turn dark brown",
+              "((2)) Once softened, they are rolled by machine, a step that breaks their … left to ferment until they turn dark brown",
+              "**Grammar.** Mệnh đề rút gọn (*Once softened*) và cụm đồng vị (*a step that…*) nối hai bước vào một câu mạch lạc."
+            ],
+            [
+              "((3)) The process continues with the fermented leaves being dried in large ovens at high temperatures to stop the fermentation",
+              "((3)) This fermentation is halted by drying the leaves in large ovens at high temperatures",
+              "**Coherence.** Nối bằng danh từ quy chiếu (*This fermentation*) thay vì công thức *The process continues with*."
+            ],
+            [
+              "((4)) Subsequently, the dried tea is passed through a series of sieves, where it is sorted and graded",
+              "((4)) The dried tea then passes through a series of sieves, which sort it into grades",
+              "**Coherence.** *Then* nằm trong câu; bớt một trạng từ đứng đầu câu."
+            ],
+            [
+              "((5)) to retailers and supermarkets",
+              "((5)) to supermarkets and other retailers",
+              "**Lexical.** Siêu thị cũng là *retailers*, nên *other* làm phép liệt kê đúng logic."
+            ]
           ]
         },
         {
@@ -3339,11 +4005,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The diagram shows the life cycle of a butterfly.",
           "figure": {
             "type": "cycle",
@@ -3379,16 +4049,70 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, there are four main stages in the life cycle of a butterfly, from eggs laid on a leaf to a growing caterpillar to an adult butterfly emerging from its pupa."
+              "en": "Overall, there are four main stages in the life cycle of a butterfly, **from eggs laid on a leaf to a growing caterpillar to an adult butterfly emerging from its pupa**((1))."
             },
             {
               "label": "Body 1",
-              "en": "At the beginning of the cycle, an adult female lays her eggs on the underside of a leaf, usually on a plant that the caterpillars can later feed on, and these hatch after around a week. This is followed by the young caterpillars feeding on the leaves, at which point they grow rapidly and shed their skin several times over two to three weeks."
+              "en": "At the beginning of the cycle, an adult female lays her eggs on the underside of a leaf, usually on a plant **that the caterpillars can later feed on, and these hatch**((2)) after around a week. **This is followed by the young caterpillars feeding on the leaves, at which point they grow rapidly and shed their skin several times over two to three weeks**((3))."
             },
             {
               "label": "Body 2",
-              "en": "Once fully grown, each caterpillar attaches itself to a stem and forms a hard pupa, inside which its body is gradually transformed. After about two weeks, an adult butterfly emerges with fully developed wings. Finally, the cycle begins again when the adults mate and the female lays new eggs."
+              "en": "Once fully grown, each caterpillar attaches itself to a stem and forms a hard pupa, inside which its body is gradually transformed. After about two weeks, an adult butterfly emerges with fully developed wings. **Finally, the cycle begins again when the adults mate and the female lays new eggs**((4))."
             }
+          ],
+          "note": "**Vì sao band 7.** Đủ giai đoạn, thì hiện tại đúng. Dừng ở 7 vì overview nói bốn giai đoạn mà chỉ kể ba, và liên kết còn theo công thức."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagram illustrates the life cycle of a butterfly."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, there are four main stages in the life cycle of a butterfly: **egg, caterpillar, pupa and adult. It takes around five to six weeks for an egg to develop into a butterfly**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "At the beginning of the cycle, an adult female lays her eggs on the underside of a leaf, usually on a plant **that will later serve as food for the caterpillars, which hatch**((2)) after around a week. **Over the next two to three weeks, the young caterpillars feed on the leaves and grow rapidly, shedding their skin several times in the process**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "Once fully grown, each caterpillar attaches itself to a stem and forms a hard pupa, inside which its body is gradually transformed. After about two weeks, an adult butterfly emerges with fully developed wings. **After the adults mate, the female lays new eggs, and so the cycle begins again**((4))."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) from eggs laid on a leaf to a growing caterpillar to an adult butterfly emerging from its pupa",
+              "((1)) egg, caterpillar, pupa and adult. It takes around five to six weeks for an egg to develop into a butterfly",
+              "**Task Achievement.** Gọi tên đủ bốn giai đoạn và cộng ra tổng thời gian (1 + 2–3 + 2 tuần)."
+            ],
+            [
+              "((2)) that the caterpillars can later feed on, and these hatch",
+              "((2)) that will later serve as food for the caterpillars, which hatch",
+              "**Coherence.** *These* trong bản 7 chưa rõ chỉ trứng hay sâu; *which* chỉ rõ."
+            ],
+            [
+              "((3)) This is followed by the young caterpillars feeding on the leaves, at … skin several times over two to three weeks",
+              "((3)) Over the next two to three weeks, the young caterpillars feed on … shedding their skin several times in the process",
+              "**Grammar.** Chủ ngữ và động từ thật thay cho *This is followed by… feeding*; V-ing gắn hành động đi kèm."
+            ],
+            [
+              "((4)) Finally, the cycle begins again when the adults mate and the female lays new eggs",
+              "((4)) After the adults mate, the female lays new eggs, and so the cycle begins again",
+              "**Coherence.** Vòng đời không có bước *cuối*, nên bỏ *Finally*; câu kết khép đúng vòng."
+            ]
           ]
         },
         {
@@ -3626,11 +4350,15 @@
         {
           "kind": "part",
           "title": "Bài mẫu",
-          "md": "Bài mẫu dưới đây viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc bài và đối chiếu từng số liệu."
+          "md": "Hai bài mẫu dưới đây (band 7 và band 8) viết cho chính đề ở Bước 1. Đọc lại hình, rồi đọc từng bài và đối chiếu từng số liệu."
+        },
+        {
+          "kind": "text",
+          "md": "Hai bài dưới đây cùng đề, cùng bố cục, cùng ý chính. Chỗ **in đậm có đánh số** là chỗ hai bài khác nhau; bảng sau bài band 8 giải thích từng số (số nào vắng ở một bài nghĩa là bài đó không có ý ấy). Bản band 7 không cài lỗi ngữ pháp, nên khác biệt nằm ở độ sâu, độ chính xác và liên kết. Band là ước lượng theo band descriptor công khai."
         },
         {
           "kind": "essay",
-          "title": "Bài mẫu",
+          "title": "Bài mẫu band 7",
           "prompt": "The diagram shows how a solar water heater works.",
           "figure": {
             "type": "map",
@@ -3771,18 +4499,82 @@
             },
             {
               "label": "Overview",
-              "en": "Overall, the system consists of two main components, a roof-mounted solar panel and a storage tank positioned above it, and it circulates water between them naturally, without the need for a pump."
+              "en": "Overall, the system consists of two main components, **a solar panel and a storage tank, and it uses energy from the sun to provide hot water for the home**((1))."
             },
             {
               "label": "Body 1",
-              "en": "The solar panel is fixed to a sloping roof so that it faces the sun. It is covered with glass, beneath which there is a black metal plate containing a series of copper tubes. The insulated storage tank sits higher up, near the top of the roof, and is fitted with a backup electric heater. Two pipes link the tank to the panel, one running from the bottom of the tank to the lower end of the panel and the other from the upper end of the panel back into the tank."
+              "en": "The solar panel is fixed to a sloping roof so that it faces the sun. It is covered with glass, **and there is a black metal plate with copper tubes under the glass**((2)). The insulated storage tank sits higher up, near the top of the roof, and is fitted with a backup electric heater. Two pipes link the tank to the panel."
             },
             {
               "label": "Body 2",
-              "en": "Turning to how the heater works, cold water from the mains supply first enters the tank and flows down into the lower end of the panel. Sunlight then passes through the glass and warms the black plate, which in turn heats the water inside the tubes. As the water warms up, it becomes lighter and rises through the upper pipe into the tank, while cooler water sinks back down to the panel to be heated. This cycle continues for as long as the sun is shining, and hot water can be drawn from the top of the tank to the taps whenever it is needed. On cloudy days, the backup heater is used instead."
+              "en": "**First, cold water from the mains supply enters**((4)) the tank and flows down into the lower end of the panel. Sunlight then passes through the glass and warms the black plate, **and then the plate heats**((5)) the water inside the tubes. **After that, the hot water goes up through the upper pipe into the tank, and the cooler water goes down to the panel again**((6)). This cycle continues for as long as the sun is shining, and hot water can be drawn from the top of the tank to the taps whenever it is needed. On cloudy days, the backup heater is used instead."
             }
           ],
-          "note": "**Vì sao đạt band cao.** (1) Overview nêu hai bộ phận chính và đặc điểm vận hành nổi bật nhất (nước tự tuần hoàn, không cần bơm). (2) Đúng bố cục của dạng: Body 1 tả **cấu tạo** theo vị trí (*fixed to a sloping roof*, *sits higher up*, *beneath which*), Body 2 tả **vận hành** theo trình tự. (3) Câu mở Body 2 dùng khung *Turning to how the heater works*. (4) Liên kết bằng quan hệ nhân quả thay vì từ nối máy móc: *which in turn heats*, *As the water warms up, it becomes lighter and rises*. (5) Chỉ tả những gì sơ đồ thể hiện; *lighter* và *sinks* là cách diễn đạt hình mũi tên trên sơ đồ, không thêm kiến thức ngoài."
+          "note": "**Vì sao band 7.** Hiểu đúng sơ đồ, tách cấu tạo và vận hành. Dừng ở 7 vì thiếu quan hệ vị trí và nhân quả ở vài chỗ."
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu band 8",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The diagram illustrates the structure of a solar water heater and how it uses sunlight to heat water for a home."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the system consists of two main components, **a roof-mounted solar panel and a storage tank positioned above it, and it circulates water between them naturally, without the need for a pump**((1))."
+            },
+            {
+              "label": "Body 1",
+              "en": "The solar panel is fixed to a sloping roof so that it faces the sun. It is covered with glass, **beneath which there is a black metal plate containing a series of copper tubes**((2)). The insulated storage tank sits higher up, near the top of the roof, and is fitted with a backup electric heater. Two pipes link the tank to the panel, **one running from the bottom of the tank to the lower end of the panel and the other from the upper end of the panel back into the tank**((3))."
+            },
+            {
+              "label": "Body 2",
+              "en": "**Turning to how the heater works, cold water from the mains supply first enters**((4)) the tank and flows down into the lower end of the panel. Sunlight then passes through the glass and warms the black plate, **which in turn heats**((5)) the water inside the tubes. **As the water warms up, it becomes lighter and rises through the upper pipe into the tank, while cooler water sinks back down to the panel to be heated**((6)). This cycle continues for as long as the sun is shining, and hot water can be drawn from the top of the tank to the taps whenever it is needed. On cloudy days, the backup heater is used instead."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) Overview nêu hai bộ phận chính và đặc điểm vận hành nổi bật nhất (nước tự tuần hoàn, không cần bơm). (2) Đúng bố cục của dạng: Body 1 tả **cấu tạo** theo vị trí (*fixed to a sloping roof*, *sits higher up*, *beneath which*), Body 2 tả **vận hành** theo trình tự. (3) Câu mở Body 2 dùng khung *Turning to how the heater works*. (4) Liên kết bằng quan hệ nhân quả thay vì từ nối máy móc: *which in turn heats*, *As the water warms up, it becomes lighter and rises*. (5) Chỉ tả những gì sơ đồ thể hiện; *lighter* và *sinks* là cách diễn đạt hình mũi tên trên sơ đồ, không thêm kiến thức ngoài."
+        },
+        {
+          "kind": "table",
+          "title": "Vì sao hai bản khác band",
+          "columns": [
+            "Band 7",
+            "Band 8",
+            "Vì sao điểm khác nhau"
+          ],
+          "rows": [
+            [
+              "((1)) a solar panel and a storage tank, and it uses energy from the sun to provide hot water for the home",
+              "((1)) a roof-mounted solar panel and a storage tank positioned above it, and it circulates water between them naturally, without the need for a pump",
+              "**Task Achievement.** Bản 8 nêu đặc điểm vận hành nổi bật (tự tuần hoàn); bản 7 lặp lại ý của mở bài."
+            ],
+            [
+              "((2)) and there is a black metal plate with copper tubes under the glass",
+              "((2)) beneath which there is a black metal plate containing a series of copper tubes",
+              "**Grammar.** *Beneath which* và *containing* gắn các bộ phận với nhau trong một cấu trúc."
+            ],
+            [
+              "((3)) *không có*",
+              "((3)) one running from the bottom of the tank to the lower end … end of the panel back into the tank",
+              "**Task Achievement.** Đường đi của hai ống là chi tiết cần có để hiểu phần vận hành."
+            ],
+            [
+              "((4)) First, cold water from the mains supply enters",
+              "((4)) Turning to how the heater works, cold water from the mains supply first enters",
+              "**Coherence.** Câu chuyển báo rõ bài sang phần vận hành."
+            ],
+            [
+              "((5)) and then the plate heats",
+              "((5)) which in turn heats",
+              "**Coherence.** *Which in turn* thể hiện chuỗi nhân quả."
+            ],
+            [
+              "((6)) After that, the hot water goes up through the upper pipe into the tank, and the cooler water goes down to the panel again",
+              "((6)) As the water warms up, it becomes lighter and rises through the … back down to the panel to be heated",
+              "**Lexical và Grammar.** Bản 8 giải thích **vì sao** nước đi lên; *rises*, *sinks* chính xác hơn *goes up*, *goes down*."
+            ]
+          ]
         },
         {
           "kind": "part",

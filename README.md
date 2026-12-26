@@ -67,6 +67,8 @@ Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi
 
 Khối `essay` không có `paragraphs` (mảng rỗng) chỉ hiện đề bài và hình: dùng cho bước "Đề mẫu" ở đầu trang.
 
+Bài mẫu IELTS luôn đi theo bộ ba khối liền nhau: `essay` band 7 → `essay` band 8 → `table` *Vì sao hai bản khác band*. Hai bài giữ cùng bố cục và ý; chỗ khác nhau viết `**in đậm**((n))`, với `n` khớp số trong bảng. Đề và hình chỉ đặt ở bài band 7. `anatomy` (nếu có) giảng bản band 8.
+
 Trang dạng đề đi theo một mạch cố định bằng các khối `part`: **Đề mẫu → Hướng tư duy → từng dạng con → Dàn ý và bài mẫu → Mẫu câu → Lỗi thường gặp và tự kiểm tra**.
 
 Markdown bổ sung: `==chữ==` tô sáng (trong `compare`: gạch sóng đỏ ở bản chưa tốt, nền xanh ở bản tốt), `((1))` chèn số tròn để khớp với `notes`.
