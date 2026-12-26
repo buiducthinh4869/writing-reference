@@ -2001,18 +2001,60 @@
           "md": "Ngược với bảng dày: chỉ 1–2 đối tượng và vài mốc thời gian."
         },
         {
+          "kind": "essay",
+          "title": "Đề mẫu",
+          "prompt": "The line graph shows the number of cars and bicycles sold in a city between 2000 and 2020.",
+          "figure": {
+            "type": "line",
+            "title": "Cars and bicycles sold in a city, 2000–2020",
+            "yLabel": "thousands",
+            "yMax": 40,
+            "ticks": 4,
+            "x": [
+              "2000",
+              "2004",
+              "2008",
+              "2012",
+              "2016",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "Cars",
+                "values": [
+                  20,
+                  26,
+                  30,
+                  24,
+                  18,
+                  14
+                ]
+              },
+              {
+                "name": "Bicycles",
+                "values": [
+                  8,
+                  10,
+                  14,
+                  24,
+                  34,
+                  40
+                ]
+              }
+            ]
+          },
+          "data": "Đơn vị: nghìn chiếc. Cars: 20 → 26 → đỉnh 30 (2008) → 24 → 18 → 14. Bicycles: 8 → 10 → 14 → 24 → 34 → 40. Hai đường cắt nhau năm 2012, cùng ở mức 24.",
+          "paragraphs": []
+        },
+        {
           "kind": "prompts",
           "items": [
-            {
-              "type": "Line graph 2 đường",
-              "q": "The graph shows the number of cars and bicycles sold in a city between 2000 and 2020.",
-              "note": "Hai đường cắt nhau năm 2012: chi tiết đắt giá nhất của bài."
-            },
             {
               "type": "Bar chart 1 đối tượng",
               "q": "The chart shows the average price of a cup of coffee in a café from 1990 to 2020."
             }
-          ]
+          ],
+          "title": "Dạng khác cũng hay gặp"
         },
         {
           "kind": "part",
@@ -2040,6 +2082,139 @@
             "Chỉ ra các **điểm giao nhau** và đối tượng nào cao hơn trong từng giai đoạn.",
             "Chia thân bài **theo giai đoạn thời gian** thay vì theo đối tượng."
           ]
+        },
+        {
+          "kind": "part",
+          "title": "Bài mẫu",
+          "md": "Bài mẫu band 8 dưới đây viết cho chính đề ở Bước 1. Đi qua từng câu trước, rồi đọc liền cả bài và đối chiếu từng số liệu với hình. Để ý mỗi thân bài là một **giai đoạn**: ô tô dẫn trước (đến 2008), rồi xe đạp đuổi kịp và vượt lên (sau 2008)."
+        },
+        {
+          "kind": "anatomy",
+          "title": "Giải phẫu bài mẫu",
+          "parts": [
+            {
+              "role": "Mở bài",
+              "text": "The line graph compares sales of cars and bicycles in a city over a twenty-year period from 2000 to 2020.",
+              "note": "Đổi *shows the number of … sold* thành *compares sales of …*. Đề có đúng hai đối tượng nên *compares* báo trước rằng cả bài là một phép so sánh."
+            },
+            {
+              "role": "Overview",
+              "text": "Overall, the two markets followed very different paths: bicycle sales rose throughout the period, whereas car sales grew at first but ended below their initial level.",
+              "note": "Tả **hình dạng** của cả hai đường: một đường tăng suốt, một đường tăng rồi giảm. Không có số liệu.",
+              "br": true
+            },
+            {
+              "role": "Overview",
+              "text": "As a result, bicycles replaced cars as the more popular purchase in the second half of the period.",
+              "note": "Câu thứ hai nêu điểm đắt giá nhất: **đổi ngôi**. Biểu đồ ít số liệu vẫn có overview hai câu nếu bạn nói cả xu hướng lẫn thứ hạng. *As a result* ở đây chỉ là hệ quả của số liệu, không phải đoán nguyên nhân."
+            },
+            {
+              "role": "Giai đoạn 1: 2000–2008",
+              "text": "In 2000, 20,000 cars were sold in the city, two and a half times the figure for bicycles (8,000).",
+              "note": "Body 1 là giai đoạn **ô tô còn dẫn trước và khoảng cách nới rộng**. Mở bằng điểm đầu của cả hai đường trong một câu, kèm phép so sánh (20 ÷ 8 = 2,5) thay vì chỉ đọc hai con số.",
+              "br": true
+            },
+            {
+              "role": "Giai đoạn 1: 2000–2008",
+              "text": "Car sales then climbed to a peak of 30,000 in 2008.",
+              "note": "Câu ngắn cho một ý: đỉnh. Dùng *a peak of*, không dùng *a peak at*."
+            },
+            {
+              "role": "Giai đoạn 1: 2000–2008",
+              "text": "Although bicycle sales also grew over these eight years, they did so more slowly, reaching only 14,000.",
+              "note": "So sánh **tốc độ**: xe đạp tăng 6.000, ô tô tăng 10.000. *They did so* thay cho động từ *grew* để tránh lặp."
+            },
+            {
+              "role": "Khoảng cách",
+              "text": "Car sales therefore remained the higher of the two, and the gap widened from 12,000 to 16,000 units.",
+              "note": "Mẹo để bài không mỏng: tính **khoảng cách** giữa hai đường (20 − 8 = 12; 30 − 14 = 16). Đây là phân tích từ chính số liệu trong hình, không thêm ý ngoài."
+            },
+            {
+              "role": "Giai đoạn 2: 2008–2020",
+              "text": "The gap closed rapidly after 2008.",
+              "note": "Câu chủ đề ngắn báo sang giai đoạn mới. Ranh giới đặt ở 2008, lúc ô tô đạt đỉnh, để điểm giao nhau 2012 nằm trọn trong một đoạn cùng với phần dẫn tới nó. *The gap* nhắc lại đúng chữ cuối Body 1, nên hai đoạn nối nhau mà không cần từ nối như *Moreover*.",
+              "br": true
+            },
+            {
+              "role": "Giai đoạn 2: 2008–2020",
+              "text": "Over the following four years, car sales fell to 24,000 while bicycle sales jumped by 10,000, and the two lines crossed in 2012, when both stood at 24,000.",
+              "note": "Chi tiết đắt giá nhất của biểu đồ: **điểm giao nhau**, có cả năm và mức. Đây là khung *The two lines crossed in…, when both stood at…* ở phần Mẫu câu."
+            },
+            {
+              "role": "Giai đoạn 2: 2008–2020",
+              "text": "Bicycle sales rose by a further 10,000 by 2016, before growing more slowly to 40,000 in 2020.",
+              "note": "Lại tả tốc độ: tăng đều 10.000, rồi chậm lại (chỉ thêm 6.000). *a further* cho biết mức tăng bằng lần trước."
+            },
+            {
+              "role": "Khoảng cách",
+              "text": "Car sales, by contrast, continued to decline and ended the period at just 14,000, less than half their peak and roughly a third of the figure for bicycles.",
+              "note": "Kết bằng hai phép so sánh cho một con số: với **chính nó** lúc đỉnh (14/30 ≈ 47%) và với **đối tượng kia** (14/40 = 35%). *By contrast* đặt giữa câu tự nhiên hơn đầu câu."
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "title": "Bài mẫu",
+          "prompt": "The line graph shows the number of cars and bicycles sold in a city between 2000 and 2020.",
+          "figure": {
+            "type": "line",
+            "title": "Cars and bicycles sold in a city, 2000–2020",
+            "yLabel": "thousands",
+            "yMax": 40,
+            "ticks": 4,
+            "x": [
+              "2000",
+              "2004",
+              "2008",
+              "2012",
+              "2016",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "Cars",
+                "values": [
+                  20,
+                  26,
+                  30,
+                  24,
+                  18,
+                  14
+                ]
+              },
+              {
+                "name": "Bicycles",
+                "values": [
+                  8,
+                  10,
+                  14,
+                  24,
+                  34,
+                  40
+                ]
+              }
+            ]
+          },
+          "data": "Đơn vị: nghìn chiếc. Cars: 20 → 26 → đỉnh 30 (2008) → 24 → 18 → 14. Bicycles: 8 → 10 → 14 → 24 → 34 → 40. Hai đường cắt nhau năm 2012, cùng ở mức 24.",
+          "paragraphs": [
+            {
+              "label": "Introduction",
+              "en": "The line graph compares sales of cars and bicycles in a city over a twenty-year period from 2000 to 2020."
+            },
+            {
+              "label": "Overview",
+              "en": "Overall, the two markets followed very different paths: bicycle sales rose throughout the period, whereas car sales grew at first but ended below their initial level. As a result, bicycles replaced cars as the more popular purchase in the second half of the period."
+            },
+            {
+              "label": "Body 1",
+              "en": "In 2000, 20,000 cars were sold in the city, two and a half times the figure for bicycles (8,000). Car sales then climbed to a peak of 30,000 in 2008. Although bicycle sales also grew over these eight years, they did so more slowly, reaching only 14,000. Car sales therefore remained the higher of the two, and the gap widened from 12,000 to 16,000 units."
+            },
+            {
+              "label": "Body 2",
+              "en": "The gap closed rapidly after 2008. Over the following four years, car sales fell to 24,000 while bicycle sales jumped by 10,000, and the two lines crossed in 2012, when both stood at 24,000. Bicycle sales rose by a further 10,000 by 2016, before growing more slowly to 40,000 in 2020. Car sales, by contrast, continued to decline and ended the period at just 14,000, less than half their peak and roughly a third of the figure for bicycles."
+            }
+          ],
+          "note": "**Vì sao nhắm band 8.** (1) **Task Achievement**: overview nêu cả xu hướng lẫn sự đổi ngôi, không có số; thân bài có đủ điểm đầu, đỉnh, điểm giao nhau và điểm cuối. (2) **Coherence**: hai thân bài chia **theo giai đoạn**: khoảng cách nới rộng (đến 2008), rồi xe đạp đuổi kịp và vượt (sau 2008), nên đoạn nào cũng so sánh cả hai đối tượng. (3) **Lexical**: đa dạng cách nói mà vẫn khớp độ lớn: *two and a half times*, *the gap widened*, *a further 10,000*, *less than half their peak*. (4) **Grammar**: xen câu ngắn với *whereas*, *although*, *when both stood at*, *before growing*. **Bài đủ dài nhờ đâu?** Chỉ có 12 số liệu, phần còn lại là ba thứ tính từ chính chúng: **khoảng cách**, **tốc độ** và **số lần**. Bài không đoán vì sao người dân chuyển sang xe đạp, vì biểu đồ không nói."
         },
         {
           "kind": "part",
