@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 0 712 798" width="712" height="798" role="img" aria-label="A traditional and a modern fishing boat">
+<title>A traditional and a modern fishing boat</title><desc>Side and front views. Traditional: wooden hull, 8 m long, 2 m wide, one mast, triangular sail, two oars. Modern: steel hull, 20 m long, 6 m wide, propeller and crane at the stern, cabin with radar.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111;font-size:17px}
+.b{font-weight:700}.m{text-anchor:middle}.e{text-anchor:end}.s{font-size:15.5px}
+.l{fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#111;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.w{fill:#fff;stroke:#111;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.g{fill:#dcdcdc;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.d{fill:#8a8a8a;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.k{fill:#333;stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+.a{fill:none;stroke:#111;stroke-width:3;marker-end:url(#a)}
+.ld{fill:none;stroke:#111;stroke-width:1.1}
+.dm{fill:none;stroke:#111;stroke-width:1.4;marker-start:url(#x);marker-end:url(#x)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+<marker id="x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#111" stroke-width="1.4"/></marker></defs>
+<rect x="-12" width="712" height="798" fill="#fff"/>
+<text x="20" y="28" class="b">Traditional fishing boat</text>
+<text x="200" y="54" class="m s">Side view</text>
+<text x="560" y="54" class="m s">Front view</text>
+<rect class="g" x="196" y="74" width="7" height="170" rx="0"/>
+<path class="w" d="M207 82L300 222H207z"/>
+<path class="t" d="M207 128L238 128M207 170L265 170"/>
+<path class="w" d="M76 232Q200 262 326 226Q312 292 262 298H142Q92 292 76 232z"/>
+<path class="t" d="M82 250Q200 278 320 246M90 266Q200 290 312 262M104 282Q200 300 298 278"/>
+<path class="l" d="M176 238L120 316"/>
+<path class="l" style="stroke-width:5" d="M176 238L120 316"/>
+<path class="w" d="M124 308L104 338Q100 346 108 344L132 314z"/>
+<path class="l" style="stroke-width:5" d="M232 238L176 316"/>
+<path class="w" d="M180 308L160 338Q156 346 164 344L188 314z"/>
+<path class="t" d="M20 276q5 -7 10 0t10 0q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<path class="t" d="M322 276q5 -7 10 0t10 0q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<text x="150" y="112" class="e s">Mast</text>
+<path class="ld" d="M154 108L194 116"/>
+<text x="312" y="124" class="s">Triangular sail</text>
+<path class="ld" d="M308 122L256 150"/>
+<text x="330" y="214" class="s">Wooden hull</text>
+<path class="ld" d="M352 220L300 256"/>
+<text x="34" y="322" class="m s">Two oars</text>
+<path class="ld" d="M68 317L118 318"/>
+<path class="dm" d="M76 362H326"/>
+<path class="t" stroke-dasharray="3 4" d="M76 240V370M326 234V370"/>
+<text x="200" y="382" class="m b">8 m</text>
+<rect class="g" x="557" y="74" width="7" height="160" rx="0"/>
+<path class="w" d="M526 232H596C596 272 584 298 561 298C538 298 526 272 526 232z"/>
+<path class="t" d="M530 250Q561 264 592 250M536 268Q561 280 586 268"/>
+<path class="l" style="stroke-width:5" d="M530 230L474 292"/>
+<path class="w" d="M480 284L456 306Q452 316 462 314L486 292z"/>
+<path class="l" style="stroke-width:5" d="M592 230L648 292"/>
+<path class="w" d="M642 284L666 306Q670 316 660 314L636 292z"/>
+<path class="t" d="M436 276q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<path class="t" d="M646 276q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<path class="t" d="M496 276q5 -7 10 0t10 0"/>
+<path class="t" d="M598 276q5 -7 10 0t10 0"/>
+<path class="dm" d="M526 362H596"/>
+<path class="t" stroke-dasharray="3 4" d="M526 240V370M596 240V370"/>
+<text x="561" y="382" class="m b">2 m</text>
+<path class="t" d="M10 402H690"/>
+<text x="20" y="430" class="b">Modern fishing boat</text>
+<text x="200" y="456" class="m s">Side view</text>
+<text x="560" y="456" class="m s">Front view</text>
+<path class="g" d="M34 612H402L366 690H44z"/>
+<path class="t" d="M34 630H394"/>
+<rect class="w" x="252" y="548" width="96" height="64" rx="0"/>
+<path class="g" d="M246 548H354V540H246z"/>
+<rect class="w" x="262" y="560" width="22" height="20" rx="0"/>
+<rect class="w" x="291" y="560" width="22" height="20" rx="0"/>
+<rect class="w" x="320" y="560" width="20" height="20" rx="0"/>
+<rect class="g" x="296" y="506" width="5" height="34" rx="0"/>
+<rect class="d" x="278" y="498" width="42" height="9" rx="2"/>
+<rect class="d" x="74" y="520" width="12" height="92" rx="0"/>
+<path class="d" d="M80 526L24 500L22 508L74 540z"/>
+<path class="t" d="M24 506V572"/>
+<path class="l" d="M24 572q8 6 0 12q-7 0 -6 -6"/>
+<rect class="g" x="64" y="598" width="32" height="14" rx="0"/>
+<path class="l" d="M46 670H30"/>
+<ellipse class="w" cx="27" cy="660" rx="5" ry="12"/>
+<ellipse class="w" cx="27" cy="681" rx="5" ry="12"/>
+<path class="t" d="M348 612V598H398V612M364 598V612M381 598V612"/>
+<path class="t" d="M386 660q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<path class="t" d="M0 640q5 -7 10 0t10 0"/>
+<text x="120" y="520" class="s">Crane</text>
+<path class="ld" d="M118 516L90 528"/>
+<text x="332" y="492" class="s">Radar</text>
+<path class="ld" d="M330 490L318 498"/>
+<text x="366" y="560" class="s">Cabin</text>
+<path class="ld" d="M364 556L346 570"/>
+<text x="214" y="664" class="m">Steel hull</text>
+<text x="36" y="718" class="m s">Propeller</text>
+<path class="ld" d="M40 704L28 694"/>
+<path class="dm" d="M34 744H402"/>
+<path class="t" stroke-dasharray="3 4" d="M34 726V752M402 616V752"/>
+<text x="214" y="764" class="m b">20 m</text>
+<path class="g" d="M471 612H651L640 690H482z"/>
+<path class="t" d="M474 630H648"/>
+<rect class="w" x="505" y="548" width="112" height="64" rx="0"/>
+<path class="g" d="M499 548H623V540H499z"/>
+<rect class="w" x="515" y="560" width="42" height="28" rx="0"/>
+<rect class="w" x="565" y="560" width="42" height="28" rx="0"/>
+<rect class="g" x="558" y="506" width="5" height="34" rx="0"/>
+<rect class="d" x="540" y="498" width="42" height="9" rx="2"/>
+<path class="t" d="M444 660q5 -7 10 0t10 0"/>
+<path class="t" d="M646 660q5 -7 10 0t10 0q5 -7 10 0t10 0"/>
+<text x="594" y="506" class="s">Radar</text>
+<path class="ld" d="M592 502H584"/>
+<text x="634" y="556" class="s">Cabin</text>
+<path class="ld" d="M632 556L617 566"/>
+<text x="561" y="664" class="m">Steel hull</text>
+<path class="dm" d="M471 744H651"/>
+<path class="t" stroke-dasharray="3 4" d="M471 616V752M651 616V752"/>
+<text x="561" y="764" class="m b">6 m</text>
+<text x="684" y="786" class="e s">(not drawn to the same scale)</text>
+
+</svg>

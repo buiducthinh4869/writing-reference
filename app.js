@@ -371,6 +371,12 @@
     }).join('') + '</div>';
   };
 
+  // Tranh minh hoạ kiểu đề thi: file SVG trong img/, bấm để xem cỡ lớn.
+  FIG.image = function (f) {
+    return figTitle(f) + '<a class="fig-image" href="' + esc(f.src) + '" target="_blank" rel="noopener" title="Xem cỡ lớn">' +
+      '<img src="' + esc(f.src) + '" alt="' + esc(f.alt || f.title || '') + '"></a>';
+  };
+
   function figureHtml(f) {
     if (!f || !FIG[f.type]) { warn('figure: loại lạ ' + (f && f.type)); return ''; }
     return FIG[f.type](f);
@@ -413,6 +419,11 @@
 
   R.links = function (b) {
     return '<div class="links">' + arr(b.items, 'links.items').map(function (it) {
+      if (/^https:\/\//.test(it.url || '')) {
+        return '<a class="link-card" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
+          (it.source ? '<span class="link-sec">' + esc(it.source) + '</span>' : '') +
+          '<span class="link-label">' + md(it.label) + '</span><span class="link-arrow" aria-hidden="true">↗</span></a>';
+      }
       var sec = state.data[it.section], page = null;
       if (sec) page = findPage(sec, it.page);
       if (!page) warn('Liên kết hỏng: ' + it.section + '/' + it.page);

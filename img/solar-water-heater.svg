@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 0 772 652" width="772" height="652" role="img" aria-label="Solar water heater">
+<title>Solar water heater</title><desc>A solar panel on a sloping roof is linked by two pipes to an insulated storage tank above it. Cold mains water enters the tank, cooler water sinks to the lower end of the panel, hot water rises from its upper end to the tank and is drawn off to the taps. A backup electric heater is in the tank.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111;font-size:17px}
+.b{font-weight:700}.m{text-anchor:middle}.e{text-anchor:end}.s{font-size:15.5px}
+.l{fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#111;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.w{fill:#fff;stroke:#111;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.g{fill:#dcdcdc;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.d{fill:#8a8a8a;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.k{fill:#333;stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+.a{fill:none;stroke:#111;stroke-width:3;marker-end:url(#a)}
+.ld{fill:none;stroke:#111;stroke-width:1.1}
+.dm{fill:none;stroke:#111;stroke-width:1.4;marker-start:url(#x);marker-end:url(#x)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+<marker id="x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#111" stroke-width="1.4"/></marker></defs>
+<rect x="-12" width="772" height="652" fill="#fff"/>
+<path class="w" d="M96 420V348L330 170H610V420z"/>
+<path class="l" d="M60 376L330 170H632"/>
+<path class="t" d="M60 376L66 384L333 180H632V170"/>
+<path class="l" d="M40 420H740"/>
+<circle class="w" cx="70" cy="70" r="27"/>
+<path class="l" d="M104.0 70.0L116.0 70.0"/>
+<path class="l" d="M99.4 87.0L109.8 93.0"/>
+<path class="l" d="M87.0 99.4L93.0 109.8"/>
+<path class="l" d="M70.0 104.0L70.0 116.0"/>
+<path class="l" d="M53.0 99.4L47.0 109.8"/>
+<path class="l" d="M40.6 87.0L30.2 93.0"/>
+<path class="l" d="M36.0 70.0L24.0 70.0"/>
+<path class="l" d="M40.6 53.0L30.2 47.0"/>
+<path class="l" d="M53.0 40.6L47.0 30.2"/>
+<path class="l" d="M70.0 36.0L70.0 24.0"/>
+<path class="l" d="M87.0 40.6L93.0 30.2"/>
+<path class="l" d="M99.4 53.0L109.8 47.0"/>
+<text x="70" y="140" class="m b">Sun</text>
+<path class="a" stroke-dasharray="8 6" d="M112 92L176 218"/>
+<path class="a" stroke-dasharray="8 6" d="M124 80L216 188"/>
+<path class="a" stroke-dasharray="8 6" d="M130 64L254 158"/>
+<g transform="translate(108 340) rotate(-37.3)">
+<rect class="k" x="0" y="-22" width="200" height="18" rx="0"/>
+<rect class="w" x="0" y="-30" width="200" height="7" rx="0"/>
+<circle class="w" cx="14" cy="-13" r="4"/>
+<circle class="w" cx="33" cy="-13" r="4"/>
+<circle class="w" cx="52" cy="-13" r="4"/>
+<circle class="w" cx="71" cy="-13" r="4"/>
+<circle class="w" cx="90" cy="-13" r="4"/>
+<circle class="w" cx="109" cy="-13" r="4"/>
+<circle class="w" cx="128" cy="-13" r="4"/>
+<circle class="w" cx="147" cy="-13" r="4"/>
+<circle class="w" cx="166" cy="-13" r="4"/>
+<circle class="w" cx="185" cy="-13" r="4"/>
+</g>
+<path class="l" d="M372 170V150M462 170V150"/>
+<rect class="g" x="340" y="70" width="152" height="82" rx="16"/>
+<rect class="w" x="350" y="80" width="132" height="62" rx="10"/>
+<path class="l" d="M482 122H440q-6 -9 -12 0t-12 0t-12 0t-12 0"/>
+<path d="M259 208L286 188V100H352" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/><path d="M259 208L286 188V100H352" fill="none" stroke="#777" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M360 141V222L132 396L98 352L108 343" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/><path d="M360 141V222L132 396L98 352L108 343" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M484 92H548V330H520" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/><path d="M484 92H548V330H520" fill="none" stroke="#777" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M740 392H656V134H484" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/><path d="M740 392H656V134H484" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/>
+<path class="d" d="M524 320H506Q496 320 496 334V342H506V334H524z"/>
+<path class="l" d="M510 320V310M502 310H518"/>
+<path class="w" d="M482 366H530L522 386H490z"/>
+<path class="t" d="M501 346V362"/>
+<path class="a" d="M312 88H334"/>
+<path class="a" d="M326 262L288 291"/>
+<path class="a" d="M564 200V240"/>
+<path class="a" d="M674 300V256"/>
+<text x="416" y="30" class="m b">Insulated storage tank</text>
+<path class="ld" d="M416 36V68"/>
+<text x="508" y="58" class="s">Backup electric heater</text>
+<path class="ld" d="M520 63L446 117"/>
+<text x="206" y="56" class="s b">Hot water</text>
+<text x="206" y="74" class="s">rises</text>
+<path class="ld" d="M246 78L282 116"/>
+<text x="362" y="268" class="s b">Cooler water</text>
+<text x="362" y="286" class="s">sinks</text>
+<path class="ld" d="M358 262L338 246"/>
+<text x="674" y="164" class="s b">Cold</text>
+<text x="674" y="182" class="s b">water</text>
+<text x="674" y="200" class="s">from the</text>
+<text x="674" y="218" class="s">mains</text>
+<text x="462" y="232" class="s b">Hot water</text>
+<text x="462" y="250" class="s">to taps</text>
+<text x="28" y="268" class="b">Solar panel</text>
+<path class="ld" d="M112 272L140 296"/>
+<path class="t" d="M20 456H740V640H20z"/>
+<text x="36" y="482" class="b">Cross-section of the solar panel</text>
+<rect class="w" x="60" y="508" width="330" height="12" rx="0"/>
+<path class="l" d="M60 520V588H390V520"/>
+<path class="k" d="M66 550H384V560H66z"/>
+<circle class="w" cx="100" cy="572" r="11"/>
+<circle class="g" cx="100" cy="572" r="7"/>
+<circle class="w" cx="150" cy="572" r="11"/>
+<circle class="g" cx="150" cy="572" r="7"/>
+<circle class="w" cx="200" cy="572" r="11"/>
+<circle class="g" cx="200" cy="572" r="7"/>
+<circle class="w" cx="250" cy="572" r="11"/>
+<circle class="g" cx="250" cy="572" r="7"/>
+<circle class="w" cx="300" cy="572" r="11"/>
+<circle class="g" cx="300" cy="572" r="7"/>
+<circle class="w" cx="350" cy="572" r="11"/>
+<circle class="g" cx="350" cy="572" r="7"/>
+<path class="a" stroke-dasharray="6 5" style="stroke-width:1.6" d="M98 492L114 540"/>
+<path class="a" stroke-dasharray="6 5" style="stroke-width:1.6" d="M158 492L174 540"/>
+<path class="a" stroke-dasharray="6 5" style="stroke-width:1.6" d="M218 492L234 540"/>
+<path class="a" stroke-dasharray="6 5" style="stroke-width:1.6" d="M278 492L294 540"/>
+<path class="a" stroke-dasharray="6 5" style="stroke-width:1.6" d="M338 492L354 540"/>
+<path class="ld" d="M392 514H440"/>
+<text x="446" y="520" class="s">Glass cover</text>
+<path class="ld" d="M386 555H440"/>
+<text x="446" y="560" class="s">Black metal plate</text>
+<path class="ld" d="M362 572L440 594"/>
+<text x="446" y="600" class="s">Copper tubes containing water</text>
+<text x="225" y="618" class="m s">sunlight heats the plate, which heats the water</text>
+
+</svg>

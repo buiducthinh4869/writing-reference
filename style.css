@@ -381,6 +381,9 @@ h2 > .num { font-size: .82em; }
 }
 .essay-figure { margin: 0; padding: 14px 16px; border-bottom: 1px solid var(--border); }
 .fig-svg { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; font-family: var(--font); }
+.fig-image { display: block; max-width: 640px; margin: 0 auto; padding: 8px; background: #fff; border: 1px solid var(--border-strong); border-radius: 4px; }
+.fig-image img { display: block; width: 100%; height: auto; }
+@media screen and (max-width: 600px) { .fig-image { overflow-x: auto; } .fig-image img { width: 560px; max-width: none; } }
 .fig-title { font-size: 13.5px; font-weight: 600; text-align: center; margin-bottom: 6px; }
 .fig-svg .grid { stroke: var(--border); stroke-width: 1; }
 .fig-svg .tick { fill: var(--muted); font-size: 11.5px; }

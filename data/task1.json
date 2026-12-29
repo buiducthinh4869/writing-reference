@@ -3995,42 +3995,30 @@
           "kind": "essay",
           "prompt": "The diagram shows how black tea is produced.",
           "figure": {
-            "type": "process",
+            "type": "image",
+            "src": "img/tea-production.svg",
             "title": "Black tea production",
-            "steps": [
-              {
-                "label": "Picking",
-                "sub": "by hand, early morning"
-              },
-              {
-                "label": "Withering",
-                "sub": "on racks, about 12 hours"
-              },
-              {
-                "label": "Rolling",
-                "sub": "by machine, juices released"
-              },
-              {
-                "label": "Fermenting",
-                "sub": "leaves turn dark brown"
-              },
-              {
-                "label": "Drying",
-                "sub": "ovens, high temperature"
-              },
-              {
-                "label": "Sieving and grading",
-                "sub": "by leaf size"
-              },
-              {
-                "label": "Packing and shipping",
-                "sub": "bags or boxes, to retailers"
-              }
-            ]
+            "alt": "Seven stages: picking by hand, withering on racks for about 12 hours, rolling by machine, fermenting until dark brown, drying in ovens, sieving and grading by leaf size, packing and shipping to retailers and supermarkets."
           },
           "data": "Hái lá bằng tay vào sáng sớm → làm héo trên giàn khoảng 12 giờ → vò bằng máy → lên men → sấy trong lò nhiệt độ cao → sàng và phân loại theo kích cỡ lá → đóng gói và vận chuyển.",
           "paragraphs": [],
           "title": "Đề mẫu"
+        },
+        {
+          "kind": "links",
+          "title": "Hình trong đề mẫu chính thức (mở trang ngoài)",
+          "items": [
+            {
+              "label": "Sản xuất gạch (Sample Task 1C, PDF)",
+              "source": "British Council",
+              "url": "https://takeielts.britishcouncil.org/sites/default/files/%5Bdownloads%5D/ielts-academic-writing-sample-tasks-2023.pdf"
+            },
+            {
+              "label": "Cà phê sấy lạnh; xi măng và bê tông",
+              "source": "IDP",
+              "url": "https://ielts.idp.com/prepare/article-process-diagrams"
+            }
+          ]
         },
         {
           "kind": "part",
@@ -4085,38 +4073,10 @@
           "title": "Bài mẫu band 7",
           "prompt": "The diagram shows how black tea is produced.",
           "figure": {
-            "type": "process",
+            "type": "image",
+            "src": "img/tea-production.svg",
             "title": "Black tea production",
-            "steps": [
-              {
-                "label": "Picking",
-                "sub": "by hand, early morning"
-              },
-              {
-                "label": "Withering",
-                "sub": "on racks, about 12 hours"
-              },
-              {
-                "label": "Rolling",
-                "sub": "by machine, juices released"
-              },
-              {
-                "label": "Fermenting",
-                "sub": "leaves turn dark brown"
-              },
-              {
-                "label": "Drying",
-                "sub": "ovens, high temperature"
-              },
-              {
-                "label": "Sieving and grading",
-                "sub": "by leaf size"
-              },
-              {
-                "label": "Packing and shipping",
-                "sub": "bags or boxes, to retailers"
-              }
-            ]
+            "alt": "Seven stages: picking by hand, withering on racks for about 12 hours, rolling by machine, fermenting until dark brown, drying in ovens, sieving and grading by leaf size, packing and shipping to retailers and supermarkets."
           },
           "data": "Hái lá bằng tay vào sáng sớm → làm héo trên giàn khoảng 12 giờ → vò bằng máy → lên men → sấy trong lò nhiệt độ cao → sàng và phân loại theo kích cỡ lá → đóng gói và vận chuyển.",
           "paragraphs": [
@@ -4364,34 +4324,25 @@
           "kind": "essay",
           "prompt": "The diagram shows the life cycle of a butterfly.",
           "figure": {
-            "type": "cycle",
+            "type": "image",
+            "src": "img/butterfly-life-cycle.svg",
             "title": "Life cycle of a butterfly",
-            "steps": [
-              {
-                "label": "Eggs",
-                "sub": "underside of a leaf",
-                "next": "hatch: ~1 week"
-              },
-              {
-                "label": "Caterpillar",
-                "sub": "feeds, sheds skin",
-                "next": "2–3 weeks"
-              },
-              {
-                "label": "Pupa",
-                "sub": "body transforms",
-                "next": "~2 weeks"
-              },
-              {
-                "label": "Adult butterfly",
-                "sub": "mates, lays eggs",
-                "next": "new eggs"
-              }
-            ]
+            "alt": "Eggs on the underside of a leaf hatch after about one week; the caterpillar feeds and sheds its skin for two to three weeks; the pupa is attached to a stem; an adult emerges after about two weeks, mates and lays new eggs."
           },
           "data": "Trứng dưới mặt lá của cây làm thức ăn cho sâu → nở sau khoảng 1 tuần → sâu ăn lá, lột da nhiều lần trong 2–3 tuần → kết nhộng → khoảng 2 tuần sau bướm trưởng thành chui ra → giao phối, đẻ trứng mới.",
           "paragraphs": [],
           "title": "Đề mẫu"
+        },
+        {
+          "kind": "links",
+          "title": "Hình trong đề mẫu chính thức (mở trang ngoài)",
+          "items": [
+            {
+              "label": "Vòng đời của ếch",
+              "source": "IDP",
+              "url": "https://ielts.idp.com/prepare/article-process-diagrams"
+            }
+          ]
         },
         {
           "kind": "part",
@@ -4431,30 +4382,10 @@
           "title": "Bài mẫu band 7",
           "prompt": "The diagram shows the life cycle of a butterfly.",
           "figure": {
-            "type": "cycle",
+            "type": "image",
+            "src": "img/butterfly-life-cycle.svg",
             "title": "Life cycle of a butterfly",
-            "steps": [
-              {
-                "label": "Eggs",
-                "sub": "underside of a leaf",
-                "next": "hatch: ~1 week"
-              },
-              {
-                "label": "Caterpillar",
-                "sub": "feeds, sheds skin",
-                "next": "2–3 weeks"
-              },
-              {
-                "label": "Pupa",
-                "sub": "body transforms",
-                "next": "~2 weeks"
-              },
-              {
-                "label": "Adult butterfly",
-                "sub": "mates, lays eggs",
-                "next": "new eggs"
-              }
-            ]
+            "alt": "Eggs on the underside of a leaf hatch after about one week; the caterpillar feeds and sheds its skin for two to three weeks; the pupa is attached to a stem; an adult emerges after about two weeks, mates and lays new eggs."
           },
           "data": "Trứng dưới mặt lá của cây làm thức ăn cho sâu → nở sau khoảng 1 tuần → sâu ăn lá, lột da nhiều lần trong 2–3 tuần → kết nhộng → khoảng 2 tuần sau bướm trưởng thành chui ra → giao phối, đẻ trứng mới.",
           "paragraphs": [
@@ -4656,139 +4587,29 @@
           "kind": "essay",
           "prompt": "The diagram shows how a solar water heater works.",
           "figure": {
-            "type": "map",
-            "compass": false,
-            "panels": [
-              {
-                "title": "Solar water heater",
-                "items": [
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M10,232 L200,118 L290,118 L290,232 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "sun",
-                    "d": "M30,42 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "ray",
-                    "d": "M42,56 L80,150"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "ray",
-                    "d": "M50,48 L120,124"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M40,192 L150,126 L160,142 L50,208 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "cold",
-                    "d": "M196,100 V162 L60,214 L48,206",
-                    "arrow": true
-                  },
-                  {
-                    "t": "path",
-                    "cls": "hot",
-                    "d": "M155,129 L182,90",
-                    "arrow": true
-                  },
-                  {
-                    "t": "tank",
-                    "x": 182,
-                    "y": 58,
-                    "w": 86,
-                    "h": 42,
-                    "label": "Insulated tank\n+ backup heater"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "cold",
-                    "d": "M298,150 H256 V104",
-                    "arrow": true
-                  },
-                  {
-                    "t": "path",
-                    "cls": "hot",
-                    "d": "M268,66 H296",
-                    "arrow": true
-                  },
-                  {
-                    "t": "text",
-                    "x": 32,
-                    "y": 76,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Sun"
-                  },
-                  {
-                    "t": "text",
-                    "x": 122,
-                    "y": 219,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Panel: glass cover,"
-                  },
-                  {
-                    "t": "text",
-                    "x": 122,
-                    "y": 230,
-                    "w": 0,
-                    "h": 0,
-                    "label": "black plate, copper tubes"
-                  },
-                  {
-                    "t": "text",
-                    "x": 282,
-                    "y": 52,
-                    "w": 0,
-                    "h": 0,
-                    "label": "To taps"
-                  },
-                  {
-                    "t": "text",
-                    "x": 258,
-                    "y": 164,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cold water"
-                  },
-                  {
-                    "t": "text",
-                    "x": 258,
-                    "y": 175,
-                    "w": 0,
-                    "h": 0,
-                    "label": "from mains"
-                  },
-                  {
-                    "t": "text",
-                    "x": 116,
-                    "y": 98,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Hot water rises"
-                  },
-                  {
-                    "t": "text",
-                    "x": 214,
-                    "y": 196,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cooler water sinks"
-                  }
-                ]
-              }
-            ]
+            "type": "image",
+            "src": "img/solar-water-heater.svg",
+            "title": "Solar water heater",
+            "alt": "A solar panel on a sloping roof is linked by two pipes to an insulated storage tank above it. Cold mains water enters the tank, cooler water sinks to the lower end of the panel, hot water rises from its upper end to the tank and is drawn off to the taps. A backup electric heater is in the tank."
           },
           "paragraphs": [],
           "title": "Đề mẫu"
+        },
+        {
+          "kind": "links",
+          "title": "Hình trong đề mẫu chính thức (mở trang ngoài)",
+          "items": [
+            {
+              "label": "Phát điện từ sóng biển",
+              "source": "IDP",
+              "url": "https://ielts.idp.com/prepare/article-common-task-1-types"
+            },
+            {
+              "label": "Thủy điện",
+              "source": "IDP",
+              "url": "https://ielts.idp.com/prepare/article-process-diagrams"
+            }
+          ]
         },
         {
           "kind": "part",
@@ -4828,136 +4649,10 @@
           "title": "Bài mẫu band 7",
           "prompt": "The diagram shows how a solar water heater works.",
           "figure": {
-            "type": "map",
-            "compass": false,
-            "panels": [
-              {
-                "title": "Solar water heater",
-                "items": [
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M10,232 L200,118 L290,118 L290,232 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "sun",
-                    "d": "M30,42 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "ray",
-                    "d": "M42,56 L80,150"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "ray",
-                    "d": "M50,48 L120,124"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M40,192 L150,126 L160,142 L50,208 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "cold",
-                    "d": "M196,100 V162 L60,214 L48,206",
-                    "arrow": true
-                  },
-                  {
-                    "t": "path",
-                    "cls": "hot",
-                    "d": "M155,129 L182,90",
-                    "arrow": true
-                  },
-                  {
-                    "t": "tank",
-                    "x": 182,
-                    "y": 58,
-                    "w": 86,
-                    "h": 42,
-                    "label": "Insulated tank\n+ backup heater"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "cold",
-                    "d": "M298,150 H256 V104",
-                    "arrow": true
-                  },
-                  {
-                    "t": "path",
-                    "cls": "hot",
-                    "d": "M268,66 H296",
-                    "arrow": true
-                  },
-                  {
-                    "t": "text",
-                    "x": 32,
-                    "y": 76,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Sun"
-                  },
-                  {
-                    "t": "text",
-                    "x": 122,
-                    "y": 219,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Panel: glass cover,"
-                  },
-                  {
-                    "t": "text",
-                    "x": 122,
-                    "y": 230,
-                    "w": 0,
-                    "h": 0,
-                    "label": "black plate, copper tubes"
-                  },
-                  {
-                    "t": "text",
-                    "x": 282,
-                    "y": 52,
-                    "w": 0,
-                    "h": 0,
-                    "label": "To taps"
-                  },
-                  {
-                    "t": "text",
-                    "x": 258,
-                    "y": 164,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cold water"
-                  },
-                  {
-                    "t": "text",
-                    "x": 258,
-                    "y": 175,
-                    "w": 0,
-                    "h": 0,
-                    "label": "from mains"
-                  },
-                  {
-                    "t": "text",
-                    "x": 116,
-                    "y": 98,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Hot water rises"
-                  },
-                  {
-                    "t": "text",
-                    "x": 214,
-                    "y": 196,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cooler water sinks"
-                  }
-                ]
-              }
-            ]
+            "type": "image",
+            "src": "img/solar-water-heater.svg",
+            "title": "Solar water heater",
+            "alt": "A solar panel on a sloping roof is linked by two pipes to an insulated storage tank above it. Cold mains water enters the tank, cooler water sinks to the lower end of the panel, hot water rises from its upper end to the tank and is drawn off to the taps. A backup electric heater is in the tank."
           },
           "paragraphs": [
             {
@@ -5147,339 +4842,24 @@
           "title": "Đề mẫu",
           "prompt": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
           "figure": {
-            "type": "map",
-            "compass": false,
+            "type": "image",
+            "src": "img/fishing-boats.svg",
             "title": "A traditional and a modern fishing boat",
-            "panels": [
-              {
-                "title": "Traditional boat: side view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 56,
-                    "w": 4,
-                    "h": 110
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M154,60 L192,148 L154,148 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "farm",
-                    "d": "M102,160 Q110,197 130,197 H172 Q190,197 198,160 Q150,174 102,160 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M126,160 L129,162 L99,207 L93,205 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 212,
-                    "y": 100,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Sail"
-                  },
-                  {
-                    "t": "text",
-                    "x": 128,
-                    "y": 100,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Mast"
-                  },
-                  {
-                    "t": "text",
-                    "x": 78,
-                    "y": 190,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Oars"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 184,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Wooden hull"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M102,214 H198"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "8 m"
-                  }
-                ]
-              },
-              {
-                "title": "Modern boat: side view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 194,
-                    "y": 58,
-                    "w": 4,
-                    "h": 34
-                  },
-                  {
-                    "t": "tank",
-                    "x": 182,
-                    "y": 52,
-                    "w": 28,
-                    "h": 6
-                  },
-                  {
-                    "t": "civic",
-                    "x": 166,
-                    "y": 90,
-                    "w": 62,
-                    "h": 46,
-                    "label": "Cabin"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M56,138 L56,84 L22,96 L22,92 L60,78 L60,138 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "civic",
-                    "d": "M30,138 L272,130 L246,198 L42,198 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M34,190 L40,196 L40,208 L34,202 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 228,
-                    "y": 50,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Radar"
-                  },
-                  {
-                    "t": "text",
-                    "x": 84,
-                    "y": 86,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Crane"
-                  },
-                  {
-                    "t": "text",
-                    "x": 146,
-                    "y": 160,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Steel hull"
-                  },
-                  {
-                    "t": "text",
-                    "x": 74,
-                    "y": 204,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Propeller"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M30,214 H272"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "20 m"
-                  }
-                ]
-              },
-              {
-                "title": "Traditional boat: front view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 56,
-                    "w": 4,
-                    "h": 96
-                  },
-                  {
-                    "t": "path",
-                    "cls": "farm",
-                    "d": "M126,150 L174,150 Q172,190 150,199 Q128,190 126,150 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M128,156 L126,160 L90,192 L86,189 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M172,156 L174,160 L210,192 L214,189 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 128,
-                    "y": 90,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Mast"
-                  },
-                  {
-                    "t": "text",
-                    "x": 232,
-                    "y": 176,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Oars"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M126,214 H174"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "2 m"
-                  }
-                ]
-              },
-              {
-                "title": "Modern boat: front view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 54,
-                    "w": 4,
-                    "h": 28
-                  },
-                  {
-                    "t": "tank",
-                    "x": 136,
-                    "y": 48,
-                    "w": 28,
-                    "h": 6
-                  },
-                  {
-                    "t": "civic",
-                    "x": 108,
-                    "y": 80,
-                    "w": 84,
-                    "h": 54
-                  },
-                  {
-                    "t": "water",
-                    "x": 116,
-                    "y": 88,
-                    "w": 30,
-                    "h": 22
-                  },
-                  {
-                    "t": "water",
-                    "x": 154,
-                    "y": 88,
-                    "w": 30,
-                    "h": 22
-                  },
-                  {
-                    "t": "path",
-                    "cls": "civic",
-                    "d": "M78,133 L222,133 L206,198 L94,198 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 184,
-                    "y": 46,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Radar"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 118,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cabin"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 160,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Steel hull"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M78,214 H222"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "6 m"
-                  }
-                ]
-              }
-            ]
+            "alt": "Side and front views. Traditional: wooden hull, 8 m long, 2 m wide, one mast, triangular sail, two oars. Modern: steel hull, 20 m long, 6 m wide, propeller and crane at the stern, cabin with radar."
           },
           "data": "Truyền thống: vỏ gỗ, dài 8 m, rộng 2 m, một cột buồm, buồm tam giác, hai mái chèo, không có buồng lái. Hiện đại: vỏ thép, dài 20 m, rộng 6 m, chân vịt, buồng lái, radar, cần cẩu ở đuôi tàu.",
           "paragraphs": []
+        },
+        {
+          "kind": "links",
+          "title": "Hình trong đề mẫu chính thức (mở trang ngoài)",
+          "items": [
+            {
+              "label": "Sự tiến hóa của loài ngựa",
+              "source": "IDP",
+              "url": "https://ielts.idp.com/prepare/article-common-task-1-types"
+            }
+          ]
         },
         {
           "kind": "prompts",
@@ -5527,336 +4907,10 @@
           "title": "Bài mẫu band 7",
           "prompt": "The diagrams show the front and side views of a traditional fishing boat and a modern one.",
           "figure": {
-            "type": "map",
-            "compass": false,
+            "type": "image",
+            "src": "img/fishing-boats.svg",
             "title": "A traditional and a modern fishing boat",
-            "panels": [
-              {
-                "title": "Traditional boat: side view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 56,
-                    "w": 4,
-                    "h": 110
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M154,60 L192,148 L154,148 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "farm",
-                    "d": "M102,160 Q110,197 130,197 H172 Q190,197 198,160 Q150,174 102,160 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M126,160 L129,162 L99,207 L93,205 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 212,
-                    "y": 100,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Sail"
-                  },
-                  {
-                    "t": "text",
-                    "x": 128,
-                    "y": 100,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Mast"
-                  },
-                  {
-                    "t": "text",
-                    "x": 78,
-                    "y": 190,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Oars"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 184,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Wooden hull"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M102,214 H198"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "8 m"
-                  }
-                ]
-              },
-              {
-                "title": "Modern boat: side view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 194,
-                    "y": 58,
-                    "w": 4,
-                    "h": 34
-                  },
-                  {
-                    "t": "tank",
-                    "x": 182,
-                    "y": 52,
-                    "w": 28,
-                    "h": 6
-                  },
-                  {
-                    "t": "civic",
-                    "x": 166,
-                    "y": 90,
-                    "w": 62,
-                    "h": 46,
-                    "label": "Cabin"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M56,138 L56,84 L22,96 L22,92 L60,78 L60,138 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "civic",
-                    "d": "M30,138 L272,130 L246,198 L42,198 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "panel",
-                    "d": "M34,190 L40,196 L40,208 L34,202 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 228,
-                    "y": 50,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Radar"
-                  },
-                  {
-                    "t": "text",
-                    "x": 84,
-                    "y": 86,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Crane"
-                  },
-                  {
-                    "t": "text",
-                    "x": 146,
-                    "y": 160,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Steel hull"
-                  },
-                  {
-                    "t": "text",
-                    "x": 74,
-                    "y": 204,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Propeller"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M30,214 H272"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "20 m"
-                  }
-                ]
-              },
-              {
-                "title": "Traditional boat: front view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 56,
-                    "w": 4,
-                    "h": 96
-                  },
-                  {
-                    "t": "path",
-                    "cls": "farm",
-                    "d": "M126,150 L174,150 Q172,190 150,199 Q128,190 126,150 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M128,156 L126,160 L90,192 L86,189 Z"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "roof",
-                    "d": "M172,156 L174,160 L210,192 L214,189 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 128,
-                    "y": 90,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Mast"
-                  },
-                  {
-                    "t": "text",
-                    "x": 232,
-                    "y": 176,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Oars"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M126,214 H174"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "2 m"
-                  }
-                ]
-              },
-              {
-                "title": "Modern boat: front view",
-                "items": [
-                  {
-                    "t": "water",
-                    "x": 0,
-                    "y": 182,
-                    "w": 300,
-                    "h": 58
-                  },
-                  {
-                    "t": "road",
-                    "x": 148,
-                    "y": 54,
-                    "w": 4,
-                    "h": 28
-                  },
-                  {
-                    "t": "tank",
-                    "x": 136,
-                    "y": 48,
-                    "w": 28,
-                    "h": 6
-                  },
-                  {
-                    "t": "civic",
-                    "x": 108,
-                    "y": 80,
-                    "w": 84,
-                    "h": 54
-                  },
-                  {
-                    "t": "water",
-                    "x": 116,
-                    "y": 88,
-                    "w": 30,
-                    "h": 22
-                  },
-                  {
-                    "t": "water",
-                    "x": 154,
-                    "y": 88,
-                    "w": 30,
-                    "h": 22
-                  },
-                  {
-                    "t": "path",
-                    "cls": "civic",
-                    "d": "M78,133 L222,133 L206,198 L94,198 Z"
-                  },
-                  {
-                    "t": "text",
-                    "x": 184,
-                    "y": 46,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Radar"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 118,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Cabin"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 160,
-                    "w": 0,
-                    "h": 0,
-                    "label": "Steel hull"
-                  },
-                  {
-                    "t": "path",
-                    "cls": "path",
-                    "d": "M78,214 H222"
-                  },
-                  {
-                    "t": "text",
-                    "x": 150,
-                    "y": 222,
-                    "w": 0,
-                    "h": 0,
-                    "label": "6 m"
-                  }
-                ]
-              }
-            ]
+            "alt": "Side and front views. Traditional: wooden hull, 8 m long, 2 m wide, one mast, triangular sail, two oars. Modern: steel hull, 20 m long, 6 m wide, propeller and crane at the stern, cabin with radar."
           },
           "data": "Truyền thống: vỏ gỗ, dài 8 m, rộng 2 m, một cột buồm, buồm tam giác, hai mái chèo, không có buồng lái. Hiện đại: vỏ thép, dài 20 m, rộng 6 m, chân vịt, buồng lái, radar, cần cẩu ở đuôi tàu.",
           "paragraphs": [

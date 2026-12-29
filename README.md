@@ -14,6 +14,7 @@ data/
   task1.json    IELTS Writing Task 1
   task2.json    IELTS Writing Task 2
   gre.json      GRE Writing (Issue)
+img/            tranh minh hoạ kiểu đề thi (SVG tự vẽ, không chép từ đề có bản quyền)
 ```
 
 Toàn bộ nội dung nằm trong `data/*.json`. Code chỉ hiển thị đúng như dữ liệu. Muốn sửa hay thêm nội dung thì sửa JSON, không cần động vào code.
@@ -53,10 +54,10 @@ Mọi block có `kind`; có thể có `title`, `core: true` (thuộc phần lõi
 | `pitfalls` | `items: [{wrong, right, why}]` | ✗ sai → ✓ đúng → lý do |
 | `essay` | `prompt`, `figure?`, `data?`, `paragraphs: [{label, en}]`, `note?` | Đề bài, hình đề bài (SVG), số liệu, các đoạn có nhãn, số từ, ghi chú phân tích |
 
-`figure.type`: `line` (`x`, `series: [{name, values}]`, `yMax?`, `projectFrom?`: chỉ số mốc đầu tiên là dự báo, vẽ nét đứt), `pie` (`categories`, `pies: [{name, values}]`, giá trị là %), `hbar` (`categories`, `series`, `unit?`, `xMax?`), `table` (`columns`, `rows`), `multi` (`charts: [figure]`), `process` (`steps: [{label, sub?}]`), `cycle` (`steps: [{label, sub?, next?}]`), `map` (`panels: [{title, items}]`, toạ độ 300x240). Số liệu trong `figure` phải khớp bài mẫu.
+`figure.type`: `line` (`x`, `series: [{name, values}]`, `yMax?`, `projectFrom?`: chỉ số mốc đầu tiên là dự báo, vẽ nét đứt), `pie` (`categories`, `pies: [{name, values}]`, giá trị là %), `hbar` (`categories`, `series`, `unit?`, `xMax?`), `table` (`columns`, `rows`), `multi` (`charts: [figure]`), `process` (`steps: [{label, sub?}]`), `cycle` (`steps: [{label, sub?, next?}]`), `map` (`panels: [{title, items}]`, toạ độ 300x240), `image` (`src`: file trong `img/`, `title`, `alt`). Số liệu trong `figure` phải khớp bài mẫu.
 | `checklist` | `items: [md]` | Ô tick (chỉ trong phiên, không lưu) |
 | `scale` | `levels: [{label, words}]`, `note?` | Thang ngang từ nhỏ đến lớn |
-| `links` | `items: [{label, section, page}]` | Liên kết sang trang khác |
+| `links` | `items: [{label, section, page}]` hoặc `[{label, url, source?}]` | Liên kết sang trang khác, hoặc ra web ngoài (`url` bắt đầu bằng `https://`) |
 | `teach` | `items: [md]` hoặc `md` | Giáo viên đứng cạnh bảng và viết lên bảng: mỗi đoạn hiện ra như phấn viết. Nên viết 2–3 đoạn ngắn: cái gì, vì sao (kèm ví dụ nhỏ), cách dùng |
 | `compare` | `bad`, `good` (chuỗi; `\n` tách đoạn), `notes?: [md]`, `prompt?`, `badLabel?`, `goodLabel?` | Ví dụ chưa tốt → bản sửa → ghi chú chẩn đoán |
 | `anatomy` | `parts: [{role, text, note, br?}]`, `intro?` | Giải phẫu bài: mỗi câu tô màu theo vai trò; nút "Giảng câu tiếp" đi qua từng câu và hiện lời giảng. `br: true` mở đoạn mới |

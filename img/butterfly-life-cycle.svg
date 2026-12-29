@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 0 692 588" width="692" height="588" role="img" aria-label="Life cycle of a butterfly">
+<title>Life cycle of a butterfly</title><desc>Eggs on the underside of a leaf hatch after about one week; the caterpillar feeds and sheds its skin for two to three weeks; the pupa is attached to a stem; an adult emerges after about two weeks, mates and lays new eggs.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#111;font-size:17px}
+.b{font-weight:700}.m{text-anchor:middle}.e{text-anchor:end}.s{font-size:15.5px}
+.l{fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#111;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.w{fill:#fff;stroke:#111;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.g{fill:#dcdcdc;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.d{fill:#8a8a8a;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.k{fill:#333;stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+.a{fill:none;stroke:#111;stroke-width:3;marker-end:url(#a)}
+.ld{fill:none;stroke:#111;stroke-width:1.1}
+.dm{fill:none;stroke:#111;stroke-width:1.4;marker-start:url(#x);marker-end:url(#x)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
+<marker id="x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#111" stroke-width="1.4"/></marker></defs>
+<rect x="-12" width="692" height="588" fill="#fff"/>
+<g transform="translate(330 100) ">
+<path class="g" d="M4 -8C20 -62 82 -84 104 -60C112 -40 84 -4 8 6z"/>
+<path class="w" d="M6 6C50 0 88 14 80 42C66 70 24 54 5 20z"/>
+<path class="t" d="M10 -8C36 -30 66 -52 96 -58M12 -4C44 -18 74 -30 100 -44M12 0C40 -6 66 -14 90 -26M10 12C36 14 58 22 76 38M10 16C28 24 44 38 56 56"/>
+<circle class="k" cx="88" cy="-52" r="4"/>
+<circle class="k" cx="94" cy="-38" r="3.5"/>
+<circle class="d" cx="66" cy="30" r="7"/>
+<circle class="d" cx="50" cy="44" r="4.5"/>
+<g transform="scale(-1 1)"><path class="g" d="M4 -8C20 -62 82 -84 104 -60C112 -40 84 -4 8 6z"/>
+<path class="w" d="M6 6C50 0 88 14 80 42C66 70 24 54 5 20z"/>
+<path class="t" d="M10 -8C36 -30 66 -52 96 -58M12 -4C44 -18 74 -30 100 -44M12 0C40 -6 66 -14 90 -26M10 12C36 14 58 22 76 38M10 16C28 24 44 38 56 56"/>
+<circle class="k" cx="88" cy="-52" r="4"/>
+<circle class="k" cx="94" cy="-38" r="3.5"/>
+<circle class="d" cx="66" cy="30" r="7"/>
+<circle class="d" cx="50" cy="44" r="4.5"/>
+</g><ellipse class="k" cx="0" cy="6" rx="5.5" ry="27"/>
+<circle class="k" cx="0" cy="-24" r="6"/>
+<path class="l" d="M-2 -29Q-10 -50 -22 -56M2 -29Q10 -50 22 -56"/>
+<circle class="k" cx="-22" cy="-57" r="2.5"/>
+<circle class="k" cx="22" cy="-57" r="2.5"/>
+</g>
+<g transform="translate(474 262) ">
+<g transform="translate(0 0) rotate(14)">
+<path class="w" d="M0 0C34.0 -62.1 127.5 -59.800000000000004 170 0C127.5 59.800000000000004 34.0 62.1 0 0z"/>
+<path class="l" d="M-22 6Q-8 0 0 0H170"/>
+<path class="t" d="M26 0Q39 -18 53 -32M26 0Q39 18 53 32"/>
+<path class="t" d="M51 0Q65 -18 78 -38M51 0Q65 18 78 38"/>
+<path class="t" d="M76 0Q90 -18 104 -36M76 0Q90 18 104 36"/>
+<path class="t" d="M102 0Q116 -18 129 -26M102 0Q116 18 129 26"/>
+<path class="t" d="M122 0Q136 -18 150 -14M122 0Q136 18 150 14"/>
+</g>
+<ellipse class="w" cx="78" cy="34" rx="5.4" ry="7"/>
+<path class="t" d="M76 29V39M80 29V39"/>
+<ellipse class="w" cx="90" cy="40" rx="5.4" ry="7"/>
+<path class="t" d="M88 35V45M92 35V45"/>
+<ellipse class="w" cx="102" cy="37" rx="5.4" ry="7"/>
+<path class="t" d="M100 32V42M104 32V42"/>
+<ellipse class="w" cx="85" cy="47" rx="5.4" ry="7"/>
+<path class="t" d="M83 42V52M87 42V52"/>
+<ellipse class="w" cx="97" cy="51" rx="5.4" ry="7"/>
+<path class="t" d="M95 46V56M99 46V56"/>
+<ellipse class="w" cx="109" cy="48" rx="5.4" ry="7"/>
+<path class="t" d="M107 43V53M111 43V53"/>
+<ellipse class="w" cx="92" cy="58" rx="5.4" ry="7"/>
+<path class="t" d="M90 53V63M94 53V63"/>
+<ellipse class="w" cx="104" cy="62" rx="5.4" ry="7"/>
+<path class="t" d="M102 57V67M106 57V67"/>
+</g>
+<g transform="translate(255 434) ">
+<path class="w" d="M-6 34C40 -14 120 -18 158 10C150 16 146 24 154 30C142 30 140 40 146 48C100 74 40 66 -6 34z"/>
+<path class="l" d="M-34 42Q-16 36 -6 34C40 26 100 26 142 34"/>
+<path class="t" d="M30 30Q44 14 58 6M70 27Q86 10 100 2M44 30Q58 46 76 56M90 28Q104 42 120 50"/>
+<path class="l" d="M15 25v9M22 25v9"/>
+<path class="l" d="M30 17v9M37 17v9"/>
+<path class="l" d="M46 11v9M53 11v9"/>
+<path class="l" d="M63 7v9M70 7v9"/>
+<path class="l" d="M80 6v9M87 6v9"/>
+<path class="l" d="M97 9v9M104 9v9"/>
+<path class="l" d="M113 15v9M120 15v9"/>
+<circle class="w" cx="18" cy="16" r="13"/>
+<path class="t" d="M14 4l-3 -8M21 4l2 -8"/>
+<circle class="g" cx="33" cy="8" r="13"/>
+<path class="t" d="M29 -4l-3 -8M36 -4l2 -8"/>
+<circle class="w" cx="49" cy="2" r="13"/>
+<path class="t" d="M45 -10l-3 -8M52 -10l2 -8"/>
+<circle class="g" cx="66" cy="-2" r="13"/>
+<path class="t" d="M62 -14l-3 -8M69 -14l2 -8"/>
+<circle class="w" cx="83" cy="-3" r="13"/>
+<path class="t" d="M79 -15l-3 -8M86 -15l2 -8"/>
+<circle class="g" cx="100" cy="0" r="13"/>
+<path class="t" d="M96 -12l-3 -8M103 -12l2 -8"/>
+<circle class="w" cx="116" cy="6" r="13"/>
+<path class="t" d="M112 -6l-3 -8M119 -6l2 -8"/>
+<circle class="d" cx="133" cy="9" r="12"/>
+<circle class="k" cx="137" cy="6" r="2"/>
+<path class="t" d="M137 -2q4 -8 10 -10M130 -3q1 -9 5 -13"/>
+<path class="w" stroke-dasharray="4 3" d="M172 58q8 -9 16 0q8 -9 16 0q8 -9 16 0q6 8 -2 12H176q-9 -4 -4 -12z"/>
+<text x="196" y="90" class="m s">old skin</text>
+</g>
+<g transform="translate(70 206) ">
+<path class="l" d="M-10 6Q50 -8 120 2"/>
+<path class="l" d="M-10 12Q50 -2 120 8"/>
+<g transform="translate(112.0 4.0) rotate(-24)"><path d="M0 0Q22.0 -15.8 44 0Q22.0 15.8 0 0z" fill="#fff" stroke="#111" stroke-width="1.8"/><path d="M0 0H35.2" stroke="#111" stroke-width=".8"/></g>
+<g transform="translate(8.0 8.0) rotate(150)"><path d="M0 0Q19.0 -13.7 38 0Q19.0 13.7 0 0z" fill="#fff" stroke="#111" stroke-width="1.8"/><path d="M0 0H30.4" stroke="#111" stroke-width=".8"/></g>
+<path class="l" d="M58 3V14"/>
+<path class="g" d="M58 12C34 24 28 58 38 84C44 102 52 114 58 122C66 112 74 100 78 84C86 58 80 24 58 12z"/>
+<path class="t" d="M36 44Q58 54 81 44M33 60Q58 72 83 60M37 78Q58 90 80 78M43 95Q58 104 73 95M58 14C48 30 46 44 50 50"/>
+</g>
+<text x="330" y="186" class="m b">Adult butterfly</text>
+<text x="330" y="205" class="m s">mates; female lays new eggs</text>
+<text x="548" y="382" class="m b">Eggs</text>
+<text x="548" y="401" class="m s">on the underside of a leaf</text>
+<text x="330" y="548" class="m b">Caterpillar</text>
+<text x="330" y="567" class="m s">feeds on leaves, grows, sheds its skin several times</text>
+<text x="128" y="352" class="m b">Pupa</text>
+<text x="128" y="371" class="m s">attached to a stem;</text>
+<text x="128" y="389" class="m s">body is transformed inside</text>
+<path class="a" d="M456 92Q540 120 556 218"/>
+<path class="a" d="M556 418Q552 466 492 480"/>
+<text x="568" y="452" class="s">hatch after</text>
+<text x="568" y="471" class="s">about 1 week</text>
+<path class="a" d="M214 484Q140 470 124 408"/>
+<text x="60" y="464" class="m s">2–3 weeks</text>
+<path class="a" d="M122 194Q134 116 208 92"/>
+<text x="84" y="140" class="m s">about 2 weeks</text>
+
+</svg>
