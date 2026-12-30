@@ -649,6 +649,8 @@ sup.cnum { display: inline-grid; place-items: center; width: 17px; height: 17px;
 .ana-notes .teach { margin-top: 6px; opacity: 1; transform: none; }
 .ana-ctrl { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
 .ana-count { font-size: 13px; color: var(--muted); }
+.ana-mid { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 12px; }
+.ana-exit[hidden] { display: none; }
 .btn-solid, .btn-ghost { font: 500 14px/1 var(--font); padding: 9px 14px; border-radius: 999px; cursor: pointer; border: 1px solid var(--accent); }
 .btn-solid { background: var(--accent); color: #fff; }
 .btn-ghost { background: transparent; color: var(--accent); }

@@ -526,7 +526,8 @@
         return '<div class="ana-note" data-i="' + i + '" hidden>' + teacher('<p><span class="ana-role r' + (roles.indexOf(p.role) % 9) + '">' + esc(p.role) + '</span> ' + md(p.note || '') + '</p>', 'in') + '</div>';
       }).join('') + '</div>' +
       '<div class="ana-ctrl"><button type="button" class="btn-ghost" data-ana="prev" disabled>← Câu trước</button>' +
-      '<span class="ana-count">Bấm "Giảng câu tiếp" hoặc bấm vào một câu</span>' +
+      '<span class="ana-mid"><span class="ana-count">Bấm "Giảng câu tiếp" hoặc bấm vào một câu</span>' +
+      '<button type="button" class="btn-ghost ana-exit" data-ana="exit" title="Thoát giảng (Esc)" hidden>✕ Thoát giảng</button></span>' +
       '<button type="button" class="btn-solid" data-ana="next">Giảng câu tiếp →</button></div></div>';
   };
 
@@ -903,16 +904,18 @@
     bar.style.transform = 'scaleX(' + ($('.page') && h > 0 ? Math.min(1, window.scrollY / h) : 0) + ')';
   }
 
-  // Giải phẫu: đi qua từng câu. dir: 'next' | 'prev' | 'all' (bỏ chọn, xem toàn bài).
+  // Giải phẫu: đi qua từng câu. dir: 'next' | 'prev' | 'all' | 'exit' (hai giá trị cuối: bỏ chọn, xem toàn bài).
   function anatomyStep(box, dir) {
     var n = +box.getAttribute('data-n'), i = +box.getAttribute('data-step');
-    i = dir === 'all' ? -1 : Math.max(0, Math.min(n - 1, i + (dir === 'next' ? 1 : -1)));
+    i = dir === 'all' || dir === 'exit' ? -1 : Math.max(0, Math.min(n - 1, i + (dir === 'next' ? 1 : -1)));
     box.setAttribute('data-step', i);
     box.classList.toggle('focusing', i >= 0);
     Array.prototype.forEach.call(box.querySelectorAll('.ana-s'), function (s) { s.classList.toggle('on', +s.getAttribute('data-i') === i); });
     Array.prototype.forEach.call(box.querySelectorAll('.ana-note'), function (s) { s.hidden = +s.getAttribute('data-i') !== i; });
     var prev = box.querySelector('[data-ana=prev]'), next = box.querySelector('[data-ana=next],[data-ana=all]');
     prev.disabled = i <= 0;
+    box.querySelector('.ana-exit').hidden = i < 0;
+    if (dir === 'exit') next.focus({ preventScroll: true });
     var last = i >= n - 1;
     next.textContent = last ? 'Xem lại toàn bài ↺' : 'Giảng câu tiếp →';
     next.setAttribute('data-ana', last ? 'all' : 'next');
@@ -984,6 +987,8 @@
       var sent = e.target.closest('.ana-s');
       if (sent) {
         var bx = sent.closest('.anatomy');
+        // Bấm lại câu đang giảng thì thoát.
+        if (sent.classList.contains('on')) { anatomyStep(bx, 'exit'); return; }
         bx.setAttribute('data-step', +sent.getAttribute('data-i') - 1);
         anatomyStep(bx, 'next');
         return;
@@ -1015,7 +1020,10 @@
       }
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { closeSearch(); closeMenu(); }
+      if (e.key === 'Escape') {
+        if (document.body.classList.contains('search-open') || document.body.classList.contains('menu-open')) { closeSearch(); closeMenu(); }
+        else Array.prototype.forEach.call(main.querySelectorAll('.anatomy.focusing'), function (bx) { anatomyStep(bx, 'exit'); });
+      }
       else if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
     });
     window.addEventListener('hashchange', route);
